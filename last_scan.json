@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-01",
+  "scan_date": "2026-12-02",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,12 +39,13 @@
   "results_by_strategy": {
     "breakout": [
       {
-        "ticker": "APA",
-        "mkt": "US",
-        "score": 4,
+        "ticker": "ERF.PA",
+        "mkt": "FR",
+        "score": 5,
         "phase": "COIL",
         "coil_sigs": [
           "NearPiv",
+          "ADXcurl",
           "RSIbase",
           "RS~ok",
           "RngTght"
@@ -55,319 +56,321 @@
         ],
         "conf": [
           "NearPiv",
+          "ADXcurl",
           "RSIbase",
           "RS~ok",
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 59.4,
-        "adx": 20.0,
-        "price": 46.77,
-        "vol_ratio": 0.78,
+        "rsi": 52.9,
+        "adx": 22.4,
+        "price": 88.64,
+        "vol_ratio": 0.12,
         "atr_ratio": 0.95,
-        "vol_5d_ratio": 0.79,
-        "pivot_high": 48.44,
-        "pct_from_piv": -3.4,
+        "vol_5d_ratio": 1.55,
+        "pivot_high": 88.74,
+        "pct_from_piv": -0.1,
         "strategy": "breakout",
-        "rs_vs_spy": -0.17,
-        "company": "APA Corporation"
-      },
-      {
-        "ticker": "AJG",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 59.2,
-        "adx": 32.0,
-        "price": 290.22,
-        "vol_ratio": 1.43,
-        "atr_ratio": 0.98,
-        "vol_5d_ratio": 0.92,
-        "pivot_high": 292.5,
-        "pct_from_piv": -0.8,
-        "strategy": "breakout",
-        "rs_vs_spy": 2.07,
-        "company": "Arthur J. Gallagher & Co."
-      },
-      {
-        "ticker": "EOG",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 55.3,
-        "adx": 18.9,
-        "price": 151.52,
-        "vol_ratio": 1.65,
-        "atr_ratio": 0.98,
-        "vol_5d_ratio": 1.09,
-        "pivot_high": 158.32,
-        "pct_from_piv": -4.3,
-        "strategy": "breakout",
-        "company": "EOG Resources, Inc."
-      },
-      {
-        "ticker": "APD",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 57.1,
-        "adx": 21.2,
-        "price": 318.21,
-        "vol_ratio": 0.98,
-        "atr_ratio": 1.12,
-        "vol_5d_ratio": 0.88,
-        "pivot_high": 319.09,
-        "pct_from_piv": -0.3,
-        "strategy": "breakout",
-        "company": "Air Products and Chemicals, Inc"
-      },
-      {
-        "ticker": "COP",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 59.2,
-        "adx": 18.6,
-        "price": 138.48,
-        "vol_ratio": 1.21,
-        "atr_ratio": 0.97,
-        "vol_5d_ratio": 0.81,
-        "pivot_high": 141.35,
-        "pct_from_piv": -2.0,
-        "strategy": "breakout",
-        "rs_vs_spy": -0.5,
-        "company": "ConocoPhillips"
-      },
-      {
-        "ticker": "NDAQ",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 52.7,
-        "adx": 29.1,
-        "price": 109.38,
-        "vol_ratio": 1.05,
-        "atr_ratio": 1.07,
-        "vol_5d_ratio": 0.93,
-        "pivot_high": 109.38,
-        "pct_from_piv": 0.0,
-        "strategy": "breakout",
-        "rs_vs_spy": 1.74,
-        "company": "Nasdaq, Inc."
-      },
-      {
-        "ticker": "TGT",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 59.5,
-        "adx": 32.6,
-        "price": 170.99,
-        "vol_ratio": 1.27,
-        "atr_ratio": 1.12,
-        "vol_5d_ratio": 0.97,
-        "pivot_high": 176.06,
-        "pct_from_piv": -2.9,
-        "strategy": "breakout",
-        "rs_vs_spy": 7.61,
-        "company": "Target Corporation"
-      }
-    ],
-    "pocket_pivot": [
-      {
-        "ticker": "UNP",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 52.2,
-        "adx": 23.5,
-        "price": 299.06,
-        "vol_ratio": 1.39,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": -0.58,
-        "company": "Union Pacific Corporation"
-      },
-      {
-        "ticker": "ZAL.DE",
-        "mkt": "DE",
-        "score": 4,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 66.7,
-        "adx": 21.5,
-        "price": 29.83,
-        "vol_ratio": 0.88,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "Zalando SE                    I"
-      }
-    ],
-    "connors_rsi2": [],
-    "ema_ribbon": [
-      {
-        "ticker": "BIIB",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "VOL1.5x",
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 55.9,
-        "adx": 26.6,
-        "price": 260.89,
-        "vol_ratio": 1.66,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "Biogen Inc."
+        "rs_vs_spy": 2.58,
+        "company": "EUROFINS SCIENT."
       },
       {
         "ticker": "AMGN",
         "mkt": "US",
         "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
         "fresh": [
-          "EMA-RIBBON"
+          "COIL"
         ],
         "conf": [
-          "VOL1.5x",
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
         ],
         "minervini": 8,
-        "rsi": 52.2,
-        "adx": 29.1,
-        "price": 466.52,
-        "vol_ratio": 1.81,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
+        "rsi": 52.3,
+        "adx": 29.5,
+        "price": 466.63,
+        "vol_ratio": 0.96,
+        "atr_ratio": 1.06,
+        "vol_5d_ratio": 1.14,
+        "pivot_high": 474.08,
+        "pct_from_piv": -1.6,
+        "strategy": "breakout",
+        "rs_vs_spy": 1.59,
         "company": "Amgen Inc."
       },
       {
-        "ticker": "TGT",
+        "ticker": "MA",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 51.3,
+        "adx": 28.7,
+        "price": 661.42,
+        "vol_ratio": 0.82,
+        "atr_ratio": 1.02,
+        "vol_5d_ratio": 1.07,
+        "pivot_high": 666.96,
+        "pct_from_piv": -0.8,
+        "strategy": "breakout",
+        "rs_vs_spy": 1.53,
+        "company": "Mastercard Incorporated"
+      },
+      {
+        "ticker": "URI",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 51.9,
+        "adx": 16.0,
+        "price": 1121.49,
+        "vol_ratio": 1.33,
+        "atr_ratio": 1.12,
+        "vol_5d_ratio": 1.04,
+        "pivot_high": 1121.49,
+        "pct_from_piv": 0.0,
+        "strategy": "breakout",
+        "rs_vs_spy": 2.7,
+        "company": "United Rentals, Inc."
+      },
+      {
+        "ticker": "V",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 51.4,
+        "adx": 27.4,
+        "price": 424.97,
+        "vol_ratio": 0.86,
+        "atr_ratio": 1.04,
+        "vol_5d_ratio": 1.05,
+        "pivot_high": 429.56,
+        "pct_from_piv": -1.1,
+        "strategy": "breakout",
+        "rs_vs_spy": 1.07,
+        "company": "Visa Inc."
+      },
+      {
+        "ticker": "REL.L",
+        "mkt": "UK",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 58.7,
+        "adx": 20.9,
+        "price": 3097.0,
+        "vol_ratio": 0.36,
+        "atr_ratio": 0.89,
+        "vol_5d_ratio": 0.93,
+        "pivot_high": 3103.0,
+        "pct_from_piv": -0.2,
+        "strategy": "breakout",
+        "company": "RELX PLC ORD 14 51/116P"
+      },
+      {
+        "ticker": "HSX.L",
+        "mkt": "UK",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 59.8,
+        "adx": 21.2,
+        "price": 1978.0,
+        "vol_ratio": 0.1,
+        "atr_ratio": 0.98,
+        "vol_5d_ratio": 0.82,
+        "pivot_high": 1978.0,
+        "pct_from_piv": 0.0,
+        "strategy": "breakout",
+        "company": "HISCOX LTD ORD 6.5P (DI)"
+      },
+      {
+        "ticker": "UU.L",
+        "mkt": "UK",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 55.6,
+        "adx": 26.6,
+        "price": 1588.0,
+        "vol_ratio": 0.06,
+        "atr_ratio": 0.99,
+        "vol_5d_ratio": 1.63,
+        "pivot_high": 1588.0,
+        "pct_from_piv": 0.0,
+        "strategy": "breakout",
+        "company": "UNITED UTILITIES GROUP PLC ORD "
+      },
+      {
+        "ticker": "ENX.PA",
+        "mkt": "FR",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 74.1,
+        "adx": 17.1,
+        "price": 176.1,
+        "vol_ratio": 0.11,
+        "atr_ratio": 0.94,
+        "vol_5d_ratio": 1.05,
+        "pivot_high": 176.1,
+        "pct_from_piv": 0.0,
+        "strategy": "breakout",
+        "company": "EURONEXT"
+      }
+    ],
+    "pocket_pivot": [
+      {
+        "ticker": "TRGP",
+        "mkt": "US",
+        "score": 4,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "RSI45-70",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 63.9,
+        "adx": 17.4,
+        "price": 300.56,
+        "vol_ratio": 1.5,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "rs_vs_spy": 2.26,
+        "company": "Targa Resources, Inc."
+      }
+    ],
+    "connors_rsi2": [],
+    "ema_ribbon": [
+      {
+        "ticker": "AMGN",
         "mkt": "US",
         "score": 3,
         "fresh": [
@@ -379,117 +382,171 @@
           "ADX>25"
         ],
         "minervini": 8,
-        "rsi": 59.5,
-        "adx": 32.6,
-        "price": 170.99,
-        "vol_ratio": 1.27,
+        "rsi": 52.3,
+        "adx": 29.5,
+        "price": 466.63,
+        "vol_ratio": 0.96,
         "hold_days": 7,
         "strategy": "ema_ribbon",
-        "rs_vs_spy": 7.61,
-        "company": "Target Corporation"
-      }
-    ],
-    "nr7": [
+        "rs_vs_spy": 1.59,
+        "company": "Amgen Inc."
+      },
       {
-        "ticker": "V",
-        "score": 4,
+        "ticker": "APD",
+        "mkt": "US",
+        "score": 2,
         "fresh": [
-          "NR7"
+          "EMA-RIBBON"
         ],
         "conf": [
-          "VOL>avg",
           "RSI50-70",
-          "ADX>20",
-          "M\u22656"
+          "MACD+"
         ],
         "minervini": 8,
-        "rsi": 55.4,
-        "adx": 27.7,
-        "price": 428.75,
-        "vol_ratio": 1.83,
-        "compression": 0.299,
-        "hold_days": 3,
+        "rsi": 52.4,
+        "adx": 20.4,
+        "price": 314.77,
+        "vol_ratio": 1.16,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "Air Products and Chemicals, Inc"
+      },
+      {
+        "ticker": "MA",
         "mkt": "US",
-        "strategy": "nr7",
-        "rs_vs_spy": 1.49,
+        "score": 2,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 51.3,
+        "adx": 28.7,
+        "price": 661.42,
+        "vol_ratio": 0.82,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "rs_vs_spy": 1.53,
+        "company": "Mastercard Incorporated"
+      },
+      {
+        "ticker": "V",
+        "mkt": "US",
+        "score": 2,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 51.4,
+        "adx": 27.4,
+        "price": 424.97,
+        "vol_ratio": 0.86,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "rs_vs_spy": 1.07,
         "company": "Visa Inc."
       }
     ],
+    "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "NDSN",
-        "score": 13,
+        "ticker": "APH",
+        "score": 12,
+        "fresh": [
+          "SV+17"
+        ],
+        "conf": [
+          "SCORE:8/15",
+          "VEL+17"
+        ],
+        "minervini": 8,
+        "rsi": 55.4,
+        "adx": 13.4,
+        "price": 83.81,
+        "vol_ratio": 1.14,
+        "net_score": 8,
+        "velocity": 17,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "Amphenol Corporation"
+      },
+      {
+        "ticker": "ANET",
+        "score": 12,
+        "fresh": [
+          "SV+18"
+        ],
+        "conf": [
+          "SCORE:10/15",
+          "VEL+18"
+        ],
+        "minervini": 8,
+        "rsi": 54.0,
+        "adx": 15.8,
+        "price": 195.71,
+        "vol_ratio": 0.84,
+        "net_score": 10,
+        "velocity": 18,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "Arista Networks, Inc."
+      },
+      {
+        "ticker": "COP",
+        "score": 12,
         "fresh": [
           "SV+13"
         ],
         "conf": [
-          "SCORE:11/15",
-          "VEL+13",
-          "VOL1.5x"
+          "SCORE:10/15",
+          "VEL+13"
         ],
         "minervini": 8,
-        "rsi": 51.0,
-        "adx": 13.9,
-        "price": 324.98,
-        "vol_ratio": 1.7,
-        "net_score": 11,
+        "rsi": 59.8,
+        "adx": 17.9,
+        "price": 140.0,
+        "vol_ratio": 0.85,
+        "net_score": 10,
         "velocity": 13,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": 1.7,
-        "company": "Nordson Corporation"
+        "company": "ConocoPhillips"
       },
       {
-        "ticker": "WAB",
-        "score": 13,
-        "fresh": [
-          "SV+15"
-        ],
-        "conf": [
-          "SCORE:10/15",
-          "VEL+15",
-          "VOL1.5x"
-        ],
-        "minervini": 8,
-        "rsi": 47.0,
-        "adx": 14.8,
-        "price": 293.12,
-        "vol_ratio": 1.52,
-        "net_score": 10,
-        "velocity": 15,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "Westinghouse Air Brake Technolo"
-      },
-      {
-        "ticker": "APA",
+        "ticker": "EMR",
         "score": 12,
         "fresh": [
-          "SV+11"
+          "SV+12"
         ],
         "conf": [
-          "SCORE:8/15",
-          "VEL+11",
-          "ADX>20"
+          "SCORE:9/15",
+          "VEL+12"
         ],
         "minervini": 8,
-        "rsi": 59.4,
-        "adx": 20.0,
-        "price": 46.77,
-        "vol_ratio": 0.78,
-        "net_score": 8,
-        "velocity": 11,
+        "rsi": 53.7,
+        "adx": 12.7,
+        "price": 170.2,
+        "vol_ratio": 0.93,
+        "net_score": 9,
+        "velocity": 12,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": -0.17,
-        "company": "APA Corporation"
+        "company": "Emerson Electric Company"
       },
       {
-        "ticker": "COP",
+        "ticker": "TXN",
         "score": 12,
         "fresh": [
           "SV+11"
@@ -499,287 +556,275 @@
           "VEL+11"
         ],
         "minervini": 8,
-        "rsi": 59.2,
-        "adx": 18.6,
-        "price": 138.48,
-        "vol_ratio": 1.21,
+        "rsi": 48.3,
+        "adx": 17.6,
+        "price": 295.0,
+        "vol_ratio": 0.83,
         "net_score": 8,
         "velocity": 11,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": -0.5,
-        "company": "ConocoPhillips"
-      },
-      {
-        "ticker": "NUE",
-        "score": 12,
-        "fresh": [
-          "SV+13"
-        ],
-        "conf": [
-          "SCORE:9/15",
-          "VEL+13"
-        ],
-        "minervini": 8,
-        "rsi": 58.7,
-        "adx": 13.4,
-        "price": 258.87,
-        "vol_ratio": 1.41,
-        "net_score": 9,
-        "velocity": 13,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "rs_vs_spy": 3.4,
-        "company": "Nucor Corporation"
-      },
-      {
-        "ticker": "EMR",
-        "score": 11,
-        "fresh": [
-          "SV+9"
-        ],
-        "conf": [
-          "SCORE:8/15",
-          "VEL+9"
-        ],
-        "minervini": 8,
-        "rsi": 41.9,
-        "adx": 13.1,
-        "price": 162.72,
-        "vol_ratio": 1.24,
-        "net_score": 8,
-        "velocity": 9,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "Emerson Electric Company"
+        "company": "Texas Instruments Incorporated"
       },
       {
         "ticker": "URI",
-        "score": 10,
+        "score": 12,
         "fresh": [
-          "SV+10"
+          "SV+14"
         ],
         "conf": [
-          "VEL+10"
+          "SCORE:9/15",
+          "VEL+14"
         ],
         "minervini": 8,
-        "rsi": 44.4,
-        "adx": 17.1,
-        "price": 1079.76,
-        "vol_ratio": 1.4,
-        "net_score": 6,
-        "velocity": 10,
+        "rsi": 51.9,
+        "adx": 16.0,
+        "price": 1121.49,
+        "vol_ratio": 1.33,
+        "net_score": 9,
+        "velocity": 14,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
+        "rs_vs_spy": 2.7,
         "company": "United Rentals, Inc."
       },
       {
-        "ticker": "DB1.DE",
-        "score": 6,
+        "ticker": "OKE",
+        "score": 10,
         "fresh": [
-          "SV+6"
+          "SV+15"
         ],
         "conf": [
+          "VEL+15",
           "ADX>20"
         ],
         "minervini": 8,
-        "rsi": 54.6,
-        "adx": 23.1,
-        "price": 319.8,
-        "vol_ratio": 0.89,
-        "net_score": 7,
-        "velocity": 6,
+        "rsi": 58.1,
+        "adx": 21.8,
+        "price": 89.92,
+        "vol_ratio": 1.11,
+        "net_score": 6,
+        "velocity": 15,
         "hold_days": 5,
-        "mkt": "DE",
+        "mkt": "US",
         "strategy": "signal_velocity",
-        "company": "DEUTSCHE BOERSE AG            N"
+        "company": "ONEOK, Inc."
       }
     ],
     "chokepoint_inflection": [],
     "defensive_rotation": [],
     "cup_handle": [
       {
-        "ticker": "MA",
+        "ticker": "DD",
         "score": 5,
         "fresh": [
           "C&H",
-          "PIV@666.96"
+          "PIV@157.45"
         ],
         "conf": [
-          "CUP30.1%",
-          "HDL4.7%",
-          "RSI50-70",
-          "M\u22656",
-          "VOL1.5x"
-        ],
-        "rsi": 53.9,
-        "adx": 28.8,
-        "vol_ratio": 1.6,
-        "minervini": 8,
-        "price": 663.77,
-        "cup_depth_pct": 30.1,
-        "cup_duration": 195,
-        "handle_depth_pct": 4.7,
-        "handle_duration": 5,
-        "pivot": 666.96,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "company": "Mastercard Incorporated"
-      },
-      {
-        "ticker": "V",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@429.56"
-        ],
-        "conf": [
-          "CUP32.6%",
-          "HDL4.7%",
-          "RSI50-70",
-          "M\u22656",
-          "VOL1.5x"
-        ],
-        "rsi": 55.4,
-        "adx": 27.7,
-        "vol_ratio": 1.83,
-        "minervini": 8,
-        "price": 428.75,
-        "cup_depth_pct": 32.6,
-        "cup_duration": 195,
-        "handle_depth_pct": 4.7,
-        "handle_duration": 5,
-        "pivot": 429.56,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": 1.49,
-        "company": "Visa Inc."
-      },
-      {
-        "ticker": "AJG",
-        "score": 4,
-        "fresh": [
-          "C&H",
-          "PIV@292.5"
-        ],
-        "conf": [
-          "CUP33.8%",
-          "HDL6.0%",
+          "CUP20.8%",
+          "HDL4.6%",
+          "MACD+",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 59.2,
-        "adx": 32.0,
-        "vol_ratio": 1.43,
+        "rsi": 52.0,
+        "adx": 27.2,
+        "vol_ratio": 0.77,
         "minervini": 8,
-        "price": 290.22,
-        "cup_depth_pct": 33.8,
+        "price": 157.45,
+        "cup_depth_pct": 20.8,
         "cup_duration": 195,
-        "handle_depth_pct": 6.0,
+        "handle_depth_pct": 4.6,
         "handle_duration": 5,
-        "pivot": 292.5,
+        "pivot": 157.45,
         "vol_drying": false,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": 2.07,
-        "company": "Arthur J. Gallagher & Co."
+        "company": "DuPont de Nemours, Inc."
+      },
+      {
+        "ticker": "AMGN",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@474.08"
+        ],
+        "conf": [
+          "CUP33.2%",
+          "HDL1.6%",
+          "MACD+",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 52.3,
+        "adx": 29.5,
+        "vol_ratio": 0.96,
+        "minervini": 8,
+        "price": 466.63,
+        "cup_depth_pct": 33.2,
+        "cup_duration": 195,
+        "handle_depth_pct": 1.6,
+        "handle_duration": 5,
+        "pivot": 474.08,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
+        "rs_vs_spy": 1.59,
+        "company": "Amgen Inc."
+      },
+      {
+        "ticker": "SHEL.L",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@3863.09"
+        ],
+        "conf": [
+          "CUP28.9%",
+          "HDL8.1%",
+          "MACD+",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 63.6,
+        "adx": 26.0,
+        "vol_ratio": 0.11,
+        "minervini": 8,
+        "price": 3790.5,
+        "cup_depth_pct": 28.9,
+        "cup_duration": 178,
+        "handle_depth_pct": 8.1,
+        "handle_duration": 22,
+        "pivot": 3863.09,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "UK",
+        "strategy": "cup_handle",
+        "company": "SHELL PLC ORD EUR0.07"
       },
       {
         "ticker": "NDAQ",
         "score": 4,
         "fresh": [
           "C&H",
-          "PIV@109.38"
+          "PIV@111.29"
         ],
         "conf": [
           "CUP30.4%",
-          "HDL3.7%",
+          "HDL4.4%",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 52.7,
-        "adx": 29.1,
-        "vol_ratio": 1.05,
+        "rsi": 53.8,
+        "adx": 29.5,
+        "vol_ratio": 1.18,
         "minervini": 8,
-        "price": 109.38,
+        "price": 111.29,
         "cup_depth_pct": 30.4,
         "cup_duration": 195,
-        "handle_depth_pct": 3.7,
+        "handle_depth_pct": 4.4,
         "handle_duration": 5,
-        "pivot": 109.38,
+        "pivot": 111.29,
         "vol_drying": false,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": 1.74,
         "company": "Nasdaq, Inc."
       },
       {
-        "ticker": "DGE.L",
+        "ticker": "MA",
         "score": 4,
         "fresh": [
           "C&H",
-          "PIV@1948.0"
+          "PIV@666.96"
         ],
         "conf": [
-          "CUP27.3%",
-          "HDL9.8%",
+          "CUP30.1%",
+          "HDL2.9%",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 59.7,
-        "adx": 22.3,
-        "vol_ratio": 0.5,
+        "rsi": 51.3,
+        "adx": 28.7,
+        "vol_ratio": 0.82,
         "minervini": 8,
-        "price": 1937.0,
-        "cup_depth_pct": 27.3,
-        "cup_duration": 179,
-        "handle_depth_pct": 9.8,
-        "handle_duration": 21,
-        "pivot": 1948.0,
+        "price": 661.42,
+        "cup_depth_pct": 30.1,
+        "cup_duration": 195,
+        "handle_depth_pct": 2.9,
+        "handle_duration": 5,
+        "pivot": 666.96,
         "vol_drying": false,
         "hold_days": 10,
-        "mkt": "UK",
+        "mkt": "US",
         "strategy": "cup_handle",
-        "company": "DIAGEO PLC ORD 28 101/108P"
+        "rs_vs_spy": 1.53,
+        "company": "Mastercard Incorporated"
       },
       {
-        "ticker": "UU.L",
+        "ticker": "V",
         "score": 4,
         "fresh": [
           "C&H",
-          "PIV@1581.0"
+          "PIV@429.56"
         ],
         "conf": [
-          "CUP17.8%",
-          "HDL4.6%",
+          "CUP32.6%",
+          "HDL6.4%",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 58.1,
-        "adx": 24.0,
-        "vol_ratio": 0.42,
+        "rsi": 51.4,
+        "adx": 27.4,
+        "vol_ratio": 0.86,
         "minervini": 8,
-        "price": 1576.0,
-        "cup_depth_pct": 17.8,
-        "cup_duration": 179,
-        "handle_depth_pct": 4.6,
-        "handle_duration": 21,
-        "pivot": 1581.0,
+        "price": 424.97,
+        "cup_depth_pct": 32.6,
+        "cup_duration": 192,
+        "handle_depth_pct": 6.4,
+        "handle_duration": 8,
+        "pivot": 429.56,
         "vol_drying": false,
         "hold_days": 10,
-        "mkt": "UK",
+        "mkt": "US",
         "strategy": "cup_handle",
-        "company": "UNITED UTILITIES GROUP PLC ORD "
+        "rs_vs_spy": 1.07,
+        "company": "Visa Inc."
+      },
+      {
+        "ticker": "ERF.PA",
+        "score": 4,
+        "fresh": [
+          "C&H",
+          "PIV@89.04"
+        ],
+        "conf": [
+          "CUP34.6%",
+          "HDL5.2%",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 52.9,
+        "adx": 22.4,
+        "vol_ratio": 0.12,
+        "minervini": 8,
+        "price": 88.64,
+        "cup_depth_pct": 34.6,
+        "cup_duration": 180,
+        "handle_depth_pct": 5.2,
+        "handle_duration": 20,
+        "pivot": 89.04,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "FR",
+        "strategy": "cup_handle",
+        "rs_vs_spy": 2.58,
+        "company": "EUROFINS SCIENT."
       }
     ],
     "darvas_box": [],
@@ -789,34 +834,14 @@
     "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
-    "turtle_soup": [
-      {
-        "ticker": "KDP",
-        "strategy": "turtle_soup",
-        "score": 3,
-        "conf": [
-          "VolSurge",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 36.5,
-        "adx": 21.8,
-        "price": 34.11,
-        "vol_ratio": 1.5,
-        "prior_20d_low": 34.09,
-        "hold_days": 3,
-        "mkt": "US",
-        "company": "Keurig Dr Pepper Inc."
-      }
-    ],
+    "turtle_soup": [],
     "raschke_8020": [],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
     "momentum_burst": [],
     "ma50_reclaim": [
       {
-        "ticker": "MRNA",
+        "ticker": "TRGP",
         "score": 5,
         "fresh": [
           "50SMA_RECLAIM"
@@ -829,17 +854,18 @@
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 41.1,
-        "adx": 22.6,
-        "price": 243.8,
-        "vol_ratio": 3.49,
-        "dist_50sma": 13.09,
+        "rsi": 63.9,
+        "adx": 17.4,
+        "price": 300.56,
+        "vol_ratio": 1.5,
+        "dist_50sma": 4.48,
         "hold_days": 7,
         "mkt": "US",
-        "company": "Moderna, Inc."
+        "rs_vs_spy": 2.26,
+        "company": "Targa Resources, Inc."
       },
       {
-        "ticker": "PKG",
+        "ticker": "URI",
         "score": 5,
         "fresh": [
           "50SMA_RECLAIM"
@@ -852,181 +878,18 @@
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 47.0,
-        "adx": 17.6,
-        "price": 252.07,
-        "vol_ratio": 1.72,
-        "dist_50sma": 4.14,
+        "rsi": 51.9,
+        "adx": 16.0,
+        "price": 1121.49,
+        "vol_ratio": 1.33,
+        "dist_50sma": 4.22,
         "hold_days": 7,
         "mkt": "US",
-        "company": "Packaging Corporation of Americ"
+        "rs_vs_spy": 2.7,
+        "company": "United Rentals, Inc."
       },
       {
         "ticker": "NDSN",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 51.0,
-        "adx": 13.9,
-        "price": 324.98,
-        "vol_ratio": 1.7,
-        "dist_50sma": 0.1,
-        "hold_days": 7,
-        "mkt": "US",
-        "rs_vs_spy": 1.7,
-        "company": "Nordson Corporation"
-      },
-      {
-        "ticker": "GRMN",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 46.2,
-        "adx": 11.2,
-        "price": 287.02,
-        "vol_ratio": 1.68,
-        "dist_50sma": 1.4,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "Garmin Ltd."
-      },
-      {
-        "ticker": "INCY",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 47.4,
-        "adx": 11.1,
-        "price": 120.67,
-        "vol_ratio": 1.68,
-        "dist_50sma": 2.1,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "Incyte Corporation"
-      },
-      {
-        "ticker": "WAB",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 47.0,
-        "adx": 14.8,
-        "price": 293.12,
-        "vol_ratio": 1.52,
-        "dist_50sma": 2.08,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "Westinghouse Air Brake Technolo"
-      },
-      {
-        "ticker": "NUE",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 58.7,
-        "adx": 13.4,
-        "price": 258.87,
-        "vol_ratio": 1.41,
-        "dist_50sma": 2.08,
-        "hold_days": 7,
-        "mkt": "US",
-        "rs_vs_spy": 3.4,
-        "company": "Nucor Corporation"
-      },
-      {
-        "ticker": "UNP",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "ADX>15",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 52.2,
-        "adx": 23.5,
-        "price": 299.06,
-        "vol_ratio": 1.39,
-        "dist_50sma": 3.31,
-        "hold_days": 7,
-        "mkt": "US",
-        "rs_vs_spy": -0.58,
-        "company": "Union Pacific Corporation"
-      },
-      {
-        "ticker": "EMR",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 41.9,
-        "adx": 13.1,
-        "price": 162.72,
-        "vol_ratio": 1.24,
-        "dist_50sma": 1.08,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "Emerson Electric Company"
-      },
-      {
-        "ticker": "EXPD",
         "score": 4,
         "fresh": [
           "50SMA_RECLAIM"
@@ -1034,18 +897,40 @@
         "conf": [
           "50SMA_RECLAIM",
           "VOL\u22651.2x",
-          "M\u22656",
-          "TIGHT<3%"
+          "RSI35-65",
+          "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 67.8,
-        "adx": 12.1,
-        "price": 199.15,
-        "vol_ratio": 1.68,
-        "dist_50sma": 2.77,
+        "rsi": 57.7,
+        "adx": 13.2,
+        "price": 334.99,
+        "vol_ratio": 1.41,
+        "dist_50sma": 3.05,
         "hold_days": 7,
         "mkt": "US",
-        "company": "Expeditors International of Was"
+        "company": "Nordson Corporation"
+      },
+      {
+        "ticker": "GRMN",
+        "score": 4,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "RSI35-65",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 53.1,
+        "adx": 11.5,
+        "price": 292.72,
+        "vol_ratio": 1.26,
+        "dist_50sma": 3.32,
+        "hold_days": 7,
+        "mkt": "US",
+        "company": "Garmin Ltd."
       }
     ],
     "turnover_momentum": [],
@@ -1055,20 +940,20 @@
     "momentum": []
   },
   "sector_excess": {
-    "XLK": -2.11,
-    "XLI": 1.76,
-    "XLV": -0.1,
-    "XLF": -0.24,
-    "XLY": 3.1,
-    "XLP": 1.61,
-    "XLB": 2.1,
-    "XLE": -1.37,
-    "XLC": 3.37,
-    "XLU": 1.75,
-    "XLRE": 1.31
+    "XLK": 0.6,
+    "XLI": 2.75,
+    "XLV": -3.65,
+    "XLF": -2.18,
+    "XLY": 2.88,
+    "XLP": -2.12,
+    "XLB": 0.57,
+    "XLE": -0.82,
+    "XLC": 3.93,
+    "XLU": -0.4,
+    "XLRE": -1.44
   },
-  "spy_ret": -2.84,
-  "elder_impulse_count": 0,
-  "market_regime": "BEAR",
+  "spy_ret": -0.12,
+  "elder_impulse_count": 5,
+  "market_regime": "NEUTRAL",
   "india_mode": false
 }
