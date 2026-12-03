@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-01",
+  "scan_date": "2026-12-03",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,168 +37,200 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [],
-    "pocket_pivot": [
+    "breakout": [
       {
-        "ticker": "FEDERALBNK.NS",
+        "ticker": "KALYANKJIL.NS",
         "mkt": "US",
         "score": 5,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
         "fresh": [
-          "PP"
+          "COIL"
         ],
         "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
+          "VOLdry",
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
         ],
         "minervini": 8,
-        "rsi": 71.8,
+        "rsi": 58.8,
         "adx": 31.5,
-        "price": 377.6,
-        "vol_ratio": 2.27,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "FEDERAL BANK LTD"
-      },
-      {
-        "ticker": "GAIL.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 58.1,
-        "adx": 31.8,
-        "price": 190.63,
-        "vol_ratio": 2.6,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "GAIL (INDIA) LTD"
-      },
-      {
-        "ticker": "LENSKART.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 54.5,
-        "adx": 26.8,
-        "price": 734.15,
-        "vol_ratio": 5.46,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "LENSKART SOLUTIONS LTD"
-      },
-      {
-        "ticker": "ABCAPITAL.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 64.1,
-        "adx": 32.8,
-        "price": 427.15,
-        "vol_ratio": 1.76,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "ADITYA BIRLA CAPITAL LTD."
+        "price": 710.95,
+        "vol_ratio": 0.87,
+        "atr_ratio": 1.18,
+        "vol_5d_ratio": 0.58,
+        "pivot_high": 710.95,
+        "pct_from_piv": 0.0,
+        "strategy": "breakout",
+        "company": "KALYAN JEWELLERS IND LTD"
       },
       {
         "ticker": "ETERNAL.NS",
         "mkt": "US",
-        "score": 5,
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
         "fresh": [
-          "PP"
+          "COIL"
         ],
         "conf": [
-          "RSI45-70",
-          "ADX\u2191",
-          "Near52H",
-          "EMA9>21"
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
         ],
         "minervini": 8,
-        "rsi": 63.4,
-        "adx": 29.3,
-        "price": 381.8,
-        "vol_ratio": 1.38,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
+        "rsi": 58.3,
+        "adx": 30.0,
+        "price": 373.6,
+        "vol_ratio": 0.64,
+        "atr_ratio": 1.05,
+        "vol_5d_ratio": 1.13,
+        "pivot_high": 381.8,
+        "pct_from_piv": -2.1,
+        "strategy": "breakout",
         "company": "ETERNAL LIMITED"
       },
       {
-        "ticker": "AUROPHARMA.NS",
+        "ticker": "GABRIEL.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 53.0,
+        "adx": 21.2,
+        "price": 1450.9,
+        "vol_ratio": 0.34,
+        "atr_ratio": 1.05,
+        "vol_5d_ratio": 0.31,
+        "pivot_high": 1585.1,
+        "pct_from_piv": -8.5,
+        "strategy": "breakout",
+        "company": "GABRIEL INDIA LTD"
+      },
+      {
+        "ticker": "LAURUSLABS.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 58.8,
+        "adx": 22.5,
+        "price": 2571.4,
+        "vol_ratio": 0.59,
+        "atr_ratio": 1.04,
+        "vol_5d_ratio": 1.02,
+        "pivot_high": 2573.7,
+        "pct_from_piv": -0.1,
+        "strategy": "breakout",
+        "company": "LAURUS LABS LIMITED"
+      },
+      {
+        "ticker": "PWL.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 60.4,
+        "adx": 17.4,
+        "price": 136.51,
+        "vol_ratio": 0.29,
+        "atr_ratio": 1.01,
+        "vol_5d_ratio": 0.7,
+        "pivot_high": 139.76,
+        "pct_from_piv": -2.3,
+        "strategy": "breakout",
+        "company": "PHYSICSWALLAH LIMITED"
+      }
+    ],
+    "pocket_pivot": [
+      {
+        "ticker": "GESHIP.NS",
         "mkt": "US",
         "score": 5,
         "fresh": [
           "PP"
         ],
         "conf": [
-          "RSI45-70",
           "ADX\u2191",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 59.9,
-        "adx": 31.8,
-        "price": 1858.0,
-        "vol_ratio": 1.25,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "AUROBINDO PHARMA LTD"
-      },
-      {
-        "ticker": "TVSMOTOR.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
           "VOL1.5x",
           "Near52H",
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 57.2,
-        "adx": 20.5,
-        "price": 4613.9,
-        "vol_ratio": 1.77,
+        "rsi": 83.7,
+        "adx": 26.0,
+        "price": 1662.2,
+        "vol_ratio": 1.59,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "TVS MOTOR COMPANY  LTD"
+        "company": "THE GE SHPG.LTD"
       },
       {
-        "ticker": "LALPATHLAB.NS",
+        "ticker": "GAIL.NS",
         "mkt": "US",
         "score": 4,
         "fresh": [
@@ -210,104 +242,43 @@
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 56.4,
-        "adx": 27.3,
-        "price": 2006.2,
-        "vol_ratio": 1.33,
+        "rsi": 55.2,
+        "adx": 31.2,
+        "price": 190.92,
+        "vol_ratio": 1.1,
         "hold_days": 7,
         "strategy": "pocket_pivot",
         "rs_vs_spy": null,
-        "company": "DR. LAL PATH LABS LTD."
-      },
-      {
-        "ticker": "GLAXO.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 73.1,
-        "adx": 21.8,
-        "price": 2831.8,
-        "vol_ratio": 2.07,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "GLAXOSMITHKLINE PHARMA LT"
-      },
-      {
-        "ticker": "MEESHO.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "EMA9>21"
-        ],
-        "minervini": 6,
-        "rsi": 74.7,
-        "adx": 31.5,
-        "price": 261.81,
-        "vol_ratio": 9.25,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "MEESHO LIMITED"
-      },
-      {
-        "ticker": "SYRMA.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "VOL1.5x"
-        ],
-        "minervini": 8,
-        "rsi": 65.9,
-        "adx": 18.1,
-        "price": 1610.9,
-        "vol_ratio": 1.53,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "SYRMA SGS TECHNOLOGY LTD"
+        "company": "GAIL (INDIA) LTD"
       }
     ],
     "connors_rsi2": [
       {
-        "ticker": "KARURVYSYA.NS",
+        "ticker": "LALPATHLAB.NS",
         "mkt": "US",
-        "score": 1,
+        "score": 3,
         "fresh": [
-          "RSI2=5.3"
+          "RSI2=0.0"
         ],
         "conf": [
-          "ADX>20"
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
         ],
         "minervini": 8,
-        "rsi": 39.6,
-        "rsi2": 5.3,
-        "adx": 23.4,
-        "price": 351.5,
-        "vol_ratio": 2.56,
+        "rsi": 43.1,
+        "rsi2": 0.0,
+        "adx": 27.3,
+        "price": 1990.8,
+        "vol_ratio": 2.09,
         "hold_days": 5,
         "strategy": "connors_rsi2",
-        "company": "KARUR VYSYA BANK LTD"
+        "company": "DR. LAL PATH LABS LTD."
       }
     ],
     "ema_ribbon": [
       {
-        "ticker": "INDIGO.NS",
+        "ticker": "ABCAPITAL.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
@@ -319,542 +290,152 @@
           "ADX>25"
         ],
         "minervini": 8,
-        "rsi": 57.5,
-        "adx": 29.2,
-        "price": 5644.1,
-        "vol_ratio": 1.21,
+        "rsi": 59.3,
+        "adx": 32.7,
+        "price": 421.0,
+        "vol_ratio": 0.96,
         "hold_days": 7,
         "strategy": "ema_ribbon",
         "rs_vs_spy": null,
-        "company": "INTERGLOBE AVIATION LTD"
-      },
-      {
-        "ticker": "LALPATHLAB.NS",
-        "mkt": "US",
-        "score": 2,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "RSI50-70",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 56.4,
-        "adx": 27.3,
-        "price": 2006.2,
-        "vol_ratio": 1.33,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "rs_vs_spy": null,
-        "company": "DR. LAL PATH LABS LTD."
+        "company": "ADITYA BIRLA CAPITAL LTD."
       }
     ],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "BHEL.NS",
-        "score": 12,
-        "fresh": [
-          "SV+15"
-        ],
-        "conf": [
-          "SCORE:9/15",
-          "VEL+15"
-        ],
-        "minervini": 8,
-        "rsi": 58.7,
-        "adx": 10.1,
-        "price": 434.5,
-        "vol_ratio": 1.03,
-        "net_score": 9,
-        "velocity": 15,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "BHEL"
-      },
-      {
-        "ticker": "SYRMA.NS",
-        "score": 10,
+        "ticker": "MOTHERSON.NS",
+        "score": 11,
         "fresh": [
           "SV+9"
         ],
         "conf": [
-          "VEL+9",
-          "VOL1.5x"
+          "SCORE:9/15",
+          "VEL+9"
         ],
         "minervini": 8,
-        "rsi": 65.9,
-        "adx": 18.1,
-        "price": 1610.9,
-        "vol_ratio": 1.53,
-        "net_score": 6,
+        "rsi": 47.8,
+        "adx": 9.7,
+        "price": 167.5,
+        "vol_ratio": 0.66,
+        "net_score": 9,
         "velocity": 9,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": null,
-        "company": "SYRMA SGS TECHNOLOGY LTD"
+        "company": "SAMVRDHNA MTHRSN INTL LTD"
       }
     ],
     "chokepoint_inflection": [],
     "defensive_rotation": [],
     "cup_handle": [
       {
-        "ticker": "GAIL.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@190.63"
-        ],
-        "conf": [
-          "CUP29.7%",
-          "HDL3.0%",
-          "RSI50-70",
-          "M\u22656",
-          "VOL1.5x"
-        ],
-        "rsi": 58.1,
-        "adx": 31.8,
-        "vol_ratio": 2.6,
-        "minervini": 8,
-        "price": 190.63,
-        "cup_depth_pct": 29.7,
-        "cup_duration": 195,
-        "handle_depth_pct": 3.0,
-        "handle_duration": 5,
-        "pivot": 190.63,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": null,
-        "company": "GAIL (INDIA) LTD"
-      },
-      {
-        "ticker": "TVSMOTOR.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@4613.9"
-        ],
-        "conf": [
-          "CUP28.6%",
-          "HDL1.9%",
-          "RSI50-70",
-          "M\u22656",
-          "VOL1.5x"
-        ],
-        "rsi": 57.2,
-        "adx": 20.5,
-        "vol_ratio": 1.77,
-        "minervini": 8,
-        "price": 4613.9,
-        "cup_depth_pct": 28.6,
-        "cup_duration": 195,
-        "handle_depth_pct": 1.9,
-        "handle_duration": 5,
-        "pivot": 4613.9,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": null,
-        "company": "TVS MOTOR COMPANY  LTD"
-      }
-    ],
-    "darvas_box": [],
-    "rs_line": [
-      {
-        "ticker": "COFORGE.NS",
-        "score": 5,
-        "fresh": [
-          "RS-NEW-HIGH"
-        ],
-        "conf": [
-          "RS_LEADS",
-          "NEAR_HIGH",
-          "VOL\u22651.5x",
-          "RSI45-70",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 52.4,
-        "adx": 14.2,
-        "price": 2099.9,
-        "vol_ratio": 7.05,
-        "rs_lead_days": 1,
-        "pct_from_high": 2.0,
-        "hold_days": 7,
-        "strategy": "rs_line",
-        "mkt": "US",
-        "company": "COFORGE LIMITED"
-      },
-      {
-        "ticker": "GAIL.NS",
-        "score": 5,
-        "fresh": [
-          "RS-NEW-HIGH"
-        ],
-        "conf": [
-          "NEAR_HIGH",
-          "VOL\u22651.5x",
-          "RSI45-70",
-          "ADX>20",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 58.1,
-        "adx": 31.8,
-        "price": 190.63,
-        "vol_ratio": 2.6,
-        "rs_lead_days": -1,
-        "pct_from_high": 0.8,
-        "hold_days": 7,
-        "strategy": "rs_line",
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "GAIL (INDIA) LTD"
-      }
-    ],
-    "vcp": [],
-    "williams_pct_r": [
-      {
-        "ticker": "GAIL.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "DeepOversold",
-          "ADX>20",
-          "VOL>avg",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 58.1,
-        "adx": 31.8,
-        "price": 190.63,
-        "vol_ratio": 2.6,
-        "williams_r": -20.9,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "rs_vs_spy": null,
-        "company": "GAIL (INDIA) LTD"
-      },
-      {
-        "ticker": "NYKAA.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "DeepOversold",
-          "ADX>20",
-          "VOL>avg",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 56.4,
-        "adx": 27.4,
-        "price": 361.95,
-        "vol_ratio": 3.14,
-        "williams_r": -33.4,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "FSN E COMMERCE VENTURES"
-      },
-      {
-        "ticker": "BAJFINANCE.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "RSI40-55",
-          "DeepOversold",
-          "ADX>20",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 51.7,
-        "adx": 37.9,
-        "price": 1097.45,
-        "vol_ratio": 0.95,
-        "williams_r": -72.4,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "BAJAJ FINANCE LIMITED"
-      },
-      {
-        "ticker": "PETRONET.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "DeepOversold",
-          "ADX>20",
-          "VOL>avg",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 64.1,
-        "adx": 36.1,
-        "price": 335.0,
-        "vol_ratio": 1.89,
-        "williams_r": -0.0,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "PETRONET LNG LIMITED"
-      }
-    ],
-    "bollinger_pctb": [],
-    "connors_r3": [],
-    "connors_tps": [],
-    "turtle_soup": [],
-    "raschke_8020": [
-      {
-        "ticker": "GAIL.NS",
-        "strategy": "raschke_8020",
-        "score": 4,
-        "conf": [
-          "StrongClose",
-          "VolAboveAvg",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 58.1,
-        "adx": 31.8,
-        "price": 190.63,
-        "vol_ratio": 2.6,
-        "yest_high": 188.9,
-        "hold_days": 2,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "GAIL (INDIA) LTD"
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "strategy": "raschke_8020",
-        "score": 4,
-        "conf": [
-          "StrongClose",
-          "VolAboveAvg",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 56.7,
-        "adx": 19.8,
-        "price": 918.9,
-        "vol_ratio": 1.64,
-        "yest_high": 903.9,
-        "hold_days": 2,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "SONA BLW PRECISION FRGS L"
-      }
-    ],
-    "wyckoff_spring": [],
-    "weinstein_stage2": [],
-    "momentum_burst": [
-      {
-        "ticker": "IGIL.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 71.0,
-        "adx": 54.0,
-        "price": 470.9,
-        "vol_ratio": 3.71,
-        "burst_pct": 9.6,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "INTL GEMOLOGICAL INST LTD"
-      },
-      {
-        "ticker": "URBANCO.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 70.6,
-        "adx": 18.4,
-        "price": 187.86,
-        "vol_ratio": 3.06,
-        "burst_pct": 7.4,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "URBAN COMPANY LIMITED"
-      },
-      {
-        "ticker": "FEDERALBNK.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 71.8,
-        "adx": 31.5,
-        "price": 377.6,
-        "vol_ratio": 2.27,
-        "burst_pct": 4.89,
-        "hold_days": 5,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "FEDERAL BANK LTD"
-      },
-      {
         "ticker": "ABCAPITAL.NS",
         "score": 5,
         "fresh": [
-          "BURST"
+          "C&H",
+          "PIV@427.15"
         ],
         "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
+          "CUP31.2%",
+          "HDL3.9%",
+          "MACD+",
+          "RSI50-70",
+          "M\u22656"
         ],
+        "rsi": 59.3,
+        "adx": 32.7,
+        "vol_ratio": 0.96,
         "minervini": 8,
-        "rsi": 64.1,
-        "adx": 32.8,
-        "price": 427.15,
-        "vol_ratio": 1.76,
-        "burst_pct": 4.11,
-        "hold_days": 5,
+        "price": 421.0,
+        "cup_depth_pct": 31.2,
+        "cup_duration": 195,
+        "handle_depth_pct": 3.9,
+        "handle_duration": 5,
+        "pivot": 427.15,
+        "vol_drying": false,
+        "hold_days": 10,
         "mkt": "US",
+        "strategy": "cup_handle",
         "rs_vs_spy": null,
         "company": "ADITYA BIRLA CAPITAL LTD."
       },
       {
-        "ticker": "SONACOMS.NS",
+        "ticker": "NYKAA.NS",
         "score": 5,
         "fresh": [
-          "BURST"
+          "C&H",
+          "PIV@365.2"
         ],
         "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
+          "CUP34.8%",
+          "HDL4.0%",
+          "VOLdry",
+          "RSI50-70",
+          "M\u22656"
         ],
+        "rsi": 52.8,
+        "adx": 27.9,
+        "vol_ratio": 0.5,
         "minervini": 8,
-        "rsi": 56.7,
-        "adx": 19.8,
-        "price": 918.9,
-        "vol_ratio": 1.64,
-        "burst_pct": 4.54,
-        "hold_days": 5,
+        "price": 360.4,
+        "cup_depth_pct": 34.8,
+        "cup_duration": 187,
+        "handle_depth_pct": 4.0,
+        "handle_duration": 13,
+        "pivot": 365.2,
+        "vol_drying": true,
+        "hold_days": 10,
         "mkt": "US",
+        "strategy": "cup_handle",
+        "company": "FSN E COMMERCE VENTURES"
+      },
+      {
+        "ticker": "GAIL.NS",
+        "score": 4,
+        "fresh": [
+          "C&H",
+          "PIV@190.92"
+        ],
+        "conf": [
+          "CUP29.7%",
+          "HDL3.1%",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 55.2,
+        "adx": 31.2,
+        "vol_ratio": 1.1,
+        "minervini": 8,
+        "price": 190.92,
+        "cup_depth_pct": 29.7,
+        "cup_duration": 195,
+        "handle_depth_pct": 3.1,
+        "handle_duration": 5,
+        "pivot": 190.92,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
         "rs_vs_spy": null,
-        "company": "SONA BLW PRECISION FRGS L"
+        "company": "GAIL (INDIA) LTD"
       }
     ],
+    "darvas_box": [],
+    "rs_line": [],
+    "vcp": [],
+    "williams_pct_r": [],
+    "bollinger_pctb": [],
+    "connors_r3": [],
+    "connors_tps": [],
+    "turtle_soup": [],
+    "raschke_8020": [],
+    "wyckoff_spring": [],
+    "weinstein_stage2": [],
+    "momentum_burst": [],
     "ma50_reclaim": [
       {
-        "ticker": "HAL.NS",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "ADX>15",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 64.0,
-        "adx": 15.5,
-        "price": 5274.2,
-        "vol_ratio": 2.99,
-        "dist_50sma": 9.08,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "HINDUSTAN AERONAUTICS LTD"
-      },
-      {
-        "ticker": "SYRMA.NS",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "ADX>15",
-          "M\u22656",
-          "TIGHT<3%"
-        ],
-        "minervini": 8,
-        "rsi": 65.9,
-        "adx": 18.1,
-        "price": 1610.9,
-        "vol_ratio": 1.53,
-        "dist_50sma": 1.23,
-        "hold_days": 7,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "SYRMA SGS TECHNOLOGY LTD"
-      },
-      {
-        "ticker": "PAYTM.NS",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "ADX>15",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 53.7,
-        "adx": 21.3,
-        "price": 1838.7,
-        "vol_ratio": 1.29,
-        "dist_50sma": 6.05,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "ONE 97 COMMUNICATIONS LTD"
-      },
-      {
-        "ticker": "MOTHERSON.NS",
+        "ticker": "AEGISLOG.NS",
         "score": 4,
         "fresh": [
           "50SMA_RECLAIM"
@@ -862,47 +443,45 @@
         "conf": [
           "50SMA_RECLAIM",
           "VOL\u22651.2x",
-          "RSI35-65",
+          "ADX>15",
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 63.5,
-        "adx": 10.8,
-        "price": 172.93,
-        "vol_ratio": 1.35,
-        "dist_50sma": 7.47,
+        "rsi": 66.6,
+        "adx": 18.6,
+        "price": 1344.8,
+        "vol_ratio": 1.63,
+        "dist_50sma": 4.1,
         "hold_days": 7,
         "mkt": "US",
-        "company": "SAMVRDHNA MTHRSN INTL LTD"
+        "company": "AEGIS LOGISTICS LIMITED"
+      },
+      {
+        "ticker": "GRAPHITE.NS",
+        "score": 3,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 68.4,
+        "adx": 12.4,
+        "price": 820.0,
+        "vol_ratio": 1.51,
+        "dist_50sma": 4.9,
+        "hold_days": 7,
+        "mkt": "US",
+        "company": "GRAPHITE INDIA LTD"
       }
     ],
     "turnover_momentum": [],
     "three_weeks_tight": [
       {
-        "ticker": "GROWW.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "TIGHT<1%",
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 61.5,
-        "adx": 34.5,
-        "price": 224.44,
-        "vol_ratio": 2.15,
-        "spread_pct": 0.97,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "BILLIONBRAINS GARAGE VN L"
-      },
-      {
-        "ticker": "ENGINERSIN.NS",
+        "ticker": "RADICO.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
@@ -914,80 +493,14 @@
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 55.0,
-        "adx": 23.4,
-        "price": 300.15,
-        "vol_ratio": 0.96,
-        "spread_pct": 1.42,
+        "rsi": 52.0,
+        "adx": 17.5,
+        "price": 4598.0,
+        "vol_ratio": 1.49,
+        "spread_pct": 1.46,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "company": "ENGINEERS INDIA LTD"
-      },
-      {
-        "ticker": "INDIGO.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 57.5,
-        "adx": 29.2,
-        "price": 5644.1,
-        "vol_ratio": 1.21,
-        "spread_pct": 1.29,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "rs_vs_spy": null,
-        "company": "INTERGLOBE AVIATION LTD"
-      },
-      {
-        "ticker": "VIJAYA.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 61.0,
-        "adx": 28.2,
-        "price": 1573.6,
-        "vol_ratio": 0.59,
-        "spread_pct": 1.36,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "VIJAYA DIAGNOSTIC CEN LTD"
-      },
-      {
-        "ticker": "SAILIFE.NS",
-        "mkt": "US",
-        "score": 2,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "VOL_DECLINING",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 54.7,
-        "adx": 34.9,
-        "price": 1827.6,
-        "vol_ratio": 0.4,
-        "spread_pct": 1.49,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "SAI LIFE SCIENCES LIMITED"
+        "company": "RADICO KHAITAN LTD"
       }
     ],
     "episodic_pivot": [],
@@ -995,8 +508,8 @@
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": 4.001900902928892,
-  "elder_impulse_count": 18,
-  "market_regime": "BULL",
+  "spy_ret": 1.1131490622385967,
+  "elder_impulse_count": 10,
+  "market_regime": "NEUTRAL",
   "india_mode": true
 }
