@@ -4014,35 +4014,35 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-11-20,BIIB,Biogen Inc.,cup_handle,1,249.59,4,,,22.6,50.6,0.96,,261.44,4.75,1.58,3.9,0.85,0,260.89,4.53,1.51,6.25,-1.72,0,-0.62
 2026-11-20,SJM,The J.M. Smucker Company,cup_handle,4,133.68,4,,,29.1,56.1,1.04,,130.06,-2.71,-0.9,3.9,-6.61,0,130.46,-2.41,-0.8,6.25,-8.66,1,-6.42
 2026-11-20,AJG,Arthur J. Gallagher & Co.,three_weeks_tight,2,279.26,3,,,32.5,50.3,0.97,,292.39,4.7,1.57,3.9,0.8,0,290.22,3.92,1.31,6.25,-2.33,0,-1.63
-2026-11-23,RKFORGE.NS,RAMKRISHNA FORGINGS LTD,breakout,1,749.35,5,,,24.0,61.8,0.31,,782.75,4.46,1.49,,,0,,,,,,,
-2026-11-23,CUPID.NS,CUPID LIMITED,breakout,1,362.15,4,,,20.6,61.6,0.62,,419.95,15.96,5.32,,,0,,,,,,,
-2026-11-23,ACE.NS,ACTION CONST EQUIP LTD,breakout,1,1187.45,4,,,29.6,87.6,0.67,,1343.4,13.13,4.38,,,0,,,,,,,
-2026-11-23,NYKAA.NS,FSN E COMMERCE VENTURES,breakout,2,357.0,4,,,27.8,52.8,0.72,,361.95,1.39,0.46,,,0,,,,,,,
-2026-11-23,KARURVYSYA.NS,KARUR VYSYA BANK LTD,ema_ribbon,1,384.1,3,,,27.9,70.4,1.53,,351.5,-8.49,-2.83,,,1,,,,,,,
-2026-11-23,MEESHO.NS,MEESHO LIMITED,ema_ribbon,2,253.11,2,,,29.8,77.4,1.24,,261.81,3.44,1.15,,,0,,,,,,,
-2026-11-23,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,signal_velocity,2,1777.5,13,,,21.8,61.8,2.47,,1760.5,-0.96,-0.32,,,0,,,,,,,
-2026-11-23,CPPLUS.NS,ADITYA INFOTECH LIMITED,signal_velocity,1,4074.1,6,,,12.7,62.2,0.7,,4312.0,5.84,1.95,,,0,,,,,,,
-2026-11-23,BDX,"Becton, Dickinson and Company",defensive_rotation,1,212.78,5,,,48.1,69.9,0.92,,216.79,1.88,0.63,1.47,0.41,0,,,,,,,
-2026-11-23,LH,Labcorp Holdings Inc.,defensive_rotation,1,367.13,5,,,37.6,62.8,1.13,,370.44,0.9,0.3,1.47,-0.57,0,,,,,,,
-2026-11-23,DUK,Duke Energy Corporation (Holdin,defensive_rotation,1,129.78,5,,,45.8,58.1,1.09,,130.88,0.85,0.28,1.47,-0.62,0,,,,,,,
-2026-11-23,SJM,The J.M. Smucker Company,defensive_rotation,1,133.68,5,,,29.1,56.1,1.07,,130.46,-2.41,-0.8,1.47,-3.88,0,,,,,,,
-2026-11-23,CL,Colgate-Palmolive Company,defensive_rotation,1,98.71,5,,,36.3,53.6,1.18,,98.7,-0.01,-0.0,1.47,-1.48,0,,,,,,,
-2026-11-23,CHD,"Church & Dwight Company, Inc.",defensive_rotation,1,110.84,5,,,42.4,51.8,1.01,,111.42,0.52,0.17,1.47,-0.95,0,,,,,,,
-2026-11-23,GIS,"General Mills, Inc.",defensive_rotation,1,35.74,4,,,21.0,55.1,1.72,,34.39,-3.78,-1.26,1.47,-5.25,1,,,,,,,
-2026-11-23,AEE,Ameren Corporation,defensive_rotation,1,111.93,4,,,44.9,52.0,1.12,,113.99,1.84,0.61,1.47,0.37,0,,,,,,,
-2026-11-23,AVA,Avista Corporation,defensive_rotation,1,39.85,4,,,37.3,61.1,0.86,,39.82,-0.08,-0.03,1.47,-1.55,0,,,,,,,
-2026-11-23,EVRG,"Evergy, Inc.",defensive_rotation,1,85.93,4,,,23.9,50.7,0.95,,87.02,1.27,0.42,1.47,-0.2,0,,,,,,,
-2026-11-23,HCA,"HCA Healthcare, Inc.",defensive_rotation,1,475.57,3,,,24.0,52.3,1.05,,490.66,3.17,1.06,1.47,1.7,0,,,,,,,
-2026-11-23,NYKAA.NS,FSN E COMMERCE VENTURES,cup_handle,2,357.0,5,,,27.8,52.8,0.72,,361.95,1.39,0.46,,,0,,,,,,,
-2026-11-23,HONASA.NS,HONASA CONSUMER LIMITED,vcp,1,539.75,4,,,30.2,84.1,1.7,,531.9,-1.45,-0.48,,,0,,,,,,,
-2026-11-23,MEESHO.NS,MEESHO LIMITED,vcp,2,253.11,3,,,29.8,77.4,1.24,,261.81,3.44,1.15,,,0,,,,,,,
-2026-11-23,POONAWALLA.NS,POONAWALLA FINCORP LTD,weinstein_stage2,1,517.4,5,,,34.1,73.1,4.31,,503.9,-2.61,-0.87,,,0,,,,,,,
-2026-11-23,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,weinstein_stage2,1,1095.5,4,,,37.8,72.3,2.1,,1097.45,0.18,0.06,,,0,,,,,,,
-2026-11-23,GAIL.NS,GAIL (INDIA) LTD,weinstein_stage2,1,185.6,4,,,36.4,65.1,2.01,,190.63,2.71,0.9,,,0,,,,,,,
-2026-11-23,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,ma50_reclaim,2,1777.5,5,,,21.8,61.8,2.47,,1760.5,-0.96,-0.32,,,0,,,,,,,
-2026-11-23,VIJAYA.NS,VIJAYA DIAGNOSTIC CEN LTD,ma50_reclaim,1,1572.6,5,,,20.6,64.3,1.99,,1573.6,0.06,0.02,,,0,,,,,,,
-2026-11-23,PWL.NS,PHYSICSWALLAH LIMITED,ma50_reclaim,1,139.76,4,,,16.9,65.5,1.44,,137.95,-1.3,-0.43,,,0,,,,,,,
-2026-11-23,GLAND.NS,GLAND PHARMA LIMITED,three_weeks_tight,1,3297.4,2,,,33.6,66.1,0.38,,3468.8,5.2,1.73,,,0,,,,,,,
+2026-11-23,RKFORGE.NS,RAMKRISHNA FORGINGS LTD,breakout,1,749.35,5,,,24.0,61.8,0.31,,782.75,4.46,1.49,,,0,817.75,9.13,3.04,2.28,6.85,0,-1.91
+2026-11-23,CUPID.NS,CUPID LIMITED,breakout,1,362.15,4,,,20.6,61.6,0.62,,419.95,15.96,5.32,,,0,429.15,18.5,6.17,2.28,16.22,0,-1.21
+2026-11-23,ACE.NS,ACTION CONST EQUIP LTD,breakout,1,1187.45,4,,,29.6,87.6,0.67,,1343.4,13.13,4.38,,,0,1322.2,11.35,3.78,2.28,9.07,0,-2.16
+2026-11-23,NYKAA.NS,FSN E COMMERCE VENTURES,breakout,2,357.0,4,,,27.8,52.8,0.72,,361.95,1.39,0.46,,,0,365.0,2.24,0.75,2.28,-0.04,0,-2.16
+2026-11-23,KARURVYSYA.NS,KARUR VYSYA BANK LTD,ema_ribbon,1,384.1,3,,,27.9,70.4,1.53,,351.5,-8.49,-2.83,,,1,332.0,-13.56,-4.52,2.28,-15.84,1,-14.37
+2026-11-23,MEESHO.NS,MEESHO LIMITED,ema_ribbon,2,253.11,2,,,29.8,77.4,1.24,,261.81,3.44,1.15,,,0,264.8,4.62,1.54,2.28,2.34,0,-1.7
+2026-11-23,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,signal_velocity,2,1777.5,13,,,21.8,61.8,2.47,,1760.5,-0.96,-0.32,,,0,1755.2,-1.25,-0.42,2.28,-3.53,0,-2.78
+2026-11-23,CPPLUS.NS,ADITYA INFOTECH LIMITED,signal_velocity,1,4074.1,6,,,12.7,62.2,0.7,,4312.0,5.84,1.95,,,0,4329.8999,6.28,2.09,2.28,4.0,0,-2.02
+2026-11-23,BDX,"Becton, Dickinson and Company",defensive_rotation,1,212.78,5,,,48.1,69.9,0.92,,216.79,1.88,0.63,1.47,0.41,0,212.815,0.02,0.01,2.28,-2.26,0,-0.51
+2026-11-23,LH,Labcorp Holdings Inc.,defensive_rotation,1,367.13,5,,,37.6,62.8,1.13,,370.44,0.9,0.3,1.47,-0.57,0,377.28,2.76,0.92,2.28,0.48,0,-0.08
+2026-11-23,DUK,Duke Energy Corporation (Holdin,defensive_rotation,1,129.78,5,,,45.8,58.1,1.09,,130.88,0.85,0.28,1.47,-0.62,0,130.59,0.62,0.21,2.28,-1.66,0,-1.43
+2026-11-23,SJM,The J.M. Smucker Company,defensive_rotation,1,133.68,5,,,29.1,56.1,1.07,,130.46,-2.41,-0.8,1.47,-3.88,0,131.25,-1.82,-0.61,2.28,-4.1,1,-6.42
+2026-11-23,CL,Colgate-Palmolive Company,defensive_rotation,1,98.71,5,,,36.3,53.6,1.18,,98.7,-0.01,-0.0,1.47,-1.48,0,97.595,-1.13,-0.38,2.28,-3.41,1,-3.78
+2026-11-23,CHD,"Church & Dwight Company, Inc.",defensive_rotation,1,110.84,5,,,42.4,51.8,1.01,,111.42,0.52,0.17,1.47,-0.95,0,112.35,1.36,0.45,2.28,-0.92,0,-1.66
+2026-11-23,GIS,"General Mills, Inc.",defensive_rotation,1,35.74,4,,,21.0,55.1,1.72,,34.39,-3.78,-1.26,1.47,-5.25,1,32.865,-8.04,-2.68,2.28,-10.32,1,-8.79
+2026-11-23,AEE,Ameren Corporation,defensive_rotation,1,111.93,4,,,44.9,52.0,1.12,,113.99,1.84,0.61,1.47,0.37,0,113.44,1.35,0.45,2.28,-0.93,0,-0.11
+2026-11-23,AVA,Avista Corporation,defensive_rotation,1,39.85,4,,,37.3,61.1,0.86,,39.82,-0.08,-0.03,1.47,-1.55,0,39.17,-1.71,-0.57,2.28,-3.99,1,-3.01
+2026-11-23,EVRG,"Evergy, Inc.",defensive_rotation,1,85.93,4,,,23.9,50.7,0.95,,87.02,1.27,0.42,1.47,-0.2,0,87.87,2.26,0.75,2.28,-0.02,0,-0.16
+2026-11-23,HCA,"HCA Healthcare, Inc.",defensive_rotation,1,475.57,3,,,24.0,52.3,1.05,,490.66,3.17,1.06,1.47,1.7,0,451.45,-5.07,-1.69,2.28,-7.35,1,-5.62
+2026-11-23,NYKAA.NS,FSN E COMMERCE VENTURES,cup_handle,2,357.0,5,,,27.8,52.8,0.72,,361.95,1.39,0.46,,,0,365.0,2.24,0.75,2.28,-0.04,0,-2.16
+2026-11-23,HONASA.NS,HONASA CONSUMER LIMITED,vcp,1,539.75,4,,,30.2,84.1,1.7,,531.9,-1.45,-0.48,,,0,548.0,1.53,0.51,2.28,-0.75,1,-5.93
+2026-11-23,MEESHO.NS,MEESHO LIMITED,vcp,2,253.11,3,,,29.8,77.4,1.24,,261.81,3.44,1.15,,,0,264.8,4.62,1.54,2.28,2.34,0,-1.7
+2026-11-23,POONAWALLA.NS,POONAWALLA FINCORP LTD,weinstein_stage2,1,517.4,5,,,34.1,73.1,4.31,,503.9,-2.61,-0.87,,,0,499.15,-3.53,-1.18,2.28,-5.81,1,-5.25
+2026-11-23,BAJFINANCE.NS,BAJAJ FINANCE LIMITED,weinstein_stage2,1,1095.5,4,,,37.8,72.3,2.1,,1097.45,0.18,0.06,,,0,1091.1,-0.4,-0.13,2.28,-2.68,0,-1.78
+2026-11-23,GAIL.NS,GAIL (INDIA) LTD,weinstein_stage2,1,185.6,4,,,36.4,65.1,2.01,,190.63,2.71,0.9,,,0,189.96,2.35,0.78,2.28,0.07,0,-0.7
+2026-11-23,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,ma50_reclaim,2,1777.5,5,,,21.8,61.8,2.47,,1760.5,-0.96,-0.32,,,0,1755.2,-1.25,-0.42,2.28,-3.53,0,-2.78
+2026-11-23,VIJAYA.NS,VIJAYA DIAGNOSTIC CEN LTD,ma50_reclaim,1,1572.6,5,,,20.6,64.3,1.99,,1573.6,0.06,0.02,,,0,1598.4,1.64,0.55,2.28,-0.64,0,-2.57
+2026-11-23,PWL.NS,PHYSICSWALLAH LIMITED,ma50_reclaim,1,139.76,4,,,16.9,65.5,1.44,,137.95,-1.3,-0.43,,,0,138.33,-1.02,-0.34,2.28,-3.3,1,-6.37
+2026-11-23,GLAND.NS,GLAND PHARMA LIMITED,three_weeks_tight,1,3297.4,2,,,33.6,66.1,0.38,,3468.8,5.2,1.73,,,0,3471.8,5.29,1.76,2.28,3.01,0,-0.65
 2026-11-24,SJM,The J.M. Smucker Company,pocket_pivot,4,133.68,5,,,29.1,56.1,1.07,,130.46,-2.41,-0.8,1.97,-4.38,0,,,,,,,
 2026-11-24,SJM,The J.M. Smucker Company,ema_ribbon,4,133.68,2,,,29.1,56.1,1.07,,130.46,-2.41,-0.8,1.97,-4.38,0,,,,,,,
 2026-11-24,SAN.PA,SANOFI,defensive_rotation,1,84.92,5,,,36.2,63.7,0.94,,99.78,17.5,5.83,,,0,,,,,,,
@@ -4441,3 +4441,32 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-12-03,AEGISLOG.NS,AEGIS LOGISTICS LIMITED,ma50_reclaim,1,1344.8,4,,,18.6,66.6,1.63,,,,,,,,,,,,,,
 2026-12-03,GRAPHITE.NS,GRAPHITE INDIA LTD,ma50_reclaim,1,820.0,3,,,12.4,68.4,1.51,,,,,,,,,,,,,,
 2026-12-03,RADICO.NS,RADICO KHAITAN LTD,three_weeks_tight,1,4598.0,3,,,17.5,52.0,1.49,,,,,,,,,,,,,,
+2026-12-03,CSX,CSX Corporation,breakout,1,52.47,5,,,17.1,51.4,0.14,,,,,,,,,,,,,,
+2026-12-03,ERF.PA,EUROFINS SCIENT.,breakout,2,89.56,5,,,23.6,56.3,0.27,,,,,,,,,,,,,,
+2026-12-03,AMGN,Amgen Inc.,breakout,2,478.14,4,,,31.5,56.6,0.13,,,,,,,,,,,,,,
+2026-12-03,MMM,3M Company,breakout,1,191.0,4,,,29.0,61.1,0.14,,,,,,,,,,,,,,
+2026-12-03,BBY,"Best Buy Co., Inc.",breakout,1,104.61,4,,,18.1,52.7,0.18,,,,,,,,,,,,,,
+2026-12-03,CBOE,"Cboe Global Markets, Inc.",breakout,1,370.61,4,,,32.4,51.8,0.15,,,,,,,,,,,,,,
+2026-12-03,AJG,Arthur J. Gallagher & Co.,breakout,2,284.75,4,,,28.3,55.9,0.14,,,,,,,,,,,,,,
+2026-12-03,CHD,"Church & Dwight Company, Inc.",breakout,2,112.35,4,,,31.8,52.8,0.16,,,,,,,,,,,,,,
+2026-12-03,MA,Mastercard Incorporated,breakout,2,665.05,4,,,28.5,55.7,0.26,,,,,,,,,,,,,,
+2026-12-03,DGX,Quest Diagnostics Incorporated,breakout,2,266.0,4,,,17.8,59.6,0.28,,,,,,,,,,,,,,
+2026-12-03,DGE.L,DIAGEO PLC ORD 28 101/108P,breakout,1,1986.0,4,,,24.4,59.9,0.62,,,,,,,,,,,,,,
+2026-12-03,HSX.L,HISCOX LTD ORD 6.5P (DI),breakout,2,1964.0,4,,,22.4,53.0,0.37,,,,,,,,,,,,,,
+2026-12-03,REL.L,RELX PLC ORD 14 51/116P,breakout,1,3085.0,4,,,21.7,51.6,0.35,,,,,,,,,,,,,,
+2026-12-03,UU.L,UNITED UTILITIES GROUP PLC ORD ,breakout,1,1602.0,4,,,28.4,56.2,0.23,,,,,,,,,,,,,,
+2026-12-03,ENX.PA,EURONEXT,breakout,1,172.6,4,,,17.6,58.0,0.24,,,,,,,,,,,,,,
+2026-12-03,FAST,Fastenal Company,signal_velocity,1,53.87,11,,,13.4,41.4,0.18,,,,,,,,,,,,,,
+2026-12-03,J,Jacobs Solutions Inc.,signal_velocity,1,155.17,11,,,20.3,46.0,0.1,,,,,,,,,,,,,,
+2026-12-03,FTNT,"Fortinet, Inc.",signal_velocity,1,168.35,6,,,27.9,79.5,0.65,,,,,,,,,,,,,,
+2026-12-03,AMGN,Amgen Inc.,cup_handle,2,478.14,5,,,31.5,56.6,0.13,,,,,,,,,,,,,,
+2026-12-03,AJG,Arthur J. Gallagher & Co.,cup_handle,2,284.75,5,,,28.3,55.9,0.14,,,,,,,,,,,,,,
+2026-12-03,DD,"DuPont de Nemours, Inc.",cup_handle,1,158.32,5,,,27.1,57.1,0.1,,,,,,,,,,,,,,
+2026-12-03,MA,Mastercard Incorporated,cup_handle,2,665.05,5,,,28.5,55.7,0.26,,,,,,,,,,,,,,
+2026-12-03,V,Visa Inc.,cup_handle,1,431.15,5,,,27.3,57.4,0.25,,,,,,,,,,,,,,
+2026-12-03,SHEL.L,SHELL PLC ORD EUR0.07,cup_handle,1,3769.5,5,,,25.2,55.3,0.41,,,,,,,,,,,,,,
+2026-12-03,ERF.PA,EUROFINS SCIENT.,cup_handle,2,89.56,5,,,23.6,56.3,0.27,,,,,,,,,,,,,,
+2026-12-03,CHD,"Church & Dwight Company, Inc.",cup_handle,2,112.35,4,,,31.8,52.8,0.16,,,,,,,,,,,,,,
+2026-12-03,DGX,Quest Diagnostics Incorporated,cup_handle,2,266.0,4,,,17.8,59.6,0.28,,,,,,,,,,,,,,
+2026-12-03,BIIB,Biogen Inc.,momentum_burst,1,301.14,4,,,31.2,76.1,2.14,,,,,,,,,,,,,,
+2026-12-03,HSX.L,HISCOX LTD ORD 6.5P (DI),three_weeks_tight,2,1964.0,3,,,22.4,53.0,0.37,,,,,,,,,,,,,,
