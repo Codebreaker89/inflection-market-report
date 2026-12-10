@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-09",
+  "scan_date": "2026-12-10",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,177 +37,7 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [
-      {
-        "ticker": "COFORGE.NS",
-        "mkt": "US",
-        "score": 5,
-        "phase": "COIL",
-        "coil_sigs": [
-          "VOLdry",
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "VOLdry",
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 69.0,
-        "adx": 16.6,
-        "price": 2278.0,
-        "vol_ratio": 0.31,
-        "atr_ratio": 1.1,
-        "vol_5d_ratio": 0.56,
-        "pivot_high": 2278.0,
-        "pct_from_piv": 0.0,
-        "strategy": "breakout",
-        "company": "COFORGE LIMITED"
-      },
-      {
-        "ticker": "KALYANKJIL.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "VOLdry",
-          "NearPiv",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "VOLdry",
-          "NearPiv",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 64.5,
-        "adx": 33.3,
-        "price": 709.1,
-        "vol_ratio": 0.47,
-        "atr_ratio": 1.03,
-        "vol_5d_ratio": 0.63,
-        "pivot_high": 710.95,
-        "pct_from_piv": -0.3,
-        "strategy": "breakout",
-        "company": "KALYAN JEWELLERS IND LTD"
-      },
-      {
-        "ticker": "INDIGO.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 58.3,
-        "adx": 22.7,
-        "price": 5655.0,
-        "vol_ratio": 0.65,
-        "atr_ratio": 0.97,
-        "vol_5d_ratio": 0.76,
-        "pivot_high": 5720.0,
-        "pct_from_piv": -1.1,
-        "strategy": "breakout",
-        "rs_vs_spy": -0.31,
-        "company": "INTERGLOBE AVIATION LTD"
-      },
-      {
-        "ticker": "TVSMOTOR.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 51.8,
-        "adx": 21.8,
-        "price": 4404.1,
-        "vol_ratio": 0.85,
-        "atr_ratio": 1.04,
-        "vol_5d_ratio": 0.76,
-        "pivot_high": 4613.9,
-        "pct_from_piv": -4.5,
-        "strategy": "breakout",
-        "rs_vs_spy": -4.06,
-        "company": "TVS MOTOR COMPANY  LTD"
-      },
-      {
-        "ticker": "WELSPUNLIV.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "VOLdry",
-          "NearPiv",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "VOLdry",
-          "NearPiv",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 78.3,
-        "adx": 31.9,
-        "price": 291.9,
-        "vol_ratio": 0.32,
-        "atr_ratio": 0.95,
-        "vol_5d_ratio": 0.49,
-        "pivot_high": 291.9,
-        "pct_from_piv": 0.0,
-        "strategy": "breakout",
-        "company": "WELSPUN LIVING LIMITED"
-      }
-    ],
+    "breakout": [],
     "pocket_pivot": [
       {
         "ticker": "ETERNAL.NS",
@@ -226,10 +56,10 @@
         "rsi": 70.5,
         "adx": 34.1,
         "price": 402.35,
-        "vol_ratio": 3.35,
+        "vol_ratio": 3.31,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": 8.58,
+        "rs_vs_spy": null,
         "company": "ETERNAL LIMITED"
       },
       {
@@ -252,7 +82,7 @@
         "vol_ratio": 4.62,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": 7.06,
+        "rs_vs_spy": null,
         "company": "PHYSICSWALLAH LIMITED"
       }
     ],
@@ -281,12 +111,41 @@
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": 8.43,
+        "rs_vs_spy": null,
         "company": "ENGINEERS INDIA LTD"
       }
     ],
     "chokepoint_inflection": [],
-    "defensive_rotation": [],
+    "defensive_rotation": [
+      {
+        "ticker": "WPM",
+        "sector": "Gold",
+        "sector_etf": "GLD",
+        "score": 5,
+        "fresh": [
+          "ROT:GLD",
+          "ETF+5.48%vsS&P"
+        ],
+        "conf": [
+          "RS+11.3%",
+          "vsETF+5.9%",
+          "MACD+",
+          ">SMA200",
+          "M\u22653"
+        ],
+        "rsi": 66.4,
+        "adx": 17.6,
+        "vol_ratio": 0.95,
+        "minervini": 4,
+        "price": 134.61,
+        "rs_vs_spy": 11.34,
+        "rs_vs_sector": 5.86,
+        "mkt": "US",
+        "hold_days": 10,
+        "strategy": "defensive_rotation",
+        "company": "Wheaton Precious Metals Corp"
+      }
+    ],
     "cup_handle": [
       {
         "ticker": "LGEINDIA.NS",
@@ -316,8 +175,38 @@
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": -0.49,
+        "rs_vs_spy": null,
         "company": "LG ELECTRONICS INDIA LTD"
+      },
+      {
+        "ticker": "TVSMOTOR.NS",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@4404.1"
+        ],
+        "conf": [
+          "CUP28.8%",
+          "HDL0.9%",
+          "VOLdry",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 51.8,
+        "adx": 21.8,
+        "vol_ratio": 0.8,
+        "minervini": 8,
+        "price": 4404.1,
+        "cup_depth_pct": 28.8,
+        "cup_duration": 195,
+        "handle_depth_pct": 0.9,
+        "handle_duration": 5,
+        "pivot": 4404.1,
+        "vol_drying": true,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
+        "company": "TVS MOTOR COMPANY  LTD"
       },
       {
         "ticker": "INDIGO.NS",
@@ -347,39 +236,7 @@
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": -0.31,
         "company": "INTERGLOBE AVIATION LTD"
-      },
-      {
-        "ticker": "TVSMOTOR.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@4404.1"
-        ],
-        "conf": [
-          "CUP28.8%",
-          "HDL0.9%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 51.8,
-        "adx": 21.8,
-        "vol_ratio": 0.85,
-        "minervini": 8,
-        "price": 4404.1,
-        "cup_depth_pct": 28.8,
-        "cup_duration": 195,
-        "handle_depth_pct": 0.9,
-        "handle_duration": 5,
-        "pivot": 4404.1,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": -4.06,
-        "company": "TVS MOTOR COMPANY  LTD"
       }
     ],
     "darvas_box": [],
@@ -428,7 +285,7 @@
         "rsi": 77.0,
         "adx": 25.5,
         "price": 15817.0,
-        "vol_ratio": 1.1,
+        "vol_ratio": 1.09,
         "n_contractions": 3,
         "final_pct": 4.45,
         "base_high": 16199.0,
@@ -462,7 +319,7 @@
         "mkt": "US",
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
-        "rs_vs_spy": 8.43,
+        "rs_vs_spy": null,
         "company": "ENGINEERS INDIA LTD"
       },
       {
@@ -481,7 +338,7 @@
         "rsi": 68.0,
         "adx": 18.1,
         "price": 20200.0,
-        "vol_ratio": 0.96,
+        "vol_ratio": 0.94,
         "n_contractions": 3,
         "final_pct": 4.77,
         "base_high": 20880.0,
@@ -566,7 +423,7 @@
         "yest_high": 311.9,
         "hold_days": 2,
         "mkt": "US",
-        "rs_vs_spy": 8.43,
+        "rs_vs_spy": null,
         "company": "ENGINEERS INDIA LTD"
       }
     ],
@@ -593,7 +450,7 @@
         "burst_pct": 6.7,
         "hold_days": 5,
         "mkt": "US",
-        "rs_vs_spy": 7.06,
+        "rs_vs_spy": null,
         "company": "PHYSICSWALLAH LIMITED"
       },
       {
@@ -612,11 +469,11 @@
         "rsi": 70.5,
         "adx": 34.1,
         "price": 402.35,
-        "vol_ratio": 3.35,
+        "vol_ratio": 3.31,
         "burst_pct": 6.05,
         "hold_days": 5,
         "mkt": "US",
-        "rs_vs_spy": 8.58,
+        "rs_vs_spy": null,
         "company": "ETERNAL LIMITED"
       },
       {
@@ -636,7 +493,7 @@
         "rsi": 66.9,
         "adx": 41.3,
         "price": 105.7,
-        "vol_ratio": 2.47,
+        "vol_ratio": 2.46,
         "burst_pct": 5.57,
         "hold_days": 5,
         "mkt": "US",
@@ -686,7 +543,7 @@
         "burst_pct": 5.05,
         "hold_days": 5,
         "mkt": "US",
-        "rs_vs_spy": 8.43,
+        "rs_vs_spy": null,
         "company": "ENGINEERS INDIA LTD"
       },
       {
@@ -736,7 +593,7 @@
         "spread_pct": 0.86,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "rs_vs_spy": -0.49,
+        "rs_vs_spy": null,
         "company": "LG ELECTRONICS INDIA LTD"
       }
     ],
