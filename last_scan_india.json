@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-10",
+  "scan_date": "2026-12-11",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -38,201 +38,127 @@
   ],
   "results_by_strategy": {
     "breakout": [],
-    "pocket_pivot": [
+    "pocket_pivot": [],
+    "connors_rsi2": [
       {
-        "ticker": "ETERNAL.NS",
+        "ticker": "SYRMA.NS",
         "mkt": "US",
-        "score": 5,
+        "score": 2,
         "fresh": [
-          "PP"
+          "RSI2=0.0"
         ],
         "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
+          "RSI14>40",
+          "Near52H"
         ],
         "minervini": 8,
-        "rsi": 70.5,
-        "adx": 34.1,
-        "price": 402.35,
-        "vol_ratio": 3.31,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
+        "rsi": 65.3,
+        "rsi2": 0.0,
+        "adx": 18.3,
+        "price": 1636.4,
+        "vol_ratio": 1.71,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
         "rs_vs_spy": null,
-        "company": "ETERNAL LIMITED"
-      },
-      {
-        "ticker": "PWL.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 71.8,
-        "adx": 17.3,
-        "price": 147.16,
-        "vol_ratio": 4.62,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": null,
-        "company": "PHYSICSWALLAH LIMITED"
+        "company": "SYRMA SGS TECHNOLOGY LTD"
       }
     ],
-    "connors_rsi2": [],
-    "ema_ribbon": [],
+    "ema_ribbon": [
+      {
+        "ticker": "NYKAA.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 56.9,
+        "adx": 34.1,
+        "price": 370.1,
+        "vol_ratio": 0.87,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "FSN E COMMERCE VENTURES"
+      },
+      {
+        "ticker": "TECHM.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 65.7,
+        "adx": 32.4,
+        "price": 947.8,
+        "vol_ratio": 1.17,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "TECH MAHINDRA LIMITED"
+      }
+    ],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "ENGINERSIN.NS",
-        "score": 7,
+        "ticker": "CGCL.NS",
+        "score": 10,
         "fresh": [
-          "SV+6"
+          "SV+12"
         ],
         "conf": [
-          "VOL1.5x",
-          "ADX>20"
+          "VEL+12"
         ],
         "minervini": 8,
-        "rsi": 58.0,
-        "adx": 23.0,
-        "price": 318.15,
-        "vol_ratio": 2.11,
+        "rsi": 50.2,
+        "adx": 18.4,
+        "price": 239.97,
+        "vol_ratio": 1.25,
         "net_score": 7,
-        "velocity": 6,
+        "velocity": 12,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "rs_vs_spy": null,
-        "company": "ENGINEERS INDIA LTD"
+        "company": "CAPRI GLOBAL CAPITAL LTD"
       }
     ],
     "chokepoint_inflection": [],
-    "defensive_rotation": [
-      {
-        "ticker": "WPM",
-        "sector": "Gold",
-        "sector_etf": "GLD",
-        "score": 5,
-        "fresh": [
-          "ROT:GLD",
-          "ETF+5.48%vsS&P"
-        ],
-        "conf": [
-          "RS+11.3%",
-          "vsETF+5.9%",
-          "MACD+",
-          ">SMA200",
-          "M\u22653"
-        ],
-        "rsi": 66.4,
-        "adx": 17.6,
-        "vol_ratio": 0.95,
-        "minervini": 4,
-        "price": 134.61,
-        "rs_vs_spy": 11.34,
-        "rs_vs_sector": 5.86,
-        "mkt": "US",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "Wheaton Precious Metals Corp"
-      }
-    ],
+    "defensive_rotation": [],
     "cup_handle": [
       {
-        "ticker": "LGEINDIA.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@1764.4"
-        ],
-        "conf": [
-          "CUP27.5%",
-          "HDL1.8%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 62.6,
-        "adx": 16.2,
-        "vol_ratio": 0.31,
-        "minervini": 8,
-        "price": 1764.4,
-        "cup_depth_pct": 27.5,
-        "cup_duration": 195,
-        "handle_depth_pct": 1.8,
-        "handle_duration": 5,
-        "pivot": 1764.4,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": null,
-        "company": "LG ELECTRONICS INDIA LTD"
-      },
-      {
-        "ticker": "TVSMOTOR.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@4404.1"
-        ],
-        "conf": [
-          "CUP28.8%",
-          "HDL0.9%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 51.8,
-        "adx": 21.8,
-        "vol_ratio": 0.8,
-        "minervini": 8,
-        "price": 4404.1,
-        "cup_depth_pct": 28.8,
-        "cup_duration": 195,
-        "handle_depth_pct": 0.9,
-        "handle_duration": 5,
-        "pivot": 4404.1,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "company": "TVS MOTOR COMPANY  LTD"
-      },
-      {
         "ticker": "INDIGO.NS",
-        "score": 5,
+        "score": 4,
         "fresh": [
           "C&H",
-          "PIV@5675.0"
+          "PIV@5720.0"
         ],
         "conf": [
-          "CUP31.1%",
-          "HDL3.6%",
-          "VOLdry",
+          "CUP30.4%",
+          "HDL4.4%",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 58.3,
-        "adx": 22.7,
-        "vol_ratio": 0.65,
+        "rsi": 60.2,
+        "adx": 22.8,
+        "vol_ratio": 0.53,
         "minervini": 8,
-        "price": 5655.0,
-        "cup_depth_pct": 31.1,
-        "cup_duration": 192,
-        "handle_depth_pct": 3.6,
-        "handle_duration": 8,
-        "pivot": 5675.0,
-        "vol_drying": true,
+        "price": 5664.0,
+        "cup_depth_pct": 30.4,
+        "cup_duration": 185,
+        "handle_depth_pct": 4.4,
+        "handle_duration": 15,
+        "pivot": 5720.0,
+        "vol_drying": false,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
@@ -240,8 +166,62 @@
       }
     ],
     "darvas_box": [],
-    "rs_line": [],
+    "rs_line": [
+      {
+        "ticker": "ENGINERSIN.NS",
+        "score": 5,
+        "fresh": [
+          "RS-NEW-HIGH"
+        ],
+        "conf": [
+          "NEAR_HIGH",
+          "VOL\u22651.5x",
+          "RSI45-70",
+          "ADX>20",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 52.1,
+        "adx": 23.5,
+        "price": 311.25,
+        "vol_ratio": 1.79,
+        "rs_lead_days": -1,
+        "pct_from_high": 2.2,
+        "hold_days": 7,
+        "strategy": "rs_line",
+        "mkt": "US",
+        "rs_vs_spy": null,
+        "company": "ENGINEERS INDIA LTD"
+      }
+    ],
     "vcp": [
+      {
+        "ticker": "SOLARINDS.NS",
+        "score": 5,
+        "fresh": [
+          "VCP-3C"
+        ],
+        "conf": [
+          "TightFinal",
+          "VolDry",
+          "NearPivot",
+          "RSI50-65",
+          "M\u22657"
+        ],
+        "minervini": 8,
+        "rsi": 64.1,
+        "adx": 18.8,
+        "price": 20105.0,
+        "vol_ratio": 1.1,
+        "n_contractions": 3,
+        "final_pct": 4.77,
+        "base_high": 20880.0,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "vcp",
+        "spy_regime": "CHOPPY",
+        "company": "SOLAR INDUSTRIES (I) LTD"
+      },
       {
         "ticker": "SYRMA.NS",
         "score": 5,
@@ -256,10 +236,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 72.7,
-        "adx": 17.3,
-        "price": 1660.6,
-        "vol_ratio": 0.82,
+        "rsi": 65.3,
+        "adx": 18.3,
+        "price": 1636.4,
+        "vol_ratio": 1.71,
         "n_contractions": 5,
         "final_pct": 4.52,
         "base_high": 1686.0,
@@ -267,33 +247,8 @@
         "mkt": "US",
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
+        "rs_vs_spy": null,
         "company": "SYRMA SGS TECHNOLOGY LTD"
-      },
-      {
-        "ticker": "APARINDS.NS",
-        "score": 4,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 77.0,
-        "adx": 25.5,
-        "price": 15817.0,
-        "vol_ratio": 1.09,
-        "n_contractions": 3,
-        "final_pct": 4.45,
-        "base_high": 16199.0,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "APAR INDUSTRIES LTD."
       },
       {
         "ticker": "ENGINERSIN.NS",
@@ -308,10 +263,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 58.0,
-        "adx": 23.0,
-        "price": 318.15,
-        "vol_ratio": 2.11,
+        "rsi": 52.1,
+        "adx": 23.5,
+        "price": 311.25,
+        "vol_ratio": 1.79,
         "n_contractions": 3,
         "final_pct": 6.83,
         "base_high": 323.65,
@@ -323,7 +278,7 @@
         "company": "ENGINEERS INDIA LTD"
       },
       {
-        "ticker": "SOLARINDS.NS",
+        "ticker": "WELSPUNLIV.NS",
         "score": 4,
         "fresh": [
           "VCP-3C"
@@ -335,18 +290,18 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 68.0,
-        "adx": 18.1,
-        "price": 20200.0,
-        "vol_ratio": 0.94,
+        "rsi": 80.7,
+        "adx": 31.4,
+        "price": 290.95,
+        "vol_ratio": 0.32,
         "n_contractions": 3,
-        "final_pct": 4.77,
-        "base_high": 20880.0,
+        "final_pct": 4.34,
+        "base_high": 267.5,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
-        "company": "SOLAR INDUSTRIES (I) LTD"
+        "company": "WELSPUN LIVING LIMITED"
       },
       {
         "ticker": "CPPLUS.NS",
@@ -360,10 +315,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 81.3,
-        "adx": 21.6,
-        "price": 4528.5,
-        "vol_ratio": 1.14,
+        "rsi": 70.5,
+        "adx": 23.2,
+        "price": 4418.8,
+        "vol_ratio": 1.73,
         "n_contractions": 3,
         "final_pct": 6.93,
         "base_high": 4418.6,
@@ -385,10 +340,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 78.0,
-        "adx": 29.7,
-        "price": 1977.8,
-        "vol_ratio": 0.72,
+        "rsi": 75.7,
+        "adx": 31.3,
+        "price": 1987.2,
+        "vol_ratio": 0.59,
         "n_contractions": 3,
         "final_pct": 7.76,
         "base_high": 1670.0,
@@ -404,206 +359,20 @@
     "connors_r3": [],
     "connors_tps": [],
     "turtle_soup": [],
-    "raschke_8020": [
-      {
-        "ticker": "ENGINERSIN.NS",
-        "strategy": "raschke_8020",
-        "score": 4,
-        "conf": [
-          "StrongClose",
-          "VolAboveAvg",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 58.0,
-        "adx": 23.0,
-        "price": 318.15,
-        "vol_ratio": 2.11,
-        "yest_high": 311.9,
-        "hold_days": 2,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "ENGINEERS INDIA LTD"
-      }
-    ],
+    "raschke_8020": [],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
-    "momentum_burst": [
-      {
-        "ticker": "PWL.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 71.8,
-        "adx": 17.3,
-        "price": 147.16,
-        "vol_ratio": 4.62,
-        "burst_pct": 6.7,
-        "hold_days": 5,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "PHYSICSWALLAH LIMITED"
-      },
-      {
-        "ticker": "ETERNAL.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 70.5,
-        "adx": 34.1,
-        "price": 402.35,
-        "vol_ratio": 3.31,
-        "burst_pct": 6.05,
-        "hold_days": 5,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "ETERNAL LIMITED"
-      },
-      {
-        "ticker": "MAHABANK.NS",
-        "score": 5,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
-        ],
-        "minervini": 8,
-        "rsi": 66.9,
-        "adx": 41.3,
-        "price": 105.7,
-        "vol_ratio": 2.46,
-        "burst_pct": 5.57,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "BANK OF MAHARASHTRA"
-      },
-      {
-        "ticker": "MOTILALOFS.NS",
-        "score": 5,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
-        ],
-        "minervini": 8,
-        "rsi": 62.5,
-        "adx": 42.2,
-        "price": 1279.5,
-        "vol_ratio": 2.21,
-        "burst_pct": 4.46,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "MOTILAL OSWAL FIN LTD"
-      },
-      {
-        "ticker": "ENGINERSIN.NS",
-        "score": 5,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
-        ],
-        "minervini": 8,
-        "rsi": 58.0,
-        "adx": 23.0,
-        "price": 318.15,
-        "vol_ratio": 2.11,
-        "burst_pct": 5.05,
-        "hold_days": 5,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "ENGINEERS INDIA LTD"
-      },
-      {
-        "ticker": "CUPID.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 88.2,
-        "adx": 35.1,
-        "price": 469.5,
-        "vol_ratio": 1.73,
-        "burst_pct": 5.86,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "CUPID LIMITED"
-      }
-    ],
+    "momentum_burst": [],
     "ma50_reclaim": [],
     "turnover_momentum": [],
-    "three_weeks_tight": [
-      {
-        "ticker": "LGEINDIA.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "TIGHT<1%",
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 62.6,
-        "adx": 16.2,
-        "price": 1764.4,
-        "vol_ratio": 0.31,
-        "spread_pct": 0.86,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "rs_vs_spy": null,
-        "company": "LG ELECTRONICS INDIA LTD"
-      }
-    ],
+    "three_weeks_tight": [],
     "episodic_pivot": [],
     "combo_pp_ribbon": [],
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": 0.5581091990472224,
-  "elder_impulse_count": 10,
-  "market_regime": "NEUTRAL",
+  "spy_ret": -0.637643304873573,
+  "elder_impulse_count": 2,
+  "market_regime": "BEAR",
   "india_mode": true
 }
