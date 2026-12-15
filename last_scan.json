@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-12",
+  "scan_date": "2026-12-15",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,8 +39,8 @@
   "results_by_strategy": {
     "breakout": [
       {
-        "ticker": "CBOE",
-        "mkt": "US",
+        "ticker": "HSX.L",
+        "mkt": "UK",
         "score": 4,
         "phase": "COIL",
         "coil_sigs": [
@@ -60,293 +60,231 @@
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 61.5,
-        "adx": 34.7,
-        "price": 374.47,
-        "vol_ratio": 0.66,
+        "rsi": 60.0,
+        "adx": 30.9,
+        "price": 1987.0,
+        "vol_ratio": 0.07,
+        "atr_ratio": 1.07,
+        "vol_5d_ratio": 1.45,
+        "pivot_high": 2022.0,
+        "pct_from_piv": -1.7,
+        "strategy": "breakout",
+        "company": "HISCOX LTD ORD 6.5P (DI)"
+      },
+      {
+        "ticker": "BAYN.DE",
+        "mkt": "DE",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 74.6,
+        "adx": 20.2,
+        "price": 56.02,
+        "vol_ratio": 0.15,
         "atr_ratio": 0.95,
-        "vol_5d_ratio": 0.86,
-        "pivot_high": 388.74,
-        "pct_from_piv": -3.7,
+        "vol_5d_ratio": 1.06,
+        "pivot_high": 56.02,
+        "pct_from_piv": 0.0,
         "strategy": "breakout",
-        "company": "Cboe Global Markets, Inc."
-      },
-      {
-        "ticker": "MCK",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 50.8,
-        "adx": 17.6,
-        "price": 1071.0,
-        "vol_ratio": 0.79,
-        "atr_ratio": 0.92,
-        "vol_5d_ratio": 0.91,
-        "pivot_high": 1084.41,
-        "pct_from_piv": -1.2,
-        "strategy": "breakout",
-        "rs_vs_spy": 3.33,
-        "company": "McKesson Corporation"
-      },
-      {
-        "ticker": "DGX",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok"
-        ],
-        "minervini": 8,
-        "rsi": 58.7,
-        "adx": 19.6,
-        "price": 264.44,
-        "vol_ratio": 1.01,
-        "atr_ratio": 1.0,
-        "vol_5d_ratio": 0.99,
-        "pivot_high": 271.62,
-        "pct_from_piv": -2.6,
-        "strategy": "breakout",
-        "rs_vs_spy": 4.32,
-        "company": "Quest Diagnostics Incorporated"
+        "company": "Bayer AG                      N"
       }
     ],
     "pocket_pivot": [
       {
-        "ticker": "MAS",
+        "ticker": "AMGN",
         "mkt": "US",
-        "score": 3,
+        "score": 4,
         "fresh": [
           "PP"
         ],
         "conf": [
           "RSI45-70",
+          "Near52H",
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 51.8,
-        "adx": 34.3,
-        "price": 83.09,
-        "vol_ratio": 1.3,
+        "rsi": 64.5,
+        "adx": 31.4,
+        "price": 474.83,
+        "vol_ratio": 1.03,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": -0.04,
-        "company": "Masco Corporation"
+        "rs_vs_spy": 7.39,
+        "company": "Amgen Inc."
       }
     ],
     "connors_rsi2": [],
     "ema_ribbon": [
       {
-        "ticker": "PANW",
+        "ticker": "HAS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 58.1,
+        "adx": 30.0,
+        "price": 117.73,
+        "vol_ratio": 0.86,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "Hasbro, Inc."
+      },
+      {
+        "ticker": "LYV",
         "mkt": "US",
         "score": 2,
         "fresh": [
           "EMA-RIBBON"
         ],
         "conf": [
-          "MACD+",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 74.5,
-        "adx": 26.6,
-        "price": 439.82,
-        "vol_ratio": 0.85,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "Palo Alto Networks, Inc."
-      },
-      {
-        "ticker": "LAND.L",
-        "mkt": "UK",
-        "score": 2,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "RSI50-70",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 53.9,
-        "adx": 26.8,
-        "price": 695.5,
-        "vol_ratio": 1.09,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "LAND SECURITIES GROUP PLC ORD 1"
-      },
-      {
-        "ticker": "SMIN.L",
-        "mkt": "UK",
-        "score": 1,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
+          "VOL1.5x",
           "MACD+"
         ],
         "minervini": 8,
-        "rsi": 75.1,
-        "adx": 21.4,
-        "price": 2783.0,
-        "vol_ratio": 1.23,
+        "rsi": 76.2,
+        "adx": 23.2,
+        "price": 193.62,
+        "vol_ratio": 1.57,
         "hold_days": 7,
         "strategy": "ema_ribbon",
-        "company": "SMITHS GROUP PLC ORD 37.5P"
+        "rs_vs_spy": 8.03,
+        "company": "Live Nation Entertainment, Inc."
       }
     ],
     "nr7": [],
     "analyst_upgrade": [],
-    "signal_velocity": [],
-    "chokepoint_inflection": [],
-    "defensive_rotation": [
+    "signal_velocity": [
       {
-        "ticker": "DGE.L",
-        "sector": "EU Consumer Staples",
-        "sector_etf": "EXH3.DE",
-        "score": 5,
+        "ticker": "SGRO.L",
+        "score": 10,
         "fresh": [
-          "ROT:EXH3.DE",
-          "ETF+2.87%vsS&P"
+          "SV+8"
         ],
         "conf": [
-          "RS+4.2%",
-          "vsETF+2.5%",
-          ">SMA200",
-          "52wHI",
-          "M\u22653"
+          "SCORE:8/15",
+          "VEL+8"
         ],
-        "rsi": 65.2,
-        "adx": 30.5,
-        "vol_ratio": 0.96,
-        "minervini": 5,
-        "price": 1980.0,
-        "rs_vs_spy": 4.22,
-        "rs_vs_sector": 2.53,
+        "minervini": 8,
+        "rsi": 67.6,
+        "adx": 8.9,
+        "price": 934.8,
+        "vol_ratio": 0.04,
+        "net_score": 8,
+        "velocity": 8,
+        "hold_days": 5,
         "mkt": "UK",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "DIAGEO PLC ORD 28 101/108P"
+        "strategy": "signal_velocity",
+        "company": "SEGRO PLC ORD 10P"
       },
       {
-        "ticker": "UNA.AS",
-        "sector": "EU Consumer Staples",
-        "sector_etf": "EXH3.DE",
-        "score": 5,
+        "ticker": "SGE.L",
+        "score": 8,
         "fresh": [
-          "ROT:EXH3.DE",
-          "ETF+2.87%vsS&P"
+          "SV+6"
         ],
         "conf": [
-          "RS+1.9%",
-          "MACD+",
-          ">SMA200",
-          "52wHI",
-          "M\u22653"
+          "SCORE:8/15"
         ],
-        "rsi": 65.2,
-        "adx": 22.9,
-        "vol_ratio": 0.87,
-        "minervini": 5,
-        "price": 60.72,
-        "rs_vs_spy": 1.92,
-        "rs_vs_sector": 0.24,
-        "mkt": "NL",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "UNILEVER PLC"
+        "minervini": 8,
+        "rsi": 54.8,
+        "adx": 12.6,
+        "price": 1158.5,
+        "vol_ratio": 0.07,
+        "net_score": 8,
+        "velocity": 6,
+        "hold_days": 5,
+        "mkt": "UK",
+        "strategy": "signal_velocity",
+        "company": "THE SAGE GROUP PLC ORD 1 4/77P"
       }
     ],
+    "chokepoint_inflection": [],
+    "defensive_rotation": [],
     "cup_handle": [
       {
-        "ticker": "DD",
+        "ticker": "AMGN",
         "score": 5,
         "fresh": [
           "C&H",
-          "PIV@159.39"
+          "PIV@481.92"
         ],
         "conf": [
-          "CUP23.0%",
-          "HDL4.6%",
+          "CUP34.5%",
+          "HDL2.1%",
           "VOLdry",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 62.2,
-        "adx": 21.4,
-        "vol_ratio": 0.91,
+        "rsi": 64.5,
+        "adx": 31.4,
+        "vol_ratio": 1.03,
         "minervini": 8,
-        "price": 154.78,
-        "cup_depth_pct": 23.0,
+        "price": 474.83,
+        "cup_depth_pct": 34.5,
         "cup_duration": 195,
-        "handle_depth_pct": 4.6,
+        "handle_depth_pct": 2.1,
         "handle_duration": 5,
-        "pivot": 159.39,
+        "pivot": 481.92,
         "vol_drying": true,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": 3.9,
-        "company": "DuPont de Nemours, Inc."
+        "rs_vs_spy": 7.39,
+        "company": "Amgen Inc."
       },
       {
-        "ticker": "CHD",
-        "score": 4,
+        "ticker": "TSCO.L",
+        "score": 5,
         "fresh": [
           "C&H",
-          "PIV@113.58"
+          "PIV@550.2"
         ],
         "conf": [
-          "CUP21.6%",
-          "HDL1.8%",
+          "CUP24.2%",
+          "HDL1.9%",
+          "VOLdry",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 53.4,
-        "adx": 26.7,
-        "vol_ratio": 0.99,
+        "rsi": 51.0,
+        "adx": 25.5,
+        "vol_ratio": 0.09,
         "minervini": 8,
-        "price": 111.59,
-        "cup_depth_pct": 21.6,
+        "price": 549.8,
+        "cup_depth_pct": 24.2,
         "cup_duration": 195,
-        "handle_depth_pct": 1.8,
+        "handle_depth_pct": 1.9,
         "handle_duration": 5,
-        "pivot": 113.58,
-        "vol_drying": false,
+        "pivot": 550.2,
+        "vol_drying": true,
         "hold_days": 10,
-        "mkt": "US",
+        "mkt": "UK",
         "strategy": "cup_handle",
-        "company": "Church & Dwight Company, Inc."
+        "rs_vs_spy": 6.73,
+        "company": "TESCO PLC ORD 6 1/3P"
       },
       {
         "ticker": "MCK",
@@ -357,56 +295,25 @@
         ],
         "conf": [
           "CUP34.5%",
-          "HDL1.2%",
+          "HDL2.7%",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 50.8,
-        "adx": 17.6,
-        "vol_ratio": 0.79,
+        "rsi": 52.4,
+        "adx": 16.6,
+        "vol_ratio": 1.03,
         "minervini": 8,
-        "price": 1071.0,
+        "price": 1054.81,
         "cup_depth_pct": 34.5,
         "cup_duration": 195,
-        "handle_depth_pct": 1.2,
+        "handle_depth_pct": 2.7,
         "handle_duration": 5,
         "pivot": 1084.41,
         "vol_drying": false,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": 3.33,
         "company": "McKesson Corporation"
-      },
-      {
-        "ticker": "DGX",
-        "score": 4,
-        "fresh": [
-          "C&H",
-          "PIV@271.62"
-        ],
-        "conf": [
-          "CUP31.5%",
-          "HDL2.6%",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 58.7,
-        "adx": 19.6,
-        "vol_ratio": 1.01,
-        "minervini": 8,
-        "price": 264.44,
-        "cup_depth_pct": 31.5,
-        "cup_duration": 195,
-        "handle_depth_pct": 2.6,
-        "handle_duration": 5,
-        "pivot": 271.62,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": 4.32,
-        "company": "Quest Diagnostics Incorporated"
       }
     ],
     "darvas_box": [],
@@ -425,200 +332,73 @@
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 87.6,
-        "adx": 22.3,
-        "price": 195.93,
-        "vol_ratio": 1.53,
-        "rs_lead_days": 0,
-        "pct_from_high": 0.0,
-        "hold_days": 7,
-        "strategy": "rs_line",
-        "mkt": "US",
-        "company": "Live Nation Entertainment, Inc."
-      },
-      {
-        "ticker": "CPAY",
-        "score": 4,
-        "fresh": [
-          "RS-NEW-HIGH"
-        ],
-        "conf": [
-          "IN_BASE",
-          "VOL\u22651.5x",
-          "RSI45-70",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 53.7,
-        "adx": 17.9,
-        "price": 436.07,
+        "rsi": 76.2,
+        "adx": 23.2,
+        "price": 193.62,
         "vol_ratio": 1.57,
-        "rs_lead_days": -1,
-        "pct_from_high": 6.3,
+        "rs_lead_days": 0,
+        "pct_from_high": 1.2,
         "hold_days": 7,
         "strategy": "rs_line",
         "mkt": "US",
-        "company": "Corpay, Inc."
+        "rs_vs_spy": 8.03,
+        "company": "Live Nation Entertainment, Inc."
       }
     ],
-    "vcp": [
-      {
-        "ticker": "ALLE",
-        "score": 5,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "RSI50-65",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 54.6,
-        "adx": 28.7,
-        "price": 186.15,
-        "vol_ratio": 1.18,
-        "n_contractions": 3,
-        "final_pct": 2.58,
-        "base_high": 195.42,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "Allegion plc"
-      },
-      {
-        "ticker": "ROP",
-        "score": 5,
-        "fresh": [
-          "VCP-4C"
-        ],
-        "conf": [
-          "Contractions\u22654",
-          "TightFinal",
-          "VolDry",
-          "RSI50-65",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 55.3,
-        "adx": 32.7,
-        "price": 467.47,
-        "vol_ratio": 1.04,
-        "n_contractions": 4,
-        "final_pct": 3.25,
-        "base_high": 507.24,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "Roper Technologies, Inc."
-      },
-      {
-        "ticker": "MAS",
-        "score": 4,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "RSI50-65",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 51.8,
-        "adx": 34.3,
-        "price": 83.09,
-        "vol_ratio": 1.3,
-        "n_contractions": 3,
-        "final_pct": 2.4,
-        "base_high": 87.52,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "rs_vs_spy": -0.04,
-        "company": "Masco Corporation"
-      },
-      {
-        "ticker": "ENX.PA",
-        "score": 4,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 67.6,
-        "adx": 19.8,
-        "price": 176.0,
-        "vol_ratio": 1.49,
-        "n_contractions": 3,
-        "final_pct": 3.31,
-        "base_high": 177.7,
-        "hold_days": 10,
-        "mkt": "FR",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "EURONEXT"
-      }
-    ],
+    "vcp": [],
     "williams_pct_r": [
       {
-        "ticker": "MMM",
-        "score": 4,
+        "ticker": "VTRS",
+        "score": 5,
         "fresh": [
           "WR-CROSS"
         ],
         "conf": [
+          "RSI40-55",
           "DeepOversold",
-          "ADX>20",
+          "VOL>avg",
           "M\u22655",
           "NearSMA50"
         ],
         "minervini": 8,
-        "rsi": 63.7,
-        "adx": 24.3,
-        "price": 186.55,
-        "vol_ratio": 1.0,
-        "williams_r": -78.2,
+        "rsi": 49.5,
+        "adx": 18.1,
+        "price": 19.61,
+        "vol_ratio": 1.01,
+        "williams_r": -68.8,
         "hold_days": 3,
         "mkt": "US",
         "strategy": "williams_pct_r",
-        "company": "3M Company"
-      },
+        "company": "Viatris Inc."
+      }
+    ],
+    "bollinger_pctb": [
       {
-        "ticker": "DD",
-        "score": 3,
+        "ticker": "ZAL.DE",
+        "score": 5,
         "fresh": [
-          "WR-CROSS"
+          "BB-OVERSOLD"
         ],
         "conf": [
-          "DeepOversold",
-          "ADX>20",
+          "pctB_lt10",
+          "RSI35-50",
+          "SMAabove",
+          "ADX_low",
           "M\u22655"
         ],
         "minervini": 8,
-        "rsi": 62.2,
-        "adx": 21.4,
-        "price": 154.78,
-        "vol_ratio": 0.91,
-        "williams_r": -72.4,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "rs_vs_spy": 3.9,
-        "company": "DuPont de Nemours, Inc."
+        "rsi": 40.0,
+        "adx": 15.4,
+        "price": 27.57,
+        "vol_ratio": 0.17,
+        "pct_b": -0.006,
+        "mfi": 32.7,
+        "hold_days": 5,
+        "mkt": "DE",
+        "strategy": "bollinger_pctb",
+        "company": "Zalando SE                    I"
       }
     ],
-    "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
     "turtle_soup": [],
@@ -628,8 +408,8 @@
     "momentum_burst": [],
     "ma50_reclaim": [
       {
-        "ticker": "NDSN",
-        "score": 5,
+        "ticker": "INCY",
+        "score": 4,
         "fresh": [
           "50SMA_RECLAIM"
         ],
@@ -637,40 +417,85 @@
           "50SMA_RECLAIM",
           "VOL\u22651.2x",
           "RSI35-65",
-          "M\u22656",
-          "TIGHT<3%"
+          "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 62.2,
-        "adx": 12.2,
-        "price": 325.99,
-        "vol_ratio": 1.35,
-        "dist_50sma": 0.07,
+        "rsi": 59.3,
+        "adx": 11.4,
+        "price": 123.46,
+        "vol_ratio": 1.41,
+        "dist_50sma": 5.21,
         "hold_days": 7,
         "mkt": "US",
-        "company": "Nordson Corporation"
+        "company": "Incyte Corporation"
       }
     ],
     "turnover_momentum": [],
-    "three_weeks_tight": [],
+    "three_weeks_tight": [
+      {
+        "ticker": "V",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "3WT"
+        ],
+        "conf": [
+          "TIGHT<1%",
+          "VOL_DECLINING",
+          "NEAR_52H"
+        ],
+        "minervini": 8,
+        "rsi": 67.2,
+        "adx": 25.6,
+        "price": 428.69,
+        "vol_ratio": 1.24,
+        "spread_pct": 0.53,
+        "hold_days": 7,
+        "strategy": "three_weeks_tight",
+        "company": "Visa Inc."
+      },
+      {
+        "ticker": "TSCO.L",
+        "mkt": "UK",
+        "score": 3,
+        "fresh": [
+          "3WT"
+        ],
+        "conf": [
+          "VOL_DECLINING",
+          "NEAR_52H",
+          "RSI50-65"
+        ],
+        "minervini": 8,
+        "rsi": 51.0,
+        "adx": 25.5,
+        "price": 549.8,
+        "vol_ratio": 0.09,
+        "spread_pct": 1.21,
+        "hold_days": 7,
+        "strategy": "three_weeks_tight",
+        "rs_vs_spy": 6.73,
+        "company": "TESCO PLC ORD 6 1/3P"
+      }
+    ],
     "episodic_pivot": [],
     "combo_pp_ribbon": [],
     "momentum": []
   },
   "sector_excess": {
-    "XLK": 0.61,
-    "XLI": 1.94,
-    "XLV": 0.59,
-    "XLF": -1.82,
-    "XLY": -0.76,
-    "XLP": -0.51,
-    "XLB": -1.23,
-    "XLE": -1.46,
-    "XLC": 6.42,
-    "XLU": -1.23,
-    "XLRE": 1.87
+    "XLK": -0.51,
+    "XLI": 1.97,
+    "XLV": 2.17,
+    "XLF": -0.8,
+    "XLY": 0.8,
+    "XLP": 2.47,
+    "XLB": -0.44,
+    "XLE": -1.49,
+    "XLC": 4.47,
+    "XLU": 1.61,
+    "XLRE": 4.5
   },
-  "spy_ret": -3.16,
+  "spy_ret": -4.84,
   "elder_impulse_count": 0,
   "market_regime": "BEAR",
   "india_mode": false
