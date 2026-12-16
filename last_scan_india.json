@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15",
+  "scan_date": "2026-12-16",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,143 +37,119 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [],
-    "pocket_pivot": [
+    "breakout": [
       {
-        "ticker": "PRIVISCL.NS",
+        "ticker": "CPPLUS.NS",
         "mkt": "US",
         "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
         "fresh": [
-          "PP"
+          "COIL"
         ],
         "conf": [
-          "ADX\u2191",
-          "Near52H",
-          "EMA9>21"
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
         ],
         "minervini": 8,
-        "rsi": 86.2,
-        "adx": 33.3,
-        "price": 3918.4,
-        "vol_ratio": 1.16,
+        "rsi": 55.5,
+        "adx": 25.8,
+        "price": 4351.5,
+        "vol_ratio": 0.6,
+        "atr_ratio": 0.99,
+        "vol_5d_ratio": 1.11,
+        "pivot_high": 4528.5,
+        "pct_from_piv": -3.9,
+        "strategy": "breakout",
+        "company": "ADITYA INFOTECH LIMITED"
+      },
+      {
+        "ticker": "URBANCO.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "NearPiv",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "NearPiv",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 69.7,
+        "adx": 31.5,
+        "price": 192.82,
+        "vol_ratio": 0.3,
+        "atr_ratio": 1.05,
+        "vol_5d_ratio": 0.47,
+        "pivot_high": 197.42,
+        "pct_from_piv": -2.3,
+        "strategy": "breakout",
+        "company": "URBAN COMPANY LIMITED"
+      }
+    ],
+    "pocket_pivot": [],
+    "connors_rsi2": [],
+    "ema_ribbon": [
+      {
+        "ticker": "SONACOMS.NS",
+        "mkt": "US",
+        "score": 2,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 75.5,
+        "adx": 27.9,
+        "price": 981.0,
+        "vol_ratio": 0.82,
         "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "PRIVI SPECIALITY CHE LTD"
+        "strategy": "ema_ribbon",
+        "rs_vs_spy": 7.59,
+        "company": "SONA BLW PRECISION FRGS L"
       }
     ],
-    "connors_rsi2": [
-      {
-        "ticker": "CUPID.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "RSI2=0.0"
-        ],
-        "conf": [
-          "RSI14>40",
-          "ADX>20",
-          "Near52H"
-        ],
-        "minervini": 8,
-        "rsi": 72.8,
-        "rsi2": 0.0,
-        "adx": 37.2,
-        "price": 437.75,
-        "vol_ratio": 1.51,
-        "hold_days": 5,
-        "strategy": "connors_rsi2",
-        "company": "CUPID LIMITED"
-      },
-      {
-        "ticker": "BBOX.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "RSI2=0.0"
-        ],
-        "conf": [
-          "RSI14>40",
-          "ADX>20",
-          "Near52H"
-        ],
-        "minervini": 8,
-        "rsi": 74.1,
-        "rsi2": 0.0,
-        "adx": 41.2,
-        "price": 1065.45,
-        "vol_ratio": 1.85,
-        "hold_days": 5,
-        "strategy": "connors_rsi2",
-        "company": "BLACK BOX LIMITED"
-      },
-      {
-        "ticker": "UNIONBANK.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "RSI2=0.0"
-        ],
-        "conf": [
-          "RSI14>40",
-          "ADX>20",
-          "Near52H"
-        ],
-        "minervini": 8,
-        "rsi": 43.4,
-        "rsi2": 0.0,
-        "adx": 38.6,
-        "price": 202.56,
-        "vol_ratio": 1.6,
-        "hold_days": 5,
-        "strategy": "connors_rsi2",
-        "rs_vs_spy": null,
-        "company": "UNION BANK OF INDIA"
-      }
-    ],
-    "ema_ribbon": [],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "LODHA.NS",
-        "score": 10,
+        "ticker": "CEMPRO.NS",
+        "score": 11,
         "fresh": [
-          "SV+7"
+          "SV+9"
         ],
         "conf": [
           "SCORE:8/15",
-          "VOL1.5x",
-          "ADX>20"
+          "VEL+9"
         ],
         "minervini": 8,
-        "rsi": 56.1,
-        "adx": 20.4,
-        "price": 1259.2,
-        "vol_ratio": 1.74,
+        "rsi": 34.9,
+        "adx": 19.8,
+        "price": 1324.4,
+        "vol_ratio": 0.49,
         "net_score": 8,
-        "velocity": 7,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "rs_vs_spy": null,
-        "company": "LODHA DEVELOPERS LIMITED"
-      },
-      {
-        "ticker": "CEMPRO.NS",
-        "score": 6,
-        "fresh": [
-          "SV+6"
-        ],
-        "conf": [
-          "ADX>20"
-        ],
-        "minervini": 8,
-        "rsi": 26.8,
-        "adx": 21.5,
-        "price": 1286.4,
-        "vol_ratio": 0.93,
-        "net_score": 5,
-        "velocity": 6,
+        "velocity": 9,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
@@ -181,154 +157,11 @@
       }
     ],
     "chokepoint_inflection": [],
-    "defensive_rotation": [
-      {
-        "ticker": "SSE.L",
-        "sector": "EU Utilities",
-        "sector_etf": "EXV1.DE",
-        "score": 5,
-        "fresh": [
-          "ROT:EXV1.DE",
-          "ETF+4.07%vsS&P"
-        ],
-        "conf": [
-          "RS+5.5%",
-          "vsETF+3.4%",
-          ">SMA200",
-          "52wHI",
-          "M\u22653"
-        ],
-        "rsi": 53.8,
-        "adx": 19.0,
-        "vol_ratio": 1.1,
-        "minervini": 5,
-        "price": 2623.0,
-        "rs_vs_spy": 5.5,
-        "rs_vs_sector": 3.42,
-        "mkt": "UK",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "SSE PLC ORD 50P"
-      },
-      {
-        "ticker": "IBE.MC",
-        "sector": "EU Utilities",
-        "sector_etf": "EXV1.DE",
-        "score": 5,
-        "fresh": [
-          "ROT:EXV1.DE",
-          "ETF+4.07%vsS&P"
-        ],
-        "conf": [
-          "RS+3.9%",
-          "vsETF+1.8%",
-          ">SMA200",
-          "52wHI",
-          "M\u22653"
-        ],
-        "rsi": 58.0,
-        "adx": 29.7,
-        "vol_ratio": 1.14,
-        "minervini": 5,
-        "price": 23.29,
-        "rs_vs_spy": 3.91,
-        "rs_vs_sector": 1.83,
-        "mkt": "US",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "ACCIONES IBERDROLA"
-      },
-      {
-        "ticker": "EDP.LS",
-        "sector": "EU Utilities",
-        "sector_etf": "EXV1.DE",
-        "score": 5,
-        "fresh": [
-          "ROT:EXV1.DE",
-          "ETF+4.07%vsS&P"
-        ],
-        "conf": [
-          "RS+3.3%",
-          "vsETF+1.2%",
-          ">SMA200",
-          "52wHI",
-          "M\u22653"
-        ],
-        "rsi": 57.5,
-        "adx": 20.6,
-        "vol_ratio": 0.96,
-        "minervini": 5,
-        "price": 4.97,
-        "rs_vs_spy": 3.26,
-        "rs_vs_sector": 1.18,
-        "mkt": "US",
-        "hold_days": 10,
-        "strategy": "defensive_rotation",
-        "company": "EDP, SA"
-      }
-    ],
-    "cup_handle": [
-      {
-        "ticker": "GLAXO.NS",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@2958.0"
-        ],
-        "conf": [
-          "CUP32.3%",
-          "HDL3.6%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 63.9,
-        "adx": 31.2,
-        "vol_ratio": 0.47,
-        "minervini": 8,
-        "price": 2872.1,
-        "cup_depth_pct": 32.3,
-        "cup_duration": 195,
-        "handle_depth_pct": 3.6,
-        "handle_duration": 5,
-        "pivot": 2958.0,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "company": "GLAXOSMITHKLINE PHARMA LT"
-      }
-    ],
+    "defensive_rotation": [],
+    "cup_handle": [],
     "darvas_box": [],
     "rs_line": [],
     "vcp": [
-      {
-        "ticker": "GRAPHITE.NS",
-        "score": 5,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "RSI50-65",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 53.0,
-        "adx": 18.0,
-        "price": 796.2,
-        "vol_ratio": 0.66,
-        "n_contractions": 3,
-        "final_pct": 2.66,
-        "base_high": 761.95,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "GRAPHITE INDIA LTD"
-      },
       {
         "ticker": "POONAWALLA.NS",
         "score": 5,
@@ -343,10 +176,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 50.1,
-        "adx": 30.5,
-        "price": 517.6,
-        "vol_ratio": 0.72,
+        "rsi": 55.1,
+        "adx": 31.5,
+        "price": 520.65,
+        "vol_ratio": 0.58,
         "n_contractions": 3,
         "final_pct": 4.04,
         "base_high": 532.3,
@@ -358,7 +191,7 @@
       },
       {
         "ticker": "SYRMA.NS",
-        "score": 5,
+        "score": 4,
         "fresh": [
           "VCP-5C"
         ],
@@ -366,14 +199,13 @@
           "Contractions\u22654",
           "TightFinal",
           "VolDry",
-          "NearPivot",
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 71.7,
-        "adx": 19.4,
-        "price": 1660.0,
-        "vol_ratio": 0.55,
+        "rsi": 66.5,
+        "adx": 19.1,
+        "price": 1595.0,
+        "vol_ratio": 0.78,
         "n_contractions": 5,
         "final_pct": 4.52,
         "base_high": 1686.0,
@@ -384,8 +216,8 @@
         "company": "SYRMA SGS TECHNOLOGY LTD"
       },
       {
-        "ticker": "WELSPUNLIV.NS",
-        "score": 5,
+        "ticker": "SONACOMS.NS",
+        "score": 4,
         "fresh": [
           "VCP-3C"
         ],
@@ -393,67 +225,39 @@
           "TightFinal",
           "VolDry",
           "NearPivot",
-          "RSI50-65",
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 63.2,
-        "adx": 28.7,
-        "price": 284.6,
-        "vol_ratio": 0.51,
+        "rsi": 75.5,
+        "adx": 27.9,
+        "price": 981.0,
+        "vol_ratio": 0.82,
         "n_contractions": 3,
-        "final_pct": 4.34,
-        "base_high": 267.5,
+        "final_pct": 2.92,
+        "base_high": 823.75,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
-        "rs_vs_spy": null,
-        "company": "WELSPUN LIVING LIMITED"
-      },
-      {
-        "ticker": "CPPLUS.NS",
-        "score": 4,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "VolDry",
-          "NearPivot",
-          "RSI50-65",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 64.9,
-        "adx": 24.4,
-        "price": 4410.0,
-        "vol_ratio": 1.02,
-        "n_contractions": 3,
-        "final_pct": 6.93,
-        "base_high": 4418.6,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "ADITYA INFOTECH LIMITED"
+        "rs_vs_spy": 7.59,
+        "company": "SONA BLW PRECISION FRGS L"
       },
       {
         "ticker": "ENGINERSIN.NS",
-        "score": 4,
+        "score": 3,
         "fresh": [
           "VCP-3C"
         ],
         "conf": [
           "VolDry",
-          "NearPivot",
           "RSI50-65",
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 55.7,
-        "adx": 24.2,
-        "price": 307.55,
-        "vol_ratio": 0.62,
+        "rsi": 56.8,
+        "adx": 22.9,
+        "price": 301.5,
+        "vol_ratio": 0.63,
         "n_contractions": 3,
         "final_pct": 6.83,
         "base_high": 323.65,
@@ -462,214 +266,27 @@
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
         "company": "ENGINEERS INDIA LTD"
-      },
-      {
-        "ticker": "SOLARINDS.NS",
-        "score": 4,
-        "fresh": [
-          "VCP-3C"
-        ],
-        "conf": [
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "M\u22657"
-        ],
-        "minervini": 8,
-        "rsi": 71.2,
-        "adx": 18.5,
-        "price": 19875.0,
-        "vol_ratio": 0.69,
-        "n_contractions": 3,
-        "final_pct": 4.77,
-        "base_high": 20880.0,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "SOLAR INDUSTRIES (I) LTD"
       }
     ],
     "williams_pct_r": [],
     "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
-    "turtle_soup": [
-      {
-        "ticker": "UNIONBANK.NS",
-        "strategy": "turtle_soup",
-        "score": 3,
-        "conf": [
-          "CloseStrong",
-          "VolSurge",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 43.4,
-        "adx": 38.6,
-        "price": 202.56,
-        "vol_ratio": 1.6,
-        "prior_20d_low": 201.25,
-        "hold_days": 3,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "UNION BANK OF INDIA"
-      }
-    ],
+    "turtle_soup": [],
     "raschke_8020": [],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
-    "momentum_burst": [
-      {
-        "ticker": "MINDACORP.NS",
-        "score": 5,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
-        ],
-        "minervini": 8,
-        "rsi": 67.5,
-        "adx": 31.2,
-        "price": 780.6,
-        "vol_ratio": 11.51,
-        "burst_pct": 7.85,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "MINDA CORPORATION LTD"
-      },
-      {
-        "ticker": "ANGELONE.NS",
-        "score": 4,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 84.6,
-        "adx": 49.8,
-        "price": 406.0,
-        "vol_ratio": 1.87,
-        "burst_pct": 4.72,
-        "hold_days": 5,
-        "mkt": "US",
-        "company": "ANGEL ONE LIMITED"
-      },
-      {
-        "ticker": "LODHA.NS",
-        "score": 5,
-        "fresh": [
-          "BURST"
-        ],
-        "conf": [
-          "BURST\u22654%",
-          "VOL\u22651.5x",
-          "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
-        ],
-        "minervini": 8,
-        "rsi": 56.1,
-        "adx": 20.4,
-        "price": 1259.2,
-        "vol_ratio": 1.74,
-        "burst_pct": 4.44,
-        "hold_days": 5,
-        "mkt": "US",
-        "rs_vs_spy": null,
-        "company": "LODHA DEVELOPERS LIMITED"
-      }
-    ],
-    "ma50_reclaim": [
-      {
-        "ticker": "CGCL.NS",
-        "score": 5,
-        "fresh": [
-          "50SMA_RECLAIM"
-        ],
-        "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "RSI35-65",
-          "ADX>15",
-          "M\u22656"
-        ],
-        "minervini": 8,
-        "rsi": 64.6,
-        "adx": 20.8,
-        "price": 251.19,
-        "vol_ratio": 1.39,
-        "dist_50sma": 5.75,
-        "hold_days": 7,
-        "mkt": "US",
-        "company": "CAPRI GLOBAL CAPITAL LTD"
-      }
-    ],
+    "momentum_burst": [],
+    "ma50_reclaim": [],
     "turnover_momentum": [],
-    "three_weeks_tight": [
-      {
-        "ticker": "WELSPUNLIV.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "TIGHT<1%",
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 63.2,
-        "adx": 28.7,
-        "price": 284.6,
-        "vol_ratio": 0.51,
-        "spread_pct": 0.39,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "rs_vs_spy": null,
-        "company": "WELSPUN LIVING LIMITED"
-      },
-      {
-        "ticker": "BALRAMCHIN.NS",
-        "mkt": "US",
-        "score": 2,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "TIGHT<1%",
-          "VOL_DECLINING"
-        ],
-        "minervini": 8,
-        "rsi": 69.5,
-        "adx": 20.6,
-        "price": 694.8,
-        "vol_ratio": 0.47,
-        "spread_pct": 0.82,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "BALRAMPUR CHINI MILLS LTD"
-      }
-    ],
+    "three_weeks_tight": [],
     "episodic_pivot": [],
     "combo_pp_ribbon": [],
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -0.8376526486281883,
-  "elder_impulse_count": 2,
-  "market_regime": "BEAR",
+  "spy_ret": -0.012858516751071289,
+  "elder_impulse_count": 5,
+  "market_regime": "NEUTRAL",
   "india_mode": true
 }
