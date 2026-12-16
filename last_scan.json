@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-15",
+  "scan_date": "2026-12-16",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,75 +37,30 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [
+    "breakout": [],
+    "pocket_pivot": [
       {
         "ticker": "HSX.L",
         "mkt": "UK",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
+        "score": 5,
         "fresh": [
-          "COIL"
+          "PP"
         ],
         "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
+          "RSI45-70",
+          "VOL1.5x",
+          "Near52H",
+          "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 60.0,
-        "adx": 30.9,
-        "price": 1987.0,
-        "vol_ratio": 0.07,
-        "atr_ratio": 1.07,
-        "vol_5d_ratio": 1.45,
-        "pivot_high": 2022.0,
-        "pct_from_piv": -1.7,
-        "strategy": "breakout",
+        "rsi": 55.0,
+        "adx": 30.6,
+        "price": 1993.0,
+        "vol_ratio": 2.01,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
         "company": "HISCOX LTD ORD 6.5P (DI)"
       },
-      {
-        "ticker": "BAYN.DE",
-        "mkt": "DE",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 74.6,
-        "adx": 20.2,
-        "price": 56.02,
-        "vol_ratio": 0.15,
-        "atr_ratio": 0.95,
-        "vol_5d_ratio": 1.06,
-        "pivot_high": 56.02,
-        "pct_from_piv": 0.0,
-        "strategy": "breakout",
-        "company": "Bayer AG                      N"
-      }
-    ],
-    "pocket_pivot": [
       {
         "ticker": "AMGN",
         "mkt": "US",
@@ -125,8 +80,48 @@
         "vol_ratio": 1.03,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": 7.39,
+        "rs_vs_spy": null,
         "company": "Amgen Inc."
+      },
+      {
+        "ticker": "CON.DE",
+        "mkt": "DE",
+        "score": 4,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "ADX\u2191",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 80.6,
+        "adx": 25.0,
+        "price": 76.12,
+        "vol_ratio": 0.9,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "CONTINENTAL AG                I"
+      },
+      {
+        "ticker": "DPLM.L",
+        "mkt": "UK",
+        "score": 2,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 77.3,
+        "adx": 20.3,
+        "price": 7225.0,
+        "vol_ratio": 0.96,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "DIPLOMA PLC ORD 5P"
       }
     ],
     "connors_rsi2": [],
@@ -170,55 +165,56 @@
         "vol_ratio": 1.57,
         "hold_days": 7,
         "strategy": "ema_ribbon",
-        "rs_vs_spy": 8.03,
+        "rs_vs_spy": null,
         "company": "Live Nation Entertainment, Inc."
+      },
+      {
+        "ticker": "REL.L",
+        "mkt": "UK",
+        "score": 2,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 72.4,
+        "adx": 29.8,
+        "price": 3266.0,
+        "vol_ratio": 1.15,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "RELX PLC ORD 14 51/116P"
       }
     ],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "SGRO.L",
+        "ticker": "TSCO.L",
         "score": 10,
         "fresh": [
           "SV+8"
         ],
         "conf": [
           "SCORE:8/15",
-          "VEL+8"
+          "VEL+8",
+          "ADX>20"
         ],
         "minervini": 8,
-        "rsi": 67.6,
-        "adx": 8.9,
-        "price": 934.8,
-        "vol_ratio": 0.04,
+        "rsi": 50.4,
+        "adx": 26.4,
+        "price": 550.2,
+        "vol_ratio": 1.03,
         "net_score": 8,
         "velocity": 8,
         "hold_days": 5,
         "mkt": "UK",
         "strategy": "signal_velocity",
-        "company": "SEGRO PLC ORD 10P"
-      },
-      {
-        "ticker": "SGE.L",
-        "score": 8,
-        "fresh": [
-          "SV+6"
-        ],
-        "conf": [
-          "SCORE:8/15"
-        ],
-        "minervini": 8,
-        "rsi": 54.8,
-        "adx": 12.6,
-        "price": 1158.5,
-        "vol_ratio": 0.07,
-        "net_score": 8,
-        "velocity": 6,
-        "hold_days": 5,
-        "mkt": "UK",
-        "strategy": "signal_velocity",
-        "company": "THE SAGE GROUP PLC ORD 1 4/77P"
+        "rs_vs_spy": null,
+        "company": "TESCO PLC ORD 6 1/3P"
       }
     ],
     "chokepoint_inflection": [],
@@ -252,39 +248,8 @@
         "hold_days": 10,
         "mkt": "US",
         "strategy": "cup_handle",
-        "rs_vs_spy": 7.39,
+        "rs_vs_spy": null,
         "company": "Amgen Inc."
-      },
-      {
-        "ticker": "TSCO.L",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@550.2"
-        ],
-        "conf": [
-          "CUP24.2%",
-          "HDL1.9%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 51.0,
-        "adx": 25.5,
-        "vol_ratio": 0.09,
-        "minervini": 8,
-        "price": 549.8,
-        "cup_depth_pct": 24.2,
-        "cup_duration": 195,
-        "handle_depth_pct": 1.9,
-        "handle_duration": 5,
-        "pivot": 550.2,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "UK",
-        "strategy": "cup_handle",
-        "rs_vs_spy": 6.73,
-        "company": "TESCO PLC ORD 6 1/3P"
       },
       {
         "ticker": "MCK",
@@ -314,6 +279,36 @@
         "mkt": "US",
         "strategy": "cup_handle",
         "company": "McKesson Corporation"
+      },
+      {
+        "ticker": "TSCO.L",
+        "score": 4,
+        "fresh": [
+          "C&H",
+          "PIV@550.2"
+        ],
+        "conf": [
+          "CUP24.2%",
+          "HDL1.9%",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 50.4,
+        "adx": 26.4,
+        "vol_ratio": 1.03,
+        "minervini": 8,
+        "price": 550.2,
+        "cup_depth_pct": 24.2,
+        "cup_duration": 195,
+        "handle_depth_pct": 1.9,
+        "handle_duration": 5,
+        "pivot": 550.2,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "UK",
+        "strategy": "cup_handle",
+        "rs_vs_spy": null,
+        "company": "TESCO PLC ORD 6 1/3P"
       }
     ],
     "darvas_box": [],
@@ -341,11 +336,39 @@
         "hold_days": 7,
         "strategy": "rs_line",
         "mkt": "US",
-        "rs_vs_spy": 8.03,
+        "rs_vs_spy": null,
         "company": "Live Nation Entertainment, Inc."
       }
     ],
-    "vcp": [],
+    "vcp": [
+      {
+        "ticker": "ENX.PA",
+        "score": 5,
+        "fresh": [
+          "VCP-3C"
+        ],
+        "conf": [
+          "TightFinal",
+          "VolDry",
+          "NearPivot",
+          "RSI50-65",
+          "M\u22657"
+        ],
+        "minervini": 8,
+        "rsi": 62.6,
+        "adx": 17.9,
+        "price": 176.7,
+        "vol_ratio": 0.98,
+        "n_contractions": 3,
+        "final_pct": 3.31,
+        "base_high": 177.7,
+        "hold_days": 10,
+        "mkt": "FR",
+        "strategy": "vcp",
+        "spy_regime": "CHOPPY",
+        "company": "EURONEXT"
+      }
+    ],
     "williams_pct_r": [
       {
         "ticker": "VTRS",
@@ -372,40 +395,38 @@
         "company": "Viatris Inc."
       }
     ],
-    "bollinger_pctb": [
-      {
-        "ticker": "ZAL.DE",
-        "score": 5,
-        "fresh": [
-          "BB-OVERSOLD"
-        ],
-        "conf": [
-          "pctB_lt10",
-          "RSI35-50",
-          "SMAabove",
-          "ADX_low",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 40.0,
-        "adx": 15.4,
-        "price": 27.57,
-        "vol_ratio": 0.17,
-        "pct_b": -0.006,
-        "mfi": 32.7,
-        "hold_days": 5,
-        "mkt": "DE",
-        "strategy": "bollinger_pctb",
-        "company": "Zalando SE                    I"
-      }
-    ],
+    "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
     "turtle_soup": [],
     "raschke_8020": [],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
-    "momentum_burst": [],
+    "momentum_burst": [
+      {
+        "ticker": "BAYN.DE",
+        "score": 5,
+        "fresh": [
+          "BURST"
+        ],
+        "conf": [
+          "BURST\u22654%",
+          "VOL\u22651.5x",
+          "TI\u22651.03",
+          "M\u22656",
+          "RSI50-70"
+        ],
+        "minervini": 8,
+        "rsi": 66.1,
+        "adx": 19.9,
+        "price": 55.94,
+        "vol_ratio": 1.77,
+        "burst_pct": 4.84,
+        "hold_days": 5,
+        "mkt": "DE",
+        "company": "Bayer AG                      N"
+      }
+    ],
     "ma50_reclaim": [
       {
         "ticker": "INCY",
@@ -467,15 +488,37 @@
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 51.0,
-        "adx": 25.5,
-        "price": 549.8,
-        "vol_ratio": 0.09,
+        "rsi": 50.4,
+        "adx": 26.4,
+        "price": 550.2,
+        "vol_ratio": 1.03,
         "spread_pct": 1.21,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "rs_vs_spy": 6.73,
+        "rs_vs_spy": null,
         "company": "TESCO PLC ORD 6 1/3P"
+      },
+      {
+        "ticker": "ERF.PA",
+        "mkt": "FR",
+        "score": 3,
+        "fresh": [
+          "3WT"
+        ],
+        "conf": [
+          "VOL_DECLINING",
+          "NEAR_52H",
+          "RSI50-65"
+        ],
+        "minervini": 8,
+        "rsi": 61.5,
+        "adx": 28.1,
+        "price": 89.9,
+        "vol_ratio": 0.38,
+        "spread_pct": 1.16,
+        "hold_days": 7,
+        "strategy": "three_weeks_tight",
+        "company": "EUROFINS SCIENT."
       }
     ],
     "episodic_pivot": [],
