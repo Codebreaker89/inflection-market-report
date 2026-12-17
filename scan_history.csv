@@ -4515,25 +4515,25 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-12-04,FTV,Fortive Corporation,cup_handle,2,68.43,4,,,26.2,53.1,1.17,,66.65,-2.6,-0.87,-0.72,-1.88,0,63.81,-6.75,-2.25,-3.54,-3.21,1,-7.57
 2026-12-04,AJG,Arthur J. Gallagher & Co.,vcp,2,290.77,5,,,28.1,56.8,0.79,,287.56,-1.1,-0.37,-0.72,-0.38,0,273.955,-5.78,-1.93,-3.54,-2.24,1,-5.9
 2026-12-04,EMR,Emerson Electric Company,ma50_reclaim,1,166.98,5,,,12.3,50.6,1.24,,161.46,-3.31,-1.1,-0.72,-2.59,1,155.685,-6.76,-2.25,-3.54,-3.22,1,-8.91
-2026-12-07,KPRMILL.NS,KPR MILL LTD.,breakout,2,1212.2,4,,,29.2,50.3,1.13,,1249.0,3.04,1.01,-2.61,5.65,0,,,,,,,
-2026-12-07,SOLARINDS.NS,SOLAR INDUSTRIES (I) LTD,breakout,1,19865.0,4,,,17.3,61.5,0.49,,19875.0,0.05,0.02,-2.61,2.66,0,,,,,,,
-2026-12-07,PRIVISCL.NS,PRIVI SPECIALITY CHE LTD,pocket_pivot,1,3894.5,5,,,26.5,94.8,3.51,,3918.3999,0.61,0.2,-2.61,3.22,0,,,,,,,
-2026-12-07,RADICO.NS,RADICO KHAITAN LTD,signal_velocity,1,4652.0,8,,,16.1,48.9,0.74,,4605.0,-1.01,-0.34,-2.61,1.6,0,,,,,,,
+2026-12-07,KPRMILL.NS,KPR MILL LTD.,breakout,2,1212.2,4,,,29.2,50.3,1.13,,1249.0,3.04,1.01,-2.61,5.65,0,1258.2,3.79,1.26,,,0,-1.75
+2026-12-07,SOLARINDS.NS,SOLAR INDUSTRIES (I) LTD,breakout,1,19865.0,4,,,17.3,61.5,0.49,,19875.0,0.05,0.02,-2.61,2.66,0,19900.0,0.18,0.06,,,0,-1.41
+2026-12-07,PRIVISCL.NS,PRIVI SPECIALITY CHE LTD,pocket_pivot,1,3894.5,5,,,26.5,94.8,3.51,,3918.3999,0.61,0.2,-2.61,3.22,0,3908.2,0.35,0.12,,,1,-4.48
+2026-12-07,RADICO.NS,RADICO KHAITAN LTD,signal_velocity,1,4652.0,8,,,16.1,48.9,0.74,,4605.0,-1.01,-0.34,-2.61,1.6,0,4422.3999,-4.94,-1.65,,,1,-8.62
 2026-12-07,BTG,B2Gold Corp,defensive_rotation,1,5.04,5,,,17.5,53.3,0.94,,4.76,-5.56,-1.85,-2.61,-2.95,1,,,,,,,
 2026-12-07,NEM,Newmont Corporation,defensive_rotation,1,114.43,5,,,20.4,51.8,1.04,,104.37,-8.79,-2.93,-2.61,-6.18,1,,,,,,,
 2026-12-07,SRE,DBA Sempra,defensive_rotation,1,81.83,4,,,23.3,62.0,1.39,,78.525,-4.04,-1.35,-2.61,-1.43,1,,,,,,,
 2026-12-07,AGI,Alamos Gold Inc.,defensive_rotation,1,30.16,3,,,18.4,56.8,1.11,,27.455,-8.97,-2.99,-2.61,-6.36,1,,,,,,,
-2026-12-07,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,cup_handle,1,1733.2,5,,,18.1,51.5,0.24,,1755.3,1.28,0.43,-2.61,3.89,0,,,,,,,
-2026-12-07,INDIGO.NS,INTERGLOBE AVIATION LTD,cup_handle,1,5580.0,5,,,23.2,51.8,0.5,,5742.0,2.9,0.97,-2.61,5.51,0,,,,,,,
-2026-12-07,POONAWALLA.NS,POONAWALLA FINCORP LTD,cup_handle,1,507.0,5,,,34.5,57.3,0.56,,517.6,2.09,0.7,-2.61,4.7,0,,,,,,,
-2026-12-07,ABCAPITAL.NS,ADITYA BIRLA CAPITAL LTD.,cup_handle,1,414.0,4,,,26.9,53.1,0.88,,413.4,-0.14,-0.05,-2.61,2.47,0,,,,,,,
-2026-12-07,NYKAA.NS,FSN E COMMERCE VENTURES,cup_handle,1,363.0,4,,,29.6,51.4,0.62,,369.9,1.9,0.63,-2.61,4.51,0,,,,,,,
-2026-12-07,BBOX.NS,BLACK BOX LIMITED,raschke_8020,2,1046.65,4,,,32.6,68.2,6.86,,1065.45,1.8,0.6,-2.61,4.41,0,,,,,,,
-2026-12-07,BBOX.NS,BLACK BOX LIMITED,momentum_burst,2,1046.65,5,,,32.6,68.2,6.86,,1065.45,1.8,0.6,-2.61,4.41,0,,,,,,,
-2026-12-07,TECHM.NS,TECH MAHINDRA LIMITED,momentum_burst,1,963.05,5,,,29.2,63.5,2.41,,949.0,-1.46,-0.49,-2.61,1.15,0,,,,,,,
-2026-12-07,ANTHEM.NS,ANTHEM BIOSCIENCES LTD,momentum_burst,1,1101.6,4,,,40.8,84.3,2.39,,1023.6,-7.08,-2.36,-2.61,-4.47,1,,,,,,,
-2026-12-07,GRANULES.NS,GRANULES INDIA LIMITED,ma50_reclaim,1,838.2,5,,,9.5,62.7,1.67,,841.5,0.39,0.13,-2.61,3.0,0,,,,,,,
-2026-12-07,KPRMILL.NS,KPR MILL LTD.,three_weeks_tight,2,1212.2,4,,,29.2,50.3,1.13,,1249.0,3.04,1.01,-2.61,5.65,0,,,,,,,
+2026-12-07,LGEINDIA.NS,LG ELECTRONICS INDIA LTD,cup_handle,1,1733.2,5,,,18.1,51.5,0.24,,1755.3,1.28,0.43,-2.61,3.89,0,1778.0,2.58,0.86,,,0,-0.75
+2026-12-07,INDIGO.NS,INTERGLOBE AVIATION LTD,cup_handle,1,5580.0,5,,,23.2,51.8,0.5,,5742.0,2.9,0.97,-2.61,5.51,0,5710.0,2.33,0.78,,,0,-1.61
+2026-12-07,POONAWALLA.NS,POONAWALLA FINCORP LTD,cup_handle,1,507.0,5,,,34.5,57.3,0.56,,517.6,2.09,0.7,-2.61,4.7,0,536.15,5.75,1.92,,,1,-3.68
+2026-12-07,ABCAPITAL.NS,ADITYA BIRLA CAPITAL LTD.,cup_handle,1,414.0,4,,,26.9,53.1,0.88,,413.4,-0.14,-0.05,-2.61,2.47,0,406.7,-1.76,-0.59,,,0,-2.84
+2026-12-07,NYKAA.NS,FSN E COMMERCE VENTURES,cup_handle,1,363.0,4,,,29.6,51.4,0.62,,369.9,1.9,0.63,-2.61,4.51,0,379.1,4.44,1.48,,,0,-1.54
+2026-12-07,BBOX.NS,BLACK BOX LIMITED,raschke_8020,2,1046.65,4,,,32.6,68.2,6.86,,1065.45,1.8,0.6,-2.61,4.41,0,1025.45,-2.03,-0.68,,,1,-12.96
+2026-12-07,BBOX.NS,BLACK BOX LIMITED,momentum_burst,2,1046.65,5,,,32.6,68.2,6.86,,1065.45,1.8,0.6,-2.61,4.41,0,1025.45,-2.03,-0.68,,,1,-12.96
+2026-12-07,TECHM.NS,TECH MAHINDRA LIMITED,momentum_burst,1,963.05,5,,,29.2,63.5,2.41,,949.0,-1.46,-0.49,-2.61,1.15,0,931.5,-3.28,-1.09,,,1,-4.78
+2026-12-07,ANTHEM.NS,ANTHEM BIOSCIENCES LTD,momentum_burst,1,1101.6,4,,,40.8,84.3,2.39,,1023.6,-7.08,-2.36,-2.61,-4.47,1,1037.6,-5.81,-1.94,,,1,-9.1
+2026-12-07,GRANULES.NS,GRANULES INDIA LIMITED,ma50_reclaim,1,838.2,5,,,9.5,62.7,1.67,,841.5,0.39,0.13,-2.61,3.0,0,849.75,1.38,0.46,,,0,-2.15
+2026-12-07,KPRMILL.NS,KPR MILL LTD.,three_weeks_tight,2,1212.2,4,,,29.2,50.3,1.13,,1249.0,3.04,1.01,-2.61,5.65,0,1258.2,3.79,1.26,,,0,-1.75
 2026-12-08,CPAY,"Corpay, Inc.",breakout,1,464.62,4,,,19.8,51.6,0.99,,438.44,-5.63,-1.88,-3.04,-2.59,1,,,,,,,
 2026-12-08,MA,Mastercard Incorporated,breakout,2,674.55,4,,,28.9,56.0,0.94,,658.685,-2.35,-0.78,-3.04,0.69,0,,,,,,,
 2026-12-08,DGX,Quest Diagnostics Incorporated,breakout,2,270.64,4,,,19.5,61.1,1.18,,264.76,-2.17,-0.72,-3.04,0.87,0,,,,,,,
@@ -4703,10 +4703,10 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-12-12,DGX,Quest Diagnostics Incorporated,breakout,2,264.44,4,,,19.6,58.7,1.01,,,,,,,,,,,,,,
 2026-12-12,MAS,Masco Corporation,pocket_pivot,2,83.09,3,,,34.3,51.8,1.3,,,,,,,,,,,,,,
 2026-12-12,PANW,"Palo Alto Networks, Inc.",ema_ribbon,1,439.82,2,,,26.6,74.5,0.85,,,,,,,,,,,,,,
-2026-12-12,LAND.L,LAND SECURITIES GROUP PLC ORD 1,ema_ribbon,1,695.5,2,,,26.8,53.9,1.09,,,,,,,,,,,,,,
-2026-12-12,SMIN.L,SMITHS GROUP PLC ORD 37.5P,ema_ribbon,1,2783.0,1,,,21.4,75.1,1.23,,,,,,,,,,,,,,
-2026-12-12,DGE.L,DIAGEO PLC ORD 28 101/108P,defensive_rotation,1,1980.0,5,,,30.5,65.2,0.96,,,,,,,,,,,,,,
-2026-12-12,UNA.AS,UNILEVER PLC,defensive_rotation,1,60.72,5,,,22.9,65.2,0.87,,,,,,,,,,,,,,
+2026-12-12,LAND.L,LAND SECURITIES GROUP PLC ORD 1,ema_ribbon,1,695.5,2,,,26.8,53.9,1.09,,712.5,2.44,0.81,,,0,,,,,,,
+2026-12-12,SMIN.L,SMITHS GROUP PLC ORD 37.5P,ema_ribbon,1,2783.0,1,,,21.4,75.1,1.23,,2770.0,-0.47,-0.16,,,0,,,,,,,
+2026-12-12,DGE.L,DIAGEO PLC ORD 28 101/108P,defensive_rotation,1,1980.0,5,,,30.5,65.2,0.96,,1912.34,-3.42,-1.14,,,1,,,,,,,
+2026-12-12,UNA.AS,UNILEVER PLC,defensive_rotation,1,60.72,5,,,22.9,65.2,0.87,,59.77,-1.56,-0.52,,,0,,,,,,,
 2026-12-12,DD,"DuPont de Nemours, Inc.",cup_handle,2,154.78,5,,,21.4,62.2,0.91,,,,,,,,,,,,,,
 2026-12-12,CHD,"Church & Dwight Company, Inc.",cup_handle,1,111.59,4,,,26.7,53.4,0.99,,,,,,,,,,,,,,
 2026-12-12,MCK,McKesson Corporation,cup_handle,2,1071.0,4,,,17.6,50.8,0.79,,,,,,,,,,,,,,
@@ -4716,7 +4716,7 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-12-12,ALLE,Allegion plc,vcp,1,186.15,5,,,28.7,54.6,1.18,,,,,,,,,,,,,,
 2026-12-12,ROP,"Roper Technologies, Inc.",vcp,1,467.47,5,,,32.7,55.3,1.04,,,,,,,,,,,,,,
 2026-12-12,MAS,Masco Corporation,vcp,2,83.09,4,,,34.3,51.8,1.3,,,,,,,,,,,,,,
-2026-12-12,ENX.PA,EURONEXT,vcp,1,176.0,4,,,19.8,67.6,1.49,,,,,,,,,,,,,,
+2026-12-12,ENX.PA,EURONEXT,vcp,1,176.0,4,,,19.8,67.6,1.49,,174.2,-1.02,-0.34,,,0,,,,,,,
 2026-12-12,MMM,3M Company,williams_pct_r,1,186.55,4,,,24.3,63.7,1.0,,,,,,,,,,,,,,
 2026-12-12,DD,"DuPont de Nemours, Inc.",williams_pct_r,2,154.78,3,,,21.4,62.2,0.91,,,,,,,,,,,,,,
 2026-12-12,NDSN,Nordson Corporation,ma50_reclaim,1,325.99,5,,,12.2,62.2,1.35,,,,,,,,,,,,,,
@@ -4823,3 +4823,20 @@ scan_date,ticker,company,strategy,strategies_count,price_at_scan,score,wr,avg,ad
 2026-12-16,CPAY,"Corpay, Inc.",raschke_8020,2,450.02,4,,,17.0,47.3,1.62,,,,,,,,,,,,,,
 2026-12-16,NDSN,Nordson Corporation,ma50_reclaim,1,325.6,5,,,12.1,53.2,2.3,,,,,,,,,,,,,,
 2026-12-16,RVTY,"Revvity, Inc.",ma50_reclaim,2,156.16,5,,,14.5,58.2,1.44,,,,,,,,,,,,,,
+2026-12-17,ACUTAAS.NS,ACUTAAS CHEMICALS LIMITED,breakout,1,4208.0,4,,,29.3,60.7,0.51,,,,,,,,,,,,,,
+2026-12-17,MEDANTA.NS,GLOBAL HEALTH LIMITED,breakout,1,1533.5,4,,,29.9,60.5,0.56,,,,,,,,,,,,,,
+2026-12-17,INDIGO.NS,INTERGLOBE AVIATION LTD,breakout,1,5710.0,4,,,24.2,53.1,1.07,,,,,,,,,,,,,,
+2026-12-17,PWL.NS,PHYSICSWALLAH LIMITED,breakout,1,141.63,4,,,20.6,66.0,0.43,,,,,,,,,,,,,,
+2026-12-17,URBANCO.NS,URBAN COMPANY LIMITED,breakout,1,191.35,4,,,32.0,65.4,0.35,,,,,,,,,,,,,,
+2026-12-17,WELSPUNLIV.NS,WELSPUN LIVING LIMITED,pocket_pivot,1,292.3,4,,,27.6,56.1,0.52,,,,,,,,,,,,,,
+2026-12-17,AETHER.NS,AETHER INDUSTRIES LIMITED,pocket_pivot,1,1993.9,3,,,28.6,71.6,0.79,,,,,,,,,,,,,,
+2026-12-17,IPCALAB.NS,IPCA LABORATORIES LTD,signal_velocity,1,1883.9,10,,,43.5,61.9,1.24,,,,,,,,,,,,,,
+2026-12-17,SYRMA.NS,SYRMA SGS TECHNOLOGY LTD,vcp,1,1680.0,5,,,19.6,71.5,1.31,,,,,,,,,,,,,,
+2026-12-17,POONAWALLA.NS,POONAWALLA FINCORP LTD,vcp,1,536.15,4,,,32.4,67.3,1.13,,,,,,,,,,,,,,
+2026-12-17,SONACOMS.NS,SONA BLW PRECISION FRGS L,vcp,1,1005.0,4,,,28.4,79.0,0.71,,,,,,,,,,,,,,
+2026-12-17,IDFCFIRSTB.NS,IDFC FIRST BANK LIMITED,williams_pct_r,1,82.7,4,,,25.8,37.2,0.88,,,,,,,,,,,,,,
+2026-12-17,MAHABANK.NS,BANK OF MAHARASHTRA,connors_r3,1,93.56,2,,,39.3,0.0,0.86,,,,,,,,,,,,,,
+2026-12-17,HONASA.NS,HONASA CONSUMER LIMITED,momentum_burst,1,558.85,5,,,30.8,65.2,9.05,,,,,,,,,,,,,,
+2026-12-17,ATHERENERG.NS,ATHER ENERGY LIMITED,momentum_burst,1,2175.0,4,,,37.2,74.9,2.28,,,,,,,,,,,,,,
+2026-12-17,LALPATHLAB.NS,DR. LAL PATH LABS LTD.,three_weeks_tight,1,2013.9,3,,,31.0,57.1,1.05,,,,,,,,,,,,,,
+2026-12-17,SOLARINDS.NS,SOLAR INDUSTRIES (I) LTD,three_weeks_tight,1,19900.0,3,,,18.8,57.6,0.59,,,,,,,,,,,,,,
