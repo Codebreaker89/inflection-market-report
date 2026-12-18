@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-17",
+  "scan_date": "2026-12-18",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,7 +39,7 @@
   "results_by_strategy": {
     "breakout": [
       {
-        "ticker": "ACUTAAS.NS",
+        "ticker": "CPPLUS.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
@@ -60,19 +60,87 @@
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 60.7,
-        "adx": 29.3,
-        "price": 4208.0,
-        "vol_ratio": 0.51,
+        "rsi": 55.6,
+        "adx": 27.2,
+        "price": 4429.8,
+        "vol_ratio": 1.19,
+        "atr_ratio": 1.0,
+        "vol_5d_ratio": 0.81,
+        "pivot_high": 4528.5,
+        "pct_from_piv": -2.2,
+        "strategy": "breakout",
+        "company": "ADITYA INFOTECH LIMITED"
+      },
+      {
+        "ticker": "FSL.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "NearPiv",
+          "ADXcurl",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 64.6,
+        "adx": 19.2,
+        "price": 295.95,
+        "vol_ratio": 0.48,
         "atr_ratio": 0.88,
-        "vol_5d_ratio": 0.73,
-        "pivot_high": 4350.0,
-        "pct_from_piv": -3.3,
+        "vol_5d_ratio": 0.56,
+        "pivot_high": 299.55,
+        "pct_from_piv": -1.2,
         "strategy": "breakout",
-        "company": "ACUTAAS CHEMICALS LIMITED"
+        "rs_vs_spy": 0.86,
+        "company": "FIRSTSOURCE SOLU. LTD."
       },
       {
-        "ticker": "MEDANTA.NS",
+        "ticker": "ENGINERSIN.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 53.0,
+        "adx": 22.0,
+        "price": 304.6,
+        "vol_ratio": 1.12,
+        "atr_ratio": 0.95,
+        "vol_5d_ratio": 0.6,
+        "pivot_high": 318.15,
+        "pct_from_piv": -4.3,
+        "strategy": "breakout",
+        "rs_vs_spy": 2.07,
+        "company": "ENGINEERS INDIA LTD"
+      },
+      {
+        "ticker": "LAURUSLABS.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
@@ -93,25 +161,25 @@
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 60.5,
-        "adx": 29.9,
-        "price": 1533.5,
-        "vol_ratio": 0.56,
-        "atr_ratio": 1.05,
-        "vol_5d_ratio": 0.94,
-        "pivot_high": 1540.4,
-        "pct_from_piv": -0.4,
+        "rsi": 60.0,
+        "adx": 28.9,
+        "price": 2727.1,
+        "vol_ratio": 0.74,
+        "atr_ratio": 0.98,
+        "vol_5d_ratio": 0.92,
+        "pivot_high": 2826.5,
+        "pct_from_piv": -3.5,
         "strategy": "breakout",
-        "company": "GLOBAL HEALTH LIMITED"
+        "company": "LAURUS LABS LIMITED"
       },
       {
-        "ticker": "INDIGO.NS",
+        "ticker": "MEESHO.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
         "coil_sigs": [
+          "VOLdry",
           "NearPiv",
-          "ADXcurl",
           "RSIbase",
           "RS~ok"
         ],
@@ -120,22 +188,23 @@
           "COIL"
         ],
         "conf": [
+          "VOLdry",
           "NearPiv",
-          "ADXcurl",
           "RSIbase",
           "RS~ok"
         ],
         "minervini": 8,
-        "rsi": 53.1,
-        "adx": 24.2,
-        "price": 5710.0,
-        "vol_ratio": 1.07,
-        "atr_ratio": 0.91,
-        "vol_5d_ratio": 0.91,
-        "pivot_high": 5820.0,
-        "pct_from_piv": -1.9,
+        "rsi": 59.1,
+        "adx": 33.7,
+        "price": 271.35,
+        "vol_ratio": 0.78,
+        "atr_ratio": 1.04,
+        "vol_5d_ratio": 0.36,
+        "pivot_high": 274.75,
+        "pct_from_piv": -1.2,
         "strategy": "breakout",
-        "company": "INTERGLOBE AVIATION LTD"
+        "rs_vs_spy": 2.31,
+        "company": "MEESHO LIMITED"
       },
       {
         "ticker": "PWL.NS",
@@ -145,7 +214,7 @@
         "coil_sigs": [
           "VOLdry",
           "NearPiv",
-          "ADXcurl",
+          "RSIbase",
           "RS~ok"
         ],
         "break_sigs": [],
@@ -155,29 +224,29 @@
         "conf": [
           "VOLdry",
           "NearPiv",
-          "ADXcurl",
+          "RSIbase",
           "RS~ok"
         ],
         "minervini": 8,
-        "rsi": 66.0,
-        "adx": 20.6,
-        "price": 141.63,
-        "vol_ratio": 0.43,
-        "atr_ratio": 0.93,
-        "vol_5d_ratio": 0.4,
+        "rsi": 61.9,
+        "adx": 20.3,
+        "price": 144.73,
+        "vol_ratio": 0.62,
+        "atr_ratio": 0.92,
+        "vol_5d_ratio": 0.48,
         "pivot_high": 147.16,
-        "pct_from_piv": -3.8,
+        "pct_from_piv": -1.7,
         "strategy": "breakout",
         "company": "PHYSICSWALLAH LIMITED"
       },
       {
-        "ticker": "URBANCO.NS",
+        "ticker": "WELSPUNLIV.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
         "coil_sigs": [
-          "VOLdry",
           "NearPiv",
+          "RSIbase",
           "RS~ok",
           "RngTght"
         ],
@@ -186,27 +255,113 @@
           "COIL"
         ],
         "conf": [
-          "VOLdry",
           "NearPiv",
+          "RSIbase",
           "RS~ok",
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 65.4,
-        "adx": 32.0,
-        "price": 191.35,
-        "vol_ratio": 0.35,
-        "atr_ratio": 1.02,
-        "vol_5d_ratio": 0.52,
-        "pivot_high": 197.42,
-        "pct_from_piv": -3.1,
+        "rsi": 54.6,
+        "adx": 27.2,
+        "price": 291.8,
+        "vol_ratio": 0.29,
+        "atr_ratio": 0.89,
+        "vol_5d_ratio": 1.05,
+        "pivot_high": 292.3,
+        "pct_from_piv": -0.2,
         "strategy": "breakout",
-        "company": "URBAN COMPANY LIMITED"
+        "company": "WELSPUN LIVING LIMITED"
       }
     ],
     "pocket_pivot": [
       {
-        "ticker": "WELSPUNLIV.NS",
+        "ticker": "ACUTAAS.NS",
+        "mkt": "US",
+        "score": 5,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "RSI45-70",
+          "ADX\u2191",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 64.5,
+        "adx": 29.5,
+        "price": 4285.4,
+        "vol_ratio": 1.06,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "ACUTAAS CHEMICALS LIMITED"
+      },
+      {
+        "ticker": "AEGISLOG.NS",
+        "mkt": "US",
+        "score": 4,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "ADX\u2191",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 74.8,
+        "adx": 25.3,
+        "price": 1475.6,
+        "vol_ratio": 1.44,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "AEGIS LOGISTICS LIMITED"
+      },
+      {
+        "ticker": "AETHER.NS",
+        "mkt": "US",
+        "score": 4,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "ADX\u2191",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 71.8,
+        "adx": 28.9,
+        "price": 2025.3,
+        "vol_ratio": 1.49,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "AETHER INDUSTRIES LIMITED"
+      },
+      {
+        "ticker": "FSL.NS",
+        "mkt": "US",
+        "score": 4,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "RSI45-70",
+          "ADX\u2191",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 64.6,
+        "adx": 19.2,
+        "price": 295.95,
+        "vol_ratio": 0.48,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "rs_vs_spy": 0.86,
+        "company": "FIRSTSOURCE SOLU. LTD."
+      },
+      {
+        "ticker": "EMCURE.NS",
         "mkt": "US",
         "score": 4,
         "fresh": [
@@ -218,96 +373,191 @@
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 56.1,
-        "adx": 27.6,
-        "price": 292.3,
-        "vol_ratio": 0.52,
+        "rsi": 50.6,
+        "adx": 25.0,
+        "price": 2329.4,
+        "vol_ratio": 1.12,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "company": "WELSPUN LIVING LIMITED"
-      },
+        "company": "EMCURE PHARMACEUTICALS L"
+      }
+    ],
+    "connors_rsi2": [
       {
-        "ticker": "AETHER.NS",
+        "ticker": "SHYAMMETL.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
-          "PP"
+          "RSI2=0.0"
         ],
         "conf": [
-          "Near52H",
-          "EMA9>21"
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
         ],
         "minervini": 8,
-        "rsi": 71.6,
-        "adx": 28.6,
-        "price": 1993.9,
-        "vol_ratio": 0.79,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "AETHER INDUSTRIES LIMITED"
+        "rsi": 43.3,
+        "rsi2": 0.0,
+        "adx": 32.9,
+        "price": 1281.2,
+        "vol_ratio": 2.56,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
+        "company": "SHYAM METALICS AND ENGY L"
       }
     ],
-    "connors_rsi2": [],
     "ema_ribbon": [],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "IPCALAB.NS",
-        "score": 10,
+        "ticker": "MEESHO.NS",
+        "score": 11,
         "fresh": [
-          "SV+10"
+          "SV+9"
         ],
         "conf": [
-          "VEL+10",
+          "SCORE:8/15",
+          "VEL+9",
           "ADX>20"
         ],
         "minervini": 8,
-        "rsi": 61.9,
-        "adx": 43.5,
-        "price": 1883.9,
-        "vol_ratio": 1.24,
-        "net_score": 6,
-        "velocity": 10,
+        "rsi": 59.1,
+        "adx": 33.7,
+        "price": 271.35,
+        "vol_ratio": 0.78,
+        "net_score": 8,
+        "velocity": 9,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "company": "IPCA LABORATORIES LTD"
+        "rs_vs_spy": 2.31,
+        "company": "MEESHO LIMITED"
+      },
+      {
+        "ticker": "GABRIEL.NS",
+        "score": 10,
+        "fresh": [
+          "SV+7"
+        ],
+        "conf": [
+          "SCORE:8/15",
+          "VOL1.5x"
+        ],
+        "minervini": 8,
+        "rsi": 50.9,
+        "adx": 13.6,
+        "price": 1523.9,
+        "vol_ratio": 1.98,
+        "net_score": 8,
+        "velocity": 7,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "GABRIEL INDIA LTD"
+      },
+      {
+        "ticker": "GRAPHITE.NS",
+        "score": 10,
+        "fresh": [
+          "SV+9"
+        ],
+        "conf": [
+          "VEL+9",
+          "VOL1.5x"
+        ],
+        "minervini": 8,
+        "rsi": 65.3,
+        "adx": 17.3,
+        "price": 867.45,
+        "vol_ratio": 6.71,
+        "net_score": 6,
+        "velocity": 9,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "rs_vs_spy": 7.17,
+        "company": "GRAPHITE INDIA LTD"
+      },
+      {
+        "ticker": "PETRONET.NS",
+        "score": 10,
+        "fresh": [
+          "SV+8"
+        ],
+        "conf": [
+          "SCORE:8/15",
+          "VEL+8",
+          "ADX>20"
+        ],
+        "minervini": 8,
+        "rsi": 50.8,
+        "adx": 33.2,
+        "price": 336.2,
+        "vol_ratio": 0.45,
+        "net_score": 8,
+        "velocity": 8,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "PETRONET LNG LIMITED"
+      },
+      {
+        "ticker": "ENGINERSIN.NS",
+        "score": 8,
+        "fresh": [
+          "SV+8"
+        ],
+        "conf": [
+          "VEL+8",
+          "ADX>20"
+        ],
+        "minervini": 8,
+        "rsi": 53.0,
+        "adx": 22.0,
+        "price": 304.6,
+        "vol_ratio": 1.12,
+        "net_score": 7,
+        "velocity": 8,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "rs_vs_spy": 2.07,
+        "company": "ENGINEERS INDIA LTD"
       }
     ],
     "chokepoint_inflection": [],
     "defensive_rotation": [],
     "cup_handle": [],
     "darvas_box": [],
-    "rs_line": [],
-    "vcp": [
+    "rs_line": [
       {
-        "ticker": "SYRMA.NS",
+        "ticker": "CGCL.NS",
         "score": 5,
         "fresh": [
-          "VCP-5C"
+          "RS-NEW-HIGH"
         ],
         "conf": [
-          "Contractions\u22654",
-          "TightFinal",
-          "VolDry",
-          "NearPivot",
-          "M\u22657"
+          "RS_LEADS",
+          "RS_LEADS_5+",
+          "IN_BASE",
+          "ADX>20",
+          "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 71.5,
-        "adx": 19.6,
-        "price": 1680.0,
-        "vol_ratio": 1.31,
-        "n_contractions": 5,
-        "final_pct": 4.52,
-        "base_high": 1686.0,
-        "hold_days": 10,
+        "rsi": 76.1,
+        "adx": 26.0,
+        "price": 259.2,
+        "vol_ratio": 1.5,
+        "rs_lead_days": 60,
+        "pct_from_high": 7.4,
+        "hold_days": 7,
+        "strategy": "rs_line",
         "mkt": "US",
-        "strategy": "vcp",
-        "spy_regime": "CHOPPY",
-        "company": "SYRMA SGS TECHNOLOGY LTD"
-      },
+        "company": "CAPRI GLOBAL CAPITAL LTD"
+      }
+    ],
+    "vcp": [
       {
         "ticker": "POONAWALLA.NS",
         "score": 4,
@@ -321,10 +571,10 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 67.3,
-        "adx": 32.4,
-        "price": 536.15,
-        "vol_ratio": 1.13,
+        "rsi": 66.9,
+        "adx": 33.4,
+        "price": 543.7,
+        "vol_ratio": 0.73,
         "n_contractions": 3,
         "final_pct": 4.04,
         "base_high": 532.3,
@@ -335,77 +585,35 @@
         "company": "POONAWALLA FINCORP LTD"
       },
       {
-        "ticker": "SONACOMS.NS",
-        "score": 4,
+        "ticker": "ENGINERSIN.NS",
+        "score": 3,
         "fresh": [
           "VCP-3C"
         ],
         "conf": [
-          "TightFinal",
           "VolDry",
-          "NearPivot",
+          "RSI50-65",
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 79.0,
-        "adx": 28.4,
-        "price": 1005.0,
-        "vol_ratio": 0.71,
+        "rsi": 53.0,
+        "adx": 22.0,
+        "price": 304.6,
+        "vol_ratio": 1.12,
         "n_contractions": 3,
-        "final_pct": 2.92,
-        "base_high": 823.75,
+        "final_pct": 6.83,
+        "base_high": 323.65,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
         "spy_regime": "CHOPPY",
-        "company": "SONA BLW PRECISION FRGS L"
+        "rs_vs_spy": 2.07,
+        "company": "ENGINEERS INDIA LTD"
       }
     ],
-    "williams_pct_r": [
-      {
-        "ticker": "IDFCFIRSTB.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "DeepOversold",
-          "ADX>20",
-          "M\u22655",
-          "NearSMA50"
-        ],
-        "minervini": 8,
-        "rsi": 37.2,
-        "adx": 25.8,
-        "price": 82.7,
-        "vol_ratio": 0.88,
-        "williams_r": -68.5,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "IDFC FIRST BANK LIMITED"
-      }
-    ],
+    "williams_pct_r": [],
     "bollinger_pctb": [],
-    "connors_r3": [
-      {
-        "ticker": "MAHABANK.NS",
-        "score": 2,
-        "conf": [
-          "RSI2_sub5",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 0.0,
-        "adx": 39.3,
-        "price": 93.56,
-        "vol_ratio": 0.86,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "connors_r3",
-        "company": "BANK OF MAHARASHTRA"
-      }
-    ],
+    "connors_r3": [],
     "connors_tps": [],
     "turtle_soup": [],
     "raschke_8020": [],
@@ -413,7 +621,29 @@
     "weinstein_stage2": [],
     "momentum_burst": [
       {
-        "ticker": "HONASA.NS",
+        "ticker": "BBOX.NS",
+        "score": 4,
+        "fresh": [
+          "BURST"
+        ],
+        "conf": [
+          "BURST\u22654%",
+          "VOL\u22651.5x",
+          "TI\u22651.03",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 70.2,
+        "adx": 41.0,
+        "price": 1107.0,
+        "vol_ratio": 4.31,
+        "burst_pct": 7.95,
+        "hold_days": 5,
+        "mkt": "US",
+        "company": "BLACK BOX LIMITED"
+      },
+      {
+        "ticker": "BSE.NS",
         "score": 5,
         "fresh": [
           "BURST"
@@ -426,18 +656,18 @@
           "RSI50-70"
         ],
         "minervini": 8,
-        "rsi": 65.2,
-        "adx": 30.8,
-        "price": 558.85,
-        "vol_ratio": 9.05,
-        "burst_pct": 5.87,
+        "rsi": 61.9,
+        "adx": 43.4,
+        "price": 4317.0,
+        "vol_ratio": 3.82,
+        "burst_pct": 9.21,
         "hold_days": 5,
         "mkt": "US",
-        "company": "HONASA CONSUMER LIMITED"
+        "company": "BSE LIMITED"
       },
       {
-        "ticker": "ATHERENERG.NS",
-        "score": 4,
+        "ticker": "URBANCO.NS",
+        "score": 5,
         "fresh": [
           "BURST"
         ],
@@ -445,65 +675,91 @@
           "BURST\u22654%",
           "VOL\u22651.5x",
           "TI\u22651.03",
+          "M\u22656",
+          "RSI50-70"
+        ],
+        "minervini": 8,
+        "rsi": 66.4,
+        "adx": 33.6,
+        "price": 205.78,
+        "vol_ratio": 2.29,
+        "burst_pct": 7.54,
+        "hold_days": 5,
+        "mkt": "US",
+        "company": "URBAN COMPANY LIMITED"
+      }
+    ],
+    "ma50_reclaim": [
+      {
+        "ticker": "CEMPRO.NS",
+        "score": 5,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "RSI35-65",
+          "ADX>15",
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 74.9,
-        "adx": 37.2,
-        "price": 2175.0,
-        "vol_ratio": 2.28,
-        "burst_pct": 6.09,
-        "hold_days": 5,
+        "rsi": 62.6,
+        "adx": 19.3,
+        "price": 1406.6,
+        "vol_ratio": 4.34,
+        "dist_50sma": 10.54,
+        "hold_days": 7,
         "mkt": "US",
-        "company": "ATHER ENERGY LIMITED"
+        "company": "CEMINDIA PROJECTS LIMITED"
+      },
+      {
+        "ticker": "GRAPHITE.NS",
+        "score": 4,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "ADX>15",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 65.3,
+        "adx": 17.3,
+        "price": 867.45,
+        "vol_ratio": 6.71,
+        "dist_50sma": 10.86,
+        "hold_days": 7,
+        "mkt": "US",
+        "rs_vs_spy": 7.17,
+        "company": "GRAPHITE INDIA LTD"
       }
     ],
-    "ma50_reclaim": [],
     "turnover_momentum": [],
     "three_weeks_tight": [
       {
-        "ticker": "LALPATHLAB.NS",
+        "ticker": "FSL.NS",
         "mkt": "US",
-        "score": 3,
+        "score": 2,
         "fresh": [
           "3WT"
         ],
         "conf": [
           "VOL_DECLINING",
-          "NEAR_52H",
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 57.1,
-        "adx": 31.0,
-        "price": 2013.9,
-        "vol_ratio": 1.05,
-        "spread_pct": 1.15,
+        "rsi": 64.6,
+        "adx": 19.2,
+        "price": 295.95,
+        "vol_ratio": 0.48,
+        "spread_pct": 1.27,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "company": "DR. LAL PATH LABS LTD."
-      },
-      {
-        "ticker": "SOLARINDS.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "TIGHT<1%",
-          "VOL_DECLINING",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 57.6,
-        "adx": 18.8,
-        "price": 19900.0,
-        "vol_ratio": 0.59,
-        "spread_pct": 0.7,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "SOLAR INDUSTRIES (I) LTD"
+        "rs_vs_spy": 0.86,
+        "company": "FIRSTSOURCE SOLU. LTD."
       }
     ],
     "episodic_pivot": [],
@@ -511,7 +767,7 @@
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": 0.04581164590521863,
+  "spy_ret": 0.3980669467177622,
   "elder_impulse_count": 5,
   "market_regime": "NEUTRAL",
   "india_mode": true
