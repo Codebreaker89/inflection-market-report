@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-22",
+  "scan_date": "2026-12-23",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,6 +39,106 @@
   "results_by_strategy": {
     "breakout": [
       {
+        "ticker": "AETHER.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 58.5,
+        "adx": 30.4,
+        "price": 2014.5,
+        "vol_ratio": 0.44,
+        "atr_ratio": 0.98,
+        "vol_5d_ratio": 1.06,
+        "pivot_high": 2030.4,
+        "pct_from_piv": -0.8,
+        "strategy": "breakout",
+        "company": "AETHER INDUSTRIES LIMITED"
+      },
+      {
+        "ticker": "EMCURE.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "NearPiv",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "NearPiv",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 55.8,
+        "adx": 23.8,
+        "price": 2286.4,
+        "vol_ratio": 0.26,
+        "atr_ratio": 1.01,
+        "vol_5d_ratio": 0.43,
+        "pivot_high": 2324.8,
+        "pct_from_piv": -1.7,
+        "strategy": "breakout",
+        "company": "EMCURE PHARMACEUTICALS L"
+      },
+      {
+        "ticker": "FSL.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "ADXcurl",
+          "RSIbase",
+          "RS~ok"
+        ],
+        "minervini": 8,
+        "rsi": 61.3,
+        "adx": 21.2,
+        "price": 300.45,
+        "vol_ratio": 1.67,
+        "atr_ratio": 0.9,
+        "vol_5d_ratio": 1.11,
+        "pivot_high": 304.9,
+        "pct_from_piv": -1.5,
+        "strategy": "breakout",
+        "rs_vs_spy": null,
+        "company": "FIRSTSOURCE SOLU. LTD."
+      },
+      {
         "ticker": "MEESHO.NS",
         "mkt": "US",
         "score": 4,
@@ -60,19 +160,19 @@
           "RS~ok"
         ],
         "minervini": 8,
-        "rsi": 59.8,
-        "adx": 32.4,
-        "price": 268.05,
-        "vol_ratio": 0.24,
-        "atr_ratio": 1.01,
-        "vol_5d_ratio": 0.44,
-        "pivot_high": 274.75,
-        "pct_from_piv": -2.4,
+        "rsi": 54.4,
+        "adx": 31.7,
+        "price": 268.45,
+        "vol_ratio": 0.43,
+        "atr_ratio": 1.0,
+        "vol_5d_ratio": 0.42,
+        "pivot_high": 274.15,
+        "pct_from_piv": -2.1,
         "strategy": "breakout",
         "company": "MEESHO LIMITED"
       },
       {
-        "ticker": "PWL.NS",
+        "ticker": "PETRONET.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
@@ -93,21 +193,54 @@
           "RS~ok"
         ],
         "minervini": 8,
-        "rsi": 61.0,
-        "adx": 19.0,
-        "price": 142.73,
-        "vol_ratio": 0.55,
-        "atr_ratio": 0.92,
-        "vol_5d_ratio": 0.59,
-        "pivot_high": 147.16,
-        "pct_from_piv": -3.0,
+        "rsi": 53.4,
+        "adx": 30.4,
+        "price": 339.35,
+        "vol_ratio": 1.1,
+        "atr_ratio": 1.15,
+        "vol_5d_ratio": 0.62,
+        "pivot_high": 347.95,
+        "pct_from_piv": -2.5,
         "strategy": "breakout",
-        "company": "PHYSICSWALLAH LIMITED"
+        "company": "PETRONET LNG LIMITED"
+      },
+      {
+        "ticker": "SONACOMS.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 52.8,
+        "adx": 26.6,
+        "price": 978.8,
+        "vol_ratio": 0.57,
+        "atr_ratio": 1.01,
+        "vol_5d_ratio": 0.76,
+        "pivot_high": 1005.0,
+        "pct_from_piv": -2.6,
+        "strategy": "breakout",
+        "company": "SONA BLW PRECISION FRGS L"
       }
     ],
     "pocket_pivot": [
       {
-        "ticker": "STARHEALTH.NS",
+        "ticker": "ACUTAAS.NS",
         "mkt": "US",
         "score": 5,
         "fresh": [
@@ -120,101 +253,38 @@
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 74.9,
-        "adx": 31.1,
-        "price": 636.65,
-        "vol_ratio": 2.51,
+        "rsi": 70.3,
+        "adx": 32.5,
+        "price": 4525.0,
+        "vol_ratio": 1.53,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "company": "STAR HEALTH & AL INS CO L"
-      },
-      {
-        "ticker": "FSL.NS",
-        "mkt": "US",
-        "score": 4,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "ADX\u2191",
-          "VOL1.5x",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 74.2,
-        "adx": 20.1,
-        "price": 304.9,
-        "vol_ratio": 1.74,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "FIRSTSOURCE SOLU. LTD."
+        "company": "ACUTAAS CHEMICALS LIMITED"
       }
     ],
     "connors_rsi2": [],
     "ema_ribbon": [
       {
-        "ticker": "MEDANTA.NS",
+        "ticker": "FSL.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
           "EMA-RIBBON"
         ],
         "conf": [
+          "VOL1.5x",
           "RSI50-70",
-          "MACD+",
-          "ADX>25"
+          "MACD+"
         ],
         "minervini": 8,
-        "rsi": 65.8,
-        "adx": 32.0,
-        "price": 1554.2,
-        "vol_ratio": 1.05,
+        "rsi": 61.3,
+        "adx": 21.2,
+        "price": 300.45,
+        "vol_ratio": 1.67,
         "hold_days": 7,
         "strategy": "ema_ribbon",
-        "company": "GLOBAL HEALTH LIMITED"
-      },
-      {
-        "ticker": "AETHER.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 57.5,
-        "adx": 30.2,
-        "price": 1987.0,
-        "vol_ratio": 1.07,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "AETHER INDUSTRIES LIMITED"
-      },
-      {
-        "ticker": "POONAWALLA.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 62.5,
-        "adx": 33.3,
-        "price": 528.15,
-        "vol_ratio": 1.48,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "rs_vs_spy": 4.86,
-        "company": "POONAWALLA FINCORP LTD"
+        "rs_vs_spy": null,
+        "company": "FIRSTSOURCE SOLU. LTD."
       }
     ],
     "nr7": [],
@@ -228,7 +298,7 @@
     "vcp": [
       {
         "ticker": "POONAWALLA.NS",
-        "score": 5,
+        "score": 4,
         "fresh": [
           "VCP-3C"
         ],
@@ -236,26 +306,49 @@
           "TightFinal",
           "VolDry",
           "NearPivot",
-          "RSI50-65",
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 62.5,
-        "adx": 33.3,
-        "price": 528.15,
-        "vol_ratio": 1.48,
+        "rsi": 70.0,
+        "adx": 33.0,
+        "price": 541.15,
+        "vol_ratio": 0.93,
         "n_contractions": 3,
         "final_pct": 4.04,
         "base_high": 532.3,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
-        "spy_regime": "BULL",
-        "rs_vs_spy": 4.86,
+        "spy_regime": "CHOPPY",
         "company": "POONAWALLA FINCORP LTD"
       }
     ],
-    "williams_pct_r": [],
+    "williams_pct_r": [
+      {
+        "ticker": "CPPLUS.NS",
+        "score": 5,
+        "fresh": [
+          "WR-CROSS"
+        ],
+        "conf": [
+          "RSI40-55",
+          "DeepOversold",
+          "ADX>20",
+          "VOL>avg",
+          "M\u22655"
+        ],
+        "minervini": 8,
+        "rsi": 53.6,
+        "adx": 25.4,
+        "price": 4434.0,
+        "vol_ratio": 1.38,
+        "williams_r": -46.6,
+        "hold_days": 3,
+        "mkt": "US",
+        "strategy": "williams_pct_r",
+        "company": "ADITYA INFOTECH LIMITED"
+      }
+    ],
     "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
@@ -265,8 +358,8 @@
     "weinstein_stage2": [],
     "momentum_burst": [
       {
-        "ticker": "LAURUSLABS.NS",
-        "score": 5,
+        "ticker": "BOSCHLTD.NS",
+        "score": 4,
         "fresh": [
           "BURST"
         ],
@@ -274,25 +367,24 @@
           "BURST\u22654%",
           "VOL\u22651.5x",
           "TI\u22651.03",
-          "M\u22656",
-          "RSI50-70"
+          "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 66.6,
-        "adx": 27.8,
-        "price": 2860.0,
-        "vol_ratio": 2.47,
-        "burst_pct": 6.3,
+        "rsi": 78.3,
+        "adx": 45.6,
+        "price": 3270.0,
+        "vol_ratio": 4.05,
+        "burst_pct": 19.48,
         "hold_days": 5,
         "mkt": "US",
-        "company": "LAURUS LABS LIMITED"
+        "company": "BOSCH LIMITED"
       }
     ],
     "ma50_reclaim": [],
     "turnover_momentum": [],
     "three_weeks_tight": [
       {
-        "ticker": "TECHM.NS",
+        "ticker": "KPRMILL.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
@@ -304,14 +396,14 @@
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 61.6,
-        "adx": 31.9,
-        "price": 950.75,
-        "vol_ratio": 0.63,
-        "spread_pct": 1.06,
+        "rsi": 60.4,
+        "adx": 25.9,
+        "price": 1247.6,
+        "vol_ratio": 0.51,
+        "spread_pct": 1.43,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "company": "TECH MAHINDRA LIMITED"
+        "company": "KPR MILL LTD."
       }
     ],
     "episodic_pivot": [],
@@ -319,7 +411,7 @@
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -1.8127783033819296,
+  "spy_ret": -1.5783462168060771,
   "elder_impulse_count": 2,
   "market_regime": "BEAR",
   "india_mode": true
