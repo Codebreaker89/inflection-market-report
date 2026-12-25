@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-24",
+  "scan_date": "2026-12-25",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -65,7 +65,7 @@
         "rsi": 53.8,
         "adx": 23.4,
         "price": 1075.0,
-        "vol_ratio": 0.52,
+        "vol_ratio": 0.51,
         "atr_ratio": 0.96,
         "vol_5d_ratio": 0.86,
         "pivot_high": 1103.5,
@@ -175,39 +175,6 @@
         "company": "CEMINDIA PROJECTS LIMITED"
       },
       {
-        "ticker": "HONASA.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 57.5,
-        "adx": 31.0,
-        "price": 575.35,
-        "vol_ratio": 0.23,
-        "atr_ratio": 1.12,
-        "vol_5d_ratio": 2.61,
-        "pivot_high": 576.35,
-        "pct_from_piv": -0.2,
-        "strategy": "breakout",
-        "company": "HONASA CONSUMER LIMITED"
-      },
-      {
         "ticker": "FSL.NS",
         "mkt": "US",
         "score": 4,
@@ -272,6 +239,39 @@
         "pct_from_piv": -1.2,
         "strategy": "breakout",
         "company": "KALYAN JEWELLERS IND LTD"
+      },
+      {
+        "ticker": "HONASA.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 57.5,
+        "adx": 31.0,
+        "price": 575.35,
+        "vol_ratio": 0.23,
+        "atr_ratio": 1.12,
+        "vol_5d_ratio": 2.61,
+        "pivot_high": 576.35,
+        "pct_from_piv": -0.2,
+        "strategy": "breakout",
+        "company": "HONASA CONSUMER LIMITED"
       },
       {
         "ticker": "SONACOMS.NS",
@@ -363,7 +363,7 @@
         "rsi": 41.5,
         "adx": 24.0,
         "price": 180.61,
-        "vol_ratio": 0.3,
+        "vol_ratio": 0.28,
         "spring_low": 179.09,
         "range_width_pct": 10.31
       }
