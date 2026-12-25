@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-24",
+  "scan_date": "2026-12-25",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -265,7 +265,7 @@
         "rsi": 45.3,
         "adx": 10.6,
         "price": 285.71,
-        "vol_ratio": 0.36,
+        "vol_ratio": 0.37,
         "net_score": 10,
         "velocity": 12,
         "hold_days": 5,
@@ -309,7 +309,7 @@
         "rsi": 41.6,
         "adx": 10.3,
         "price": 290.83,
-        "vol_ratio": 0.19,
+        "vol_ratio": 0.26,
         "net_score": 10,
         "velocity": 14,
         "hold_days": 5,
@@ -354,7 +354,7 @@
         "rsi": 42.1,
         "adx": 12.3,
         "price": 202.91,
-        "vol_ratio": 0.21,
+        "vol_ratio": 0.22,
         "net_score": 8,
         "velocity": 9,
         "hold_days": 5,
@@ -376,7 +376,7 @@
         "rsi": 35.4,
         "adx": 14.8,
         "price": 1433.16,
-        "vol_ratio": 0.25,
+        "vol_ratio": 0.27,
         "net_score": 9,
         "velocity": 8,
         "hold_days": 5,
@@ -397,7 +397,7 @@
         "rsi": 55.4,
         "adx": 13.4,
         "price": 292.62,
-        "vol_ratio": 0.2,
+        "vol_ratio": 0.22,
         "net_score": 9,
         "velocity": 7,
         "hold_days": 5,
@@ -432,6 +432,97 @@
     "defensive_rotation": [],
     "cup_handle": [
       {
+        "ticker": "MA",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@685.49"
+        ],
+        "conf": [
+          "CUP30.6%",
+          "HDL4.5%",
+          "MACD+",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 59.4,
+        "adx": 19.5,
+        "vol_ratio": 0.34,
+        "minervini": 8,
+        "price": 685.49,
+        "cup_depth_pct": 30.6,
+        "cup_duration": 195,
+        "handle_depth_pct": 4.5,
+        "handle_duration": 5,
+        "pivot": 685.49,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
+        "company": "Mastercard Incorporated"
+      },
+      {
+        "ticker": "DGX",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@271.81"
+        ],
+        "conf": [
+          "CUP31.8%",
+          "HDL1.3%",
+          "VOLdry",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 51.6,
+        "adx": 18.8,
+        "vol_ratio": 0.23,
+        "minervini": 8,
+        "price": 271.21,
+        "cup_depth_pct": 31.8,
+        "cup_duration": 195,
+        "handle_depth_pct": 1.3,
+        "handle_duration": 5,
+        "pivot": 271.81,
+        "vol_drying": true,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
+        "rs_vs_spy": -2.74,
+        "company": "Quest Diagnostics Incorporated"
+      },
+      {
+        "ticker": "TRGP",
+        "score": 5,
+        "fresh": [
+          "C&H",
+          "PIV@316.52"
+        ],
+        "conf": [
+          "CUP27.5%",
+          "HDL11.4%",
+          "MACD+",
+          "RSI50-70",
+          "M\u22656"
+        ],
+        "rsi": 53.2,
+        "adx": 17.6,
+        "vol_ratio": 0.37,
+        "minervini": 8,
+        "price": 316.52,
+        "cup_depth_pct": 27.5,
+        "cup_duration": 179,
+        "handle_depth_pct": 11.4,
+        "handle_duration": 21,
+        "pivot": 316.52,
+        "vol_drying": false,
+        "hold_days": 10,
+        "mkt": "US",
+        "strategy": "cup_handle",
+        "company": "Targa Resources, Inc."
+      },
+      {
         "ticker": "DHR",
         "score": 5,
         "fresh": [
@@ -447,7 +538,7 @@
         ],
         "rsi": 58.6,
         "adx": 16.3,
-        "vol_ratio": 0.25,
+        "vol_ratio": 0.31,
         "minervini": 8,
         "price": 239.49,
         "cup_depth_pct": 31.9,
@@ -493,95 +584,34 @@
         "company": "Nasdaq, Inc."
       },
       {
-        "ticker": "MA",
+        "ticker": "REL.L",
         "score": 5,
         "fresh": [
           "C&H",
-          "PIV@685.49"
+          "PIV@3342.0"
         ],
         "conf": [
-          "CUP30.6%",
-          "HDL4.5%",
+          "CUP30.1%",
+          "HDL2.7%",
           "MACD+",
           "RSI50-70",
           "M\u22656"
         ],
-        "rsi": 59.4,
-        "adx": 19.5,
-        "vol_ratio": 0.33,
+        "rsi": 61.8,
+        "adx": 26.8,
+        "vol_ratio": 0.12,
         "minervini": 8,
-        "price": 685.49,
-        "cup_depth_pct": 30.6,
+        "price": 3332.0,
+        "cup_depth_pct": 30.1,
         "cup_duration": 195,
-        "handle_depth_pct": 4.5,
+        "handle_depth_pct": 2.7,
         "handle_duration": 5,
-        "pivot": 685.49,
+        "pivot": 3342.0,
         "vol_drying": false,
         "hold_days": 10,
-        "mkt": "US",
+        "mkt": "UK",
         "strategy": "cup_handle",
-        "company": "Mastercard Incorporated"
-      },
-      {
-        "ticker": "TRGP",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@316.52"
-        ],
-        "conf": [
-          "CUP27.5%",
-          "HDL11.4%",
-          "MACD+",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 53.2,
-        "adx": 17.6,
-        "vol_ratio": 0.27,
-        "minervini": 8,
-        "price": 316.52,
-        "cup_depth_pct": 27.5,
-        "cup_duration": 179,
-        "handle_depth_pct": 11.4,
-        "handle_duration": 21,
-        "pivot": 316.52,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "company": "Targa Resources, Inc."
-      },
-      {
-        "ticker": "DGX",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@271.81"
-        ],
-        "conf": [
-          "CUP31.8%",
-          "HDL1.3%",
-          "VOLdry",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 51.6,
-        "adx": 18.8,
-        "vol_ratio": 0.23,
-        "minervini": 8,
-        "price": 271.21,
-        "cup_depth_pct": 31.8,
-        "cup_duration": 195,
-        "handle_depth_pct": 1.3,
-        "handle_duration": 5,
-        "pivot": 271.81,
-        "vol_drying": true,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "rs_vs_spy": -2.74,
-        "company": "Quest Diagnostics Incorporated"
+        "company": "RELX PLC ORD 14 51/116P"
       },
       {
         "ticker": "SHEL.L",
@@ -612,36 +642,6 @@
         "mkt": "UK",
         "strategy": "cup_handle",
         "company": "SHELL PLC ORD EUR0.07"
-      },
-      {
-        "ticker": "REL.L",
-        "score": 5,
-        "fresh": [
-          "C&H",
-          "PIV@3342.0"
-        ],
-        "conf": [
-          "CUP30.1%",
-          "HDL2.7%",
-          "MACD+",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 61.8,
-        "adx": 26.8,
-        "vol_ratio": 0.11,
-        "minervini": 8,
-        "price": 3332.0,
-        "cup_depth_pct": 30.1,
-        "cup_duration": 195,
-        "handle_depth_pct": 2.7,
-        "handle_duration": 5,
-        "pivot": 3342.0,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "UK",
-        "strategy": "cup_handle",
-        "company": "RELX PLC ORD 14 51/116P"
       },
       {
         "ticker": "IDXX",
@@ -691,7 +691,7 @@
         "rsi": 76.9,
         "adx": 25.2,
         "price": 234.54,
-        "vol_ratio": 0.45,
+        "vol_ratio": 0.47,
         "n_contractions": 3,
         "final_pct": 8.96,
         "base_high": 212.15,
