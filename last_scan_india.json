@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-25",
+  "scan_date": "2026-12-28",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,301 +37,10 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [
-      {
-        "ticker": "BAJFINANCE.NS",
-        "mkt": "US",
-        "score": 5,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 53.8,
-        "adx": 23.4,
-        "price": 1075.0,
-        "vol_ratio": 0.51,
-        "atr_ratio": 0.96,
-        "vol_5d_ratio": 0.86,
-        "pivot_high": 1103.5,
-        "pct_from_piv": -2.6,
-        "strategy": "breakout",
-        "company": "BAJAJ FINANCE LIMITED"
-      },
-      {
-        "ticker": "EMCURE.NS",
-        "mkt": "US",
-        "score": 5,
-        "phase": "COIL",
-        "coil_sigs": [
-          "VOLdry",
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "VOLdry",
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 52.2,
-        "adx": 23.6,
-        "price": 2235.7,
-        "vol_ratio": 0.1,
-        "atr_ratio": 1.07,
-        "vol_5d_ratio": 0.44,
-        "pivot_high": 2324.8,
-        "pct_from_piv": -3.8,
-        "strategy": "breakout",
-        "company": "EMCURE PHARMACEUTICALS L"
-      },
-      {
-        "ticker": "CPPLUS.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 57.4,
-        "adx": 25.2,
-        "price": 4393.8,
-        "vol_ratio": 0.73,
-        "atr_ratio": 1.0,
-        "vol_5d_ratio": 1.16,
-        "pivot_high": 4435.8,
-        "pct_from_piv": -0.9,
-        "strategy": "breakout",
-        "company": "ADITYA INFOTECH LIMITED"
-      },
-      {
-        "ticker": "CEMPRO.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "ADXcurl",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 66.1,
-        "adx": 19.7,
-        "price": 1385.8,
-        "vol_ratio": 0.37,
-        "atr_ratio": 0.96,
-        "vol_5d_ratio": 1.65,
-        "pivot_high": 1411.0,
-        "pct_from_piv": -1.8,
-        "strategy": "breakout",
-        "company": "CEMINDIA PROJECTS LIMITED"
-      },
-      {
-        "ticker": "FSL.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "ADXcurl",
-          "RSIbase",
-          "RS~ok"
-        ],
-        "minervini": 8,
-        "rsi": 50.5,
-        "adx": 21.0,
-        "price": 292.9,
-        "vol_ratio": 0.42,
-        "atr_ratio": 0.91,
-        "vol_5d_ratio": 1.1,
-        "pivot_high": 304.9,
-        "pct_from_piv": -3.9,
-        "strategy": "breakout",
-        "company": "FIRSTSOURCE SOLU. LTD."
-      },
-      {
-        "ticker": "KALYANKJIL.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 61.5,
-        "adx": 25.9,
-        "price": 717.3,
-        "vol_ratio": 0.64,
-        "atr_ratio": 0.94,
-        "vol_5d_ratio": 1.07,
-        "pivot_high": 725.8,
-        "pct_from_piv": -1.2,
-        "strategy": "breakout",
-        "company": "KALYAN JEWELLERS IND LTD"
-      },
-      {
-        "ticker": "HONASA.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 57.5,
-        "adx": 31.0,
-        "price": 575.35,
-        "vol_ratio": 0.23,
-        "atr_ratio": 1.12,
-        "vol_5d_ratio": 2.61,
-        "pivot_high": 576.35,
-        "pct_from_piv": -0.2,
-        "strategy": "breakout",
-        "company": "HONASA CONSUMER LIMITED"
-      },
-      {
-        "ticker": "SONACOMS.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 54.6,
-        "adx": 25.8,
-        "price": 973.95,
-        "vol_ratio": 0.67,
-        "atr_ratio": 0.99,
-        "vol_5d_ratio": 0.74,
-        "pivot_high": 1005.0,
-        "pct_from_piv": -3.1,
-        "strategy": "breakout",
-        "company": "SONA BLW PRECISION FRGS L"
-      }
-    ],
+    "breakout": [],
     "pocket_pivot": [],
     "connors_rsi2": [],
-    "ema_ribbon": [
-      {
-        "ticker": "POONAWALLA.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "EMA-RIBBON"
-        ],
-        "conf": [
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
-        ],
-        "minervini": 8,
-        "rsi": 66.4,
-        "adx": 33.0,
-        "price": 532.2,
-        "vol_ratio": 1.01,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "POONAWALLA FINCORP LTD"
-      }
-    ],
+    "ema_ribbon": [],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [],
@@ -347,39 +56,41 @@
     "connors_tps": [],
     "turtle_soup": [],
     "raschke_8020": [],
-    "wyckoff_spring": [
-      {
-        "ticker": "GAIL.NS",
-        "company": "GAIL.NS",
-        "mkt": "US",
-        "strategy": "wyckoff_spring",
-        "hold_days": 5,
-        "score": 4,
-        "fresh": [
-          "WS"
-        ],
-        "conf": [],
-        "minervini": 8,
-        "rsi": 41.5,
-        "adx": 24.0,
-        "price": 180.61,
-        "vol_ratio": 0.28,
-        "spring_low": 179.09,
-        "range_width_pct": 10.31
-      }
-    ],
+    "wyckoff_spring": [],
     "weinstein_stage2": [],
     "momentum_burst": [],
     "ma50_reclaim": [],
     "turnover_momentum": [],
-    "three_weeks_tight": [],
+    "three_weeks_tight": [
+      {
+        "ticker": "BAJFINANCE.NS",
+        "mkt": "US",
+        "score": 2,
+        "fresh": [
+          "3WT"
+        ],
+        "conf": [
+          "VOL_DECLINING",
+          "RSI50-65"
+        ],
+        "minervini": 8,
+        "rsi": 50.5,
+        "adx": 23.7,
+        "price": 1089.7,
+        "vol_ratio": 0.4,
+        "spread_pct": 1.37,
+        "hold_days": 7,
+        "strategy": "three_weeks_tight",
+        "company": "BAJAJ FINANCE LIMITED"
+      }
+    ],
     "episodic_pivot": [],
     "combo_pp_ribbon": [],
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -1.7070693248163515,
-  "elder_impulse_count": 2,
+  "spy_ret": -2.0490489650286823,
+  "elder_impulse_count": 0,
   "market_regime": "BEAR",
   "india_mode": true
 }
