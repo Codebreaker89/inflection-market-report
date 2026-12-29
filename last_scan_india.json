@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-28",
+  "scan_date": "2026-12-29",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -37,13 +37,193 @@
     "hv_breakout"
   ],
   "results_by_strategy": {
-    "breakout": [],
-    "pocket_pivot": [],
+    "breakout": [
+      {
+        "ticker": "EMCURE.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "VOLdry",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "VOLdry",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 50.3,
+        "adx": 22.5,
+        "price": 2220.1,
+        "vol_ratio": 0.1,
+        "atr_ratio": 1.13,
+        "vol_5d_ratio": 0.21,
+        "pivot_high": 2324.8,
+        "pct_from_piv": -4.5,
+        "strategy": "breakout",
+        "company": "EMCURE PHARMACEUTICALS L"
+      },
+      {
+        "ticker": "LAURUSLABS.NS",
+        "mkt": "US",
+        "score": 4,
+        "phase": "COIL",
+        "coil_sigs": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "break_sigs": [],
+        "fresh": [
+          "COIL"
+        ],
+        "conf": [
+          "NearPiv",
+          "RSIbase",
+          "RS~ok",
+          "RngTght"
+        ],
+        "minervini": 8,
+        "rsi": 57.5,
+        "adx": 27.8,
+        "price": 2871.7,
+        "vol_ratio": 0.57,
+        "atr_ratio": 1.05,
+        "vol_5d_ratio": 1.22,
+        "pivot_high": 2916.0,
+        "pct_from_piv": -1.5,
+        "strategy": "breakout",
+        "company": "LAURUS LABS LIMITED"
+      }
+    ],
+    "pocket_pivot": [
+      {
+        "ticker": "SONACOMS.NS",
+        "mkt": "US",
+        "score": 5,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "RSI45-70",
+          "ADX\u2191",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 58.9,
+        "adx": 26.9,
+        "price": 1010.0,
+        "vol_ratio": 1.15,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "SONA BLW PRECISION FRGS L"
+      }
+    ],
     "connors_rsi2": [],
-    "ema_ribbon": [],
+    "ema_ribbon": [
+      {
+        "ticker": "ACUTAAS.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "EMA-RIBBON"
+        ],
+        "conf": [
+          "RSI50-70",
+          "MACD+",
+          "ADX>25"
+        ],
+        "minervini": 8,
+        "rsi": 62.3,
+        "adx": 34.9,
+        "price": 4468.3,
+        "vol_ratio": 0.95,
+        "hold_days": 7,
+        "strategy": "ema_ribbon",
+        "company": "ACUTAAS CHEMICALS LIMITED"
+      }
+    ],
     "nr7": [],
     "analyst_upgrade": [],
-    "signal_velocity": [],
+    "signal_velocity": [
+      {
+        "ticker": "GLAXO.NS",
+        "score": 12,
+        "fresh": [
+          "SV+9"
+        ],
+        "conf": [
+          "SCORE:8/15",
+          "VEL+9",
+          "VOL1.5x",
+          "ADX>20"
+        ],
+        "minervini": 8,
+        "rsi": 43.0,
+        "adx": 21.5,
+        "price": 2895.3,
+        "vol_ratio": 6.77,
+        "net_score": 8,
+        "velocity": 9,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "GLAXOSMITHKLINE PHARMA LT"
+      },
+      {
+        "ticker": "GABRIEL.NS",
+        "score": 10,
+        "fresh": [
+          "SV+11"
+        ],
+        "conf": [
+          "VEL+11"
+        ],
+        "minervini": 8,
+        "rsi": 43.8,
+        "adx": 10.1,
+        "price": 1480.7,
+        "vol_ratio": 0.76,
+        "net_score": 7,
+        "velocity": 11,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "GABRIEL INDIA LTD"
+      },
+      {
+        "ticker": "INDHOTEL.NS",
+        "score": 8,
+        "fresh": [
+          "SV+6"
+        ],
+        "conf": [
+          "SCORE:9/15",
+          "ADX>20"
+        ],
+        "minervini": 8,
+        "rsi": 52.2,
+        "adx": 31.8,
+        "price": 911.0,
+        "vol_ratio": 1.06,
+        "net_score": 9,
+        "velocity": 6,
+        "hold_days": 5,
+        "mkt": "US",
+        "strategy": "signal_velocity",
+        "company": "THE INDIAN HOTELS CO. LTD"
+      }
+    ],
     "chokepoint_inflection": [],
     "defensive_rotation": [],
     "cup_handle": [],
@@ -59,9 +239,56 @@
     "wyckoff_spring": [],
     "weinstein_stage2": [],
     "momentum_burst": [],
-    "ma50_reclaim": [],
+    "ma50_reclaim": [
+      {
+        "ticker": "NUVAMA.NS",
+        "score": 5,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "RSI35-65",
+          "M\u22656",
+          "TIGHT<3%"
+        ],
+        "minervini": 8,
+        "rsi": 59.6,
+        "adx": 9.4,
+        "price": 1788.6,
+        "vol_ratio": 1.23,
+        "dist_50sma": 0.09,
+        "hold_days": 7,
+        "mkt": "US",
+        "company": "NUVAMA WEALTH MANAGE LTD"
+      }
+    ],
     "turnover_momentum": [],
     "three_weeks_tight": [
+      {
+        "ticker": "PETRONET.NS",
+        "mkt": "US",
+        "score": 4,
+        "fresh": [
+          "3WT"
+        ],
+        "conf": [
+          "TIGHT<1%",
+          "VOL_DECLINING",
+          "NEAR_52H",
+          "RSI50-65"
+        ],
+        "minervini": 8,
+        "rsi": 52.6,
+        "adx": 29.6,
+        "price": 343.15,
+        "vol_ratio": 0.64,
+        "spread_pct": 0.96,
+        "hold_days": 7,
+        "strategy": "three_weeks_tight",
+        "company": "PETRONET LNG LIMITED"
+      },
       {
         "ticker": "BAJFINANCE.NS",
         "mkt": "US",
@@ -74,11 +301,11 @@
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 50.5,
-        "adx": 23.7,
-        "price": 1089.7,
-        "vol_ratio": 0.4,
-        "spread_pct": 1.37,
+        "rsi": 52.9,
+        "adx": 23.8,
+        "price": 1090.3,
+        "vol_ratio": 0.52,
+        "spread_pct": 1.42,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
         "company": "BAJAJ FINANCE LIMITED"
@@ -89,7 +316,7 @@
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -2.0490489650286823,
+  "spy_ret": -2.5322499301043133,
   "elder_impulse_count": 0,
   "market_regime": "BEAR",
   "india_mode": true
