@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-29",
+  "scan_date": "2026-12-30",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,15 +39,15 @@
   "results_by_strategy": {
     "breakout": [
       {
-        "ticker": "EMCURE.NS",
+        "ticker": "HONASA.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
         "coil_sigs": [
           "VOLdry",
+          "NearPiv",
           "RSIbase",
-          "RS~ok",
-          "RngTght"
+          "RS~ok"
         ],
         "break_sigs": [],
         "fresh": [
@@ -55,59 +55,49 @@
         ],
         "conf": [
           "VOLdry",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "minervini": 8,
-        "rsi": 50.3,
-        "adx": 22.5,
-        "price": 2220.1,
-        "vol_ratio": 0.1,
-        "atr_ratio": 1.13,
-        "vol_5d_ratio": 0.21,
-        "pivot_high": 2324.8,
-        "pct_from_piv": -4.5,
-        "strategy": "breakout",
-        "company": "EMCURE PHARMACEUTICALS L"
-      },
-      {
-        "ticker": "LAURUSLABS.NS",
-        "mkt": "US",
-        "score": 4,
-        "phase": "COIL",
-        "coil_sigs": [
           "NearPiv",
           "RSIbase",
-          "RS~ok",
-          "RngTght"
-        ],
-        "break_sigs": [],
-        "fresh": [
-          "COIL"
-        ],
-        "conf": [
-          "NearPiv",
-          "RSIbase",
-          "RS~ok",
-          "RngTght"
+          "RS~ok"
         ],
         "minervini": 8,
-        "rsi": 57.5,
-        "adx": 27.8,
-        "price": 2871.7,
-        "vol_ratio": 0.57,
-        "atr_ratio": 1.05,
-        "vol_5d_ratio": 1.22,
-        "pivot_high": 2916.0,
-        "pct_from_piv": -1.5,
+        "rsi": 58.0,
+        "adx": 29.0,
+        "price": 572.95,
+        "vol_ratio": 0.51,
+        "atr_ratio": 1.08,
+        "vol_5d_ratio": 0.45,
+        "pivot_high": 576.35,
+        "pct_from_piv": -0.6,
         "strategy": "breakout",
-        "company": "LAURUS LABS LIMITED"
+        "rs_vs_spy": 1.27,
+        "company": "HONASA CONSUMER LIMITED"
       }
     ],
     "pocket_pivot": [
       {
-        "ticker": "SONACOMS.NS",
+        "ticker": "BAJFINANCE.NS",
+        "mkt": "US",
+        "score": 5,
+        "fresh": [
+          "PP"
+        ],
+        "conf": [
+          "RSI45-70",
+          "VOL1.5x",
+          "Near52H",
+          "EMA9>21"
+        ],
+        "minervini": 8,
+        "rsi": 56.6,
+        "adx": 22.5,
+        "price": 1115.4,
+        "vol_ratio": 2.17,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "BAJAJ FINANCE LIMITED"
+      },
+      {
+        "ticker": "MEESHO.NS",
         "mkt": "US",
         "score": 5,
         "fresh": [
@@ -120,108 +110,151 @@
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 58.9,
-        "adx": 26.9,
-        "price": 1010.0,
-        "vol_ratio": 1.15,
+        "rsi": 50.2,
+        "adx": 29.4,
+        "price": 274.35,
+        "vol_ratio": 1.01,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "company": "SONA BLW PRECISION FRGS L"
+        "company": "MEESHO LIMITED"
       }
     ],
-    "connors_rsi2": [],
-    "ema_ribbon": [
+    "connors_rsi2": [
       {
-        "ticker": "ACUTAAS.NS",
+        "ticker": "BSE.NS",
         "mkt": "US",
         "score": 3,
         "fresh": [
-          "EMA-RIBBON"
+          "RSI2=3.7"
         ],
         "conf": [
-          "RSI50-70",
-          "MACD+",
-          "ADX>25"
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
         ],
         "minervini": 8,
-        "rsi": 62.3,
-        "adx": 34.9,
-        "price": 4468.3,
-        "vol_ratio": 0.95,
-        "hold_days": 7,
-        "strategy": "ema_ribbon",
-        "company": "ACUTAAS CHEMICALS LIMITED"
+        "rsi": 43.3,
+        "rsi2": 3.7,
+        "adx": 39.6,
+        "price": 3966.0,
+        "vol_ratio": 1.68,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
+        "company": "BSE LIMITED"
+      },
+      {
+        "ticker": "MANKIND.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "RSI2=0.0"
+        ],
+        "conf": [
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
+        ],
+        "minervini": 8,
+        "rsi": 52.3,
+        "rsi2": 0.0,
+        "adx": 37.1,
+        "price": 2775.0,
+        "vol_ratio": 2.03,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
+        "company": "MANKIND PHARMA LIMITED"
+      },
+      {
+        "ticker": "KOTAKBANK.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "RSI2=0.0"
+        ],
+        "conf": [
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
+        ],
+        "minervini": 8,
+        "rsi": 40.0,
+        "rsi2": 0.0,
+        "adx": 43.9,
+        "price": 506.3,
+        "vol_ratio": 1.78,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
+        "company": "KOTAK MAHINDRA BANK LTD"
+      },
+      {
+        "ticker": "PETRONET.NS",
+        "mkt": "US",
+        "score": 3,
+        "fresh": [
+          "RSI2=0.0"
+        ],
+        "conf": [
+          "RSI14>40",
+          "ADX>20",
+          "Near52H"
+        ],
+        "minervini": 8,
+        "rsi": 41.7,
+        "rsi2": 0.0,
+        "adx": 29.0,
+        "price": 335.1,
+        "vol_ratio": 2.49,
+        "hold_days": 5,
+        "strategy": "connors_rsi2",
+        "company": "PETRONET LNG LIMITED"
       }
     ],
+    "ema_ribbon": [],
     "nr7": [],
     "analyst_upgrade": [],
     "signal_velocity": [
       {
-        "ticker": "GLAXO.NS",
-        "score": 12,
+        "ticker": "TVSMOTOR.NS",
+        "score": 11,
         "fresh": [
-          "SV+9"
+          "SV+10"
         ],
         "conf": [
-          "SCORE:8/15",
-          "VEL+9",
-          "VOL1.5x",
-          "ADX>20"
+          "VEL+10",
+          "VOL1.5x"
         ],
         "minervini": 8,
-        "rsi": 43.0,
-        "adx": 21.5,
-        "price": 2895.3,
-        "vol_ratio": 6.77,
-        "net_score": 8,
-        "velocity": 9,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "GLAXOSMITHKLINE PHARMA LT"
-      },
-      {
-        "ticker": "GABRIEL.NS",
-        "score": 10,
-        "fresh": [
-          "SV+11"
-        ],
-        "conf": [
-          "VEL+11"
-        ],
-        "minervini": 8,
-        "rsi": 43.8,
-        "adx": 10.1,
-        "price": 1480.7,
-        "vol_ratio": 0.76,
+        "rsi": 46.7,
+        "adx": 16.9,
+        "price": 4349.0,
+        "vol_ratio": 2.28,
         "net_score": 7,
-        "velocity": 11,
+        "velocity": 10,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "company": "GABRIEL INDIA LTD"
+        "company": "TVS MOTOR COMPANY  LTD"
       },
       {
-        "ticker": "INDHOTEL.NS",
+        "ticker": "LODHA.NS",
         "score": 8,
         "fresh": [
-          "SV+6"
+          "SV+7"
         ],
         "conf": [
-          "SCORE:9/15",
-          "ADX>20"
+          "VOL1.5x"
         ],
         "minervini": 8,
-        "rsi": 52.2,
-        "adx": 31.8,
-        "price": 911.0,
-        "vol_ratio": 1.06,
-        "net_score": 9,
-        "velocity": 6,
+        "rsi": 55.8,
+        "adx": 15.5,
+        "price": 1220.1,
+        "vol_ratio": 2.24,
+        "net_score": 4,
+        "velocity": 7,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
-        "company": "THE INDIAN HOTELS CO. LTD"
+        "company": "LODHA DEVELOPERS LIMITED"
       }
     ],
     "chokepoint_inflection": [],
@@ -235,13 +268,58 @@
     "connors_r3": [],
     "connors_tps": [],
     "turtle_soup": [],
-    "raschke_8020": [],
+    "raschke_8020": [
+      {
+        "ticker": "PVRINOX.NS",
+        "strategy": "raschke_8020",
+        "score": 4,
+        "conf": [
+          "StrongClose",
+          "VolAboveAvg",
+          "ADX16-35",
+          "M>=5"
+        ],
+        "minervini": 8,
+        "rsi": 40.8,
+        "adx": 31.0,
+        "price": 1616.3,
+        "vol_ratio": 1.61,
+        "yest_high": 1607.4,
+        "hold_days": 2,
+        "mkt": "US",
+        "company": "PVR INOX LIMITED"
+      }
+    ],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
-    "momentum_burst": [],
+    "momentum_burst": [
+      {
+        "ticker": "SYRMA.NS",
+        "score": 5,
+        "fresh": [
+          "BURST"
+        ],
+        "conf": [
+          "BURST\u22654%",
+          "VOL\u22651.5x",
+          "TI\u22651.03",
+          "M\u22656",
+          "RSI50-70"
+        ],
+        "minervini": 8,
+        "rsi": 55.2,
+        "adx": 19.0,
+        "price": 1709.0,
+        "vol_ratio": 2.14,
+        "burst_pct": 5.36,
+        "hold_days": 5,
+        "mkt": "US",
+        "company": "SYRMA SGS TECHNOLOGY LTD"
+      }
+    ],
     "ma50_reclaim": [
       {
-        "ticker": "NUVAMA.NS",
+        "ticker": "ACMESOLAR.NS",
         "score": 5,
         "fresh": [
           "50SMA_RECLAIM"
@@ -254,20 +332,42 @@
           "TIGHT<3%"
         ],
         "minervini": 8,
-        "rsi": 59.6,
-        "adx": 9.4,
-        "price": 1788.6,
-        "vol_ratio": 1.23,
-        "dist_50sma": 0.09,
+        "rsi": 53.4,
+        "adx": 13.1,
+        "price": 410.55,
+        "vol_ratio": 2.79,
+        "dist_50sma": 0.61,
         "hold_days": 7,
         "mkt": "US",
-        "company": "NUVAMA WEALTH MANAGE LTD"
+        "company": "ACME SOLAR HOLDINGS LTD"
+      },
+      {
+        "ticker": "GABRIEL.NS",
+        "score": 4,
+        "fresh": [
+          "50SMA_RECLAIM"
+        ],
+        "conf": [
+          "50SMA_RECLAIM",
+          "VOL\u22651.2x",
+          "RSI35-65",
+          "M\u22656"
+        ],
+        "minervini": 8,
+        "rsi": 56.3,
+        "adx": 10.4,
+        "price": 1531.4,
+        "vol_ratio": 2.29,
+        "dist_50sma": 4.33,
+        "hold_days": 7,
+        "mkt": "US",
+        "company": "GABRIEL INDIA LTD"
       }
     ],
     "turnover_momentum": [],
     "three_weeks_tight": [
       {
-        "ticker": "PETRONET.NS",
+        "ticker": "HONASA.NS",
         "mkt": "US",
         "score": 4,
         "fresh": [
@@ -280,35 +380,15 @@
           "RSI50-65"
         ],
         "minervini": 8,
-        "rsi": 52.6,
-        "adx": 29.6,
-        "price": 343.15,
-        "vol_ratio": 0.64,
-        "spread_pct": 0.96,
+        "rsi": 58.0,
+        "adx": 29.0,
+        "price": 572.95,
+        "vol_ratio": 0.51,
+        "spread_pct": 0.53,
         "hold_days": 7,
         "strategy": "three_weeks_tight",
-        "company": "PETRONET LNG LIMITED"
-      },
-      {
-        "ticker": "BAJFINANCE.NS",
-        "mkt": "US",
-        "score": 2,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "VOL_DECLINING",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 52.9,
-        "adx": 23.8,
-        "price": 1090.3,
-        "vol_ratio": 0.52,
-        "spread_pct": 1.42,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "company": "BAJAJ FINANCE LIMITED"
+        "rs_vs_spy": 1.27,
+        "company": "HONASA CONSUMER LIMITED"
       }
     ],
     "episodic_pivot": [],
@@ -316,7 +396,7 @@
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -2.5322499301043133,
+  "spy_ret": -3.1734756381952125,
   "elder_impulse_count": 0,
   "market_regime": "BEAR",
   "india_mode": true
