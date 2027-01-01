@@ -1,5 +1,5 @@
 {
-  "scan_date": "2026-12-31",
+  "scan_date": "2027-01-01",
   "strategies": [
     "breakout",
     "pocket_pivot",
@@ -39,7 +39,7 @@
   "results_by_strategy": {
     "breakout": [
       {
-        "ticker": "POONAWALLA.NS",
+        "ticker": "ACE.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
@@ -60,99 +60,53 @@
           "RngTght"
         ],
         "minervini": 8,
-        "rsi": 59.6,
-        "adx": 28.5,
-        "price": 523.0,
-        "vol_ratio": 0.63,
-        "atr_ratio": 0.94,
-        "vol_5d_ratio": 0.91,
-        "pivot_high": 542.2,
-        "pct_from_piv": -3.5,
+        "rsi": 51.2,
+        "adx": 32.2,
+        "price": 1335.1,
+        "vol_ratio": 0.48,
+        "atr_ratio": 1.06,
+        "vol_5d_ratio": 0.97,
+        "pivot_high": 1380.9,
+        "pct_from_piv": -3.3,
         "strategy": "breakout",
-        "company": "POONAWALLA FINCORP LTD"
+        "company": "ACTION CONST EQUIP LTD"
       },
       {
-        "ticker": "PPLPHARMA.NS",
+        "ticker": "MANKIND.NS",
         "mkt": "US",
         "score": 4,
         "phase": "COIL",
         "coil_sigs": [
-          "VOLdry",
           "NearPiv",
           "RSIbase",
-          "RS~ok"
+          "RS~ok",
+          "RngTght"
         ],
         "break_sigs": [],
         "fresh": [
           "COIL"
         ],
         "conf": [
-          "VOLdry",
           "NearPiv",
           "RSIbase",
-          "RS~ok"
+          "RS~ok",
+          "RngTght"
         ],
         "minervini": 8,
-        "rsi": 61.1,
-        "adx": 31.9,
-        "price": 270.42,
-        "vol_ratio": 0.96,
-        "atr_ratio": 0.93,
-        "vol_5d_ratio": 0.53,
-        "pivot_high": 273.77,
-        "pct_from_piv": -1.2,
+        "rsi": 60.8,
+        "adx": 32.4,
+        "price": 2835.0,
+        "vol_ratio": 0.43,
+        "atr_ratio": 1.01,
+        "vol_5d_ratio": 0.92,
+        "pivot_high": 2846.5,
+        "pct_from_piv": -0.4,
         "strategy": "breakout",
-        "rs_vs_spy": -3.49,
-        "company": "PIRAMAL PHARMA LIMITED"
+        "company": "MANKIND PHARMA LIMITED"
       }
     ],
     "pocket_pivot": [
       {
-        "ticker": "MEESHO.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "ADX\u2191",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 65.6,
-        "adx": 30.4,
-        "price": 277.95,
-        "vol_ratio": 0.9,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "company": "MEESHO LIMITED"
-      },
-      {
-        "ticker": "VIJAYA.NS",
-        "mkt": "US",
-        "score": 5,
-        "fresh": [
-          "PP"
-        ],
-        "conf": [
-          "RSI45-70",
-          "VOL1.5x",
-          "Near52H",
-          "EMA9>21"
-        ],
-        "minervini": 8,
-        "rsi": 51.8,
-        "adx": 20.5,
-        "price": 1595.1,
-        "vol_ratio": 2.23,
-        "hold_days": 7,
-        "strategy": "pocket_pivot",
-        "rs_vs_spy": -3.24,
-        "company": "VIJAYA DIAGNOSTIC CEN LTD"
-      },
-      {
         "ticker": "PPLPHARMA.NS",
         "mkt": "US",
         "score": 4,
@@ -165,61 +119,58 @@
           "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 61.1,
-        "adx": 31.9,
-        "price": 270.42,
-        "vol_ratio": 0.96,
+        "rsi": 63.2,
+        "adx": 30.6,
+        "price": 277.05,
+        "vol_ratio": 1.29,
         "hold_days": 7,
         "strategy": "pocket_pivot",
-        "rs_vs_spy": -3.49,
         "company": "PIRAMAL PHARMA LIMITED"
-      }
-    ],
-    "connors_rsi2": [
+      },
       {
-        "ticker": "KALYANKJIL.NS",
+        "ticker": "RKFORGE.NS",
         "mkt": "US",
-        "score": 3,
+        "score": 4,
         "fresh": [
-          "RSI2=0.0"
+          "PP"
         ],
         "conf": [
-          "RSI14>40",
-          "ADX>20",
-          "Near52H"
+          "RSI45-70",
+          "Near52H",
+          "EMA9>21"
         ],
         "minervini": 8,
-        "rsi": 45.8,
-        "rsi2": 0.0,
-        "adx": 24.1,
-        "price": 694.75,
-        "vol_ratio": 1.52,
-        "hold_days": 5,
-        "strategy": "connors_rsi2",
-        "rs_vs_spy": -6.88,
-        "company": "KALYAN JEWELLERS IND LTD"
+        "rsi": 67.7,
+        "adx": 31.0,
+        "price": 939.15,
+        "vol_ratio": 1.45,
+        "hold_days": 7,
+        "strategy": "pocket_pivot",
+        "company": "RAMKRISHNA FORGINGS LTD"
       }
     ],
+    "connors_rsi2": [],
     "ema_ribbon": [
       {
-        "ticker": "BAJFINANCE.NS",
+        "ticker": "CPPLUS.NS",
         "mkt": "US",
-        "score": 2,
+        "score": 3,
         "fresh": [
           "EMA-RIBBON"
         ],
         "conf": [
           "RSI50-70",
-          "MACD+"
+          "MACD+",
+          "ADX>25"
         ],
         "minervini": 8,
-        "rsi": 58.5,
-        "adx": 21.3,
-        "price": 1104.1,
-        "vol_ratio": 0.89,
+        "rsi": 56.7,
+        "adx": 28.7,
+        "price": 4495.1,
+        "vol_ratio": 0.83,
         "hold_days": 7,
         "strategy": "ema_ribbon",
-        "company": "BAJAJ FINANCE LIMITED"
+        "company": "ADITYA INFOTECH LIMITED"
       }
     ],
     "nr7": [],
@@ -229,142 +180,50 @@
         "ticker": "BALRAMCHIN.NS",
         "score": 12,
         "fresh": [
-          "SV+13"
+          "SV+15"
         ],
         "conf": [
-          "SCORE:9/15",
-          "VEL+13"
+          "SCORE:11/15",
+          "VEL+15"
         ],
         "minervini": 8,
-        "rsi": 46.9,
-        "adx": 14.3,
-        "price": 688.4,
-        "vol_ratio": 1.26,
-        "net_score": 9,
-        "velocity": 13,
+        "rsi": 46.7,
+        "adx": 15.4,
+        "price": 681.9,
+        "vol_ratio": 0.32,
+        "net_score": 11,
+        "velocity": 15,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
         "company": "BALRAMPUR CHINI MILLS LTD"
       },
       {
-        "ticker": "GLAND.NS",
-        "score": 10,
-        "fresh": [
-          "SV+8"
-        ],
-        "conf": [
-          "SCORE:8/15",
-          "VEL+8"
-        ],
-        "minervini": 8,
-        "rsi": 51.2,
-        "adx": 18.5,
-        "price": 3377.0,
-        "vol_ratio": 0.94,
-        "net_score": 8,
-        "velocity": 8,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "GLAND PHARMA LIMITED"
-      },
-      {
         "ticker": "BOSCHLTD.NS",
-        "score": 8,
+        "score": 9,
         "fresh": [
-          "SV+6"
+          "SV+7"
         ],
         "conf": [
-          "SCORE:8/15",
+          "SCORE:9/15",
           "ADX>20"
         ],
         "minervini": 8,
-        "rsi": 50.5,
-        "adx": 43.1,
-        "price": 2855.0,
-        "vol_ratio": 0.54,
-        "net_score": 8,
-        "velocity": 6,
+        "rsi": 51.2,
+        "adx": 42.8,
+        "price": 2880.0,
+        "vol_ratio": 0.44,
+        "net_score": 9,
+        "velocity": 7,
         "hold_days": 5,
         "mkt": "US",
         "strategy": "signal_velocity",
         "company": "BOSCH LIMITED"
-      },
-      {
-        "ticker": "LALPATHLAB.NS",
-        "score": 7,
-        "fresh": [
-          "SV+7"
-        ],
-        "conf": [
-          "ADX>20"
-        ],
-        "minervini": 8,
-        "rsi": 42.1,
-        "adx": 20.6,
-        "price": 1980.2,
-        "vol_ratio": 0.31,
-        "net_score": 6,
-        "velocity": 7,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "DR. LAL PATH LABS LTD."
-      },
-      {
-        "ticker": "LODHA.NS",
-        "score": 7,
-        "fresh": [
-          "SV+7"
-        ],
-        "conf": [],
-        "minervini": 8,
-        "rsi": 66.2,
-        "adx": 15.7,
-        "price": 1280.0,
-        "vol_ratio": 1.29,
-        "net_score": 6,
-        "velocity": 7,
-        "hold_days": 5,
-        "mkt": "US",
-        "strategy": "signal_velocity",
-        "company": "LODHA DEVELOPERS LIMITED"
       }
     ],
     "chokepoint_inflection": [],
     "defensive_rotation": [],
-    "cup_handle": [
-      {
-        "ticker": "GLAXO.NS",
-        "score": 4,
-        "fresh": [
-          "C&H",
-          "PIV@2958.0"
-        ],
-        "conf": [
-          "CUP32.3%",
-          "HDL7.6%",
-          "RSI50-70",
-          "M\u22656"
-        ],
-        "rsi": 55.9,
-        "adx": 22.5,
-        "vol_ratio": 0.55,
-        "minervini": 8,
-        "price": 2898.8,
-        "cup_depth_pct": 32.3,
-        "cup_duration": 183,
-        "handle_depth_pct": 7.6,
-        "handle_duration": 17,
-        "pivot": 2958.0,
-        "vol_drying": false,
-        "hold_days": 10,
-        "mkt": "US",
-        "strategy": "cup_handle",
-        "company": "GLAXOSMITHKLINE PHARMA LT"
-      }
-    ],
+    "cup_handle": [],
     "darvas_box": [],
     "rs_line": [],
     "vcp": [
@@ -382,21 +241,21 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 61.4,
-        "adx": 34.8,
-        "price": 1922.6,
-        "vol_ratio": 0.88,
+        "rsi": 52.7,
+        "adx": 33.1,
+        "price": 1913.2,
+        "vol_ratio": 0.63,
         "n_contractions": 3,
         "final_pct": 3.59,
         "base_high": 1956.4,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
-        "spy_regime": "BULL",
+        "spy_regime": "CHOPPY",
         "company": "AUROBINDO PHARMA LTD"
       },
       {
-        "ticker": "VIJAYA.NS",
+        "ticker": "GLAND.NS",
         "score": 5,
         "fresh": [
           "VCP-3C"
@@ -409,172 +268,79 @@
           "M\u22657"
         ],
         "minervini": 8,
-        "rsi": 51.8,
-        "adx": 20.5,
-        "price": 1595.1,
-        "vol_ratio": 2.23,
+        "rsi": 59.2,
+        "adx": 18.0,
+        "price": 3378.3,
+        "vol_ratio": 0.58,
         "n_contractions": 3,
-        "final_pct": 5.71,
-        "base_high": 1659.2,
+        "final_pct": 3.43,
+        "base_high": 3533.9,
         "hold_days": 10,
         "mkt": "US",
         "strategy": "vcp",
-        "spy_regime": "BULL",
-        "rs_vs_spy": -3.24,
-        "company": "VIJAYA DIAGNOSTIC CEN LTD"
+        "spy_regime": "CHOPPY",
+        "company": "GLAND PHARMA LIMITED"
       }
     ],
-    "williams_pct_r": [
-      {
-        "ticker": "ABCAPITAL.NS",
-        "score": 5,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "RSI40-55",
-          "DeepOversold",
-          "VOL>avg",
-          "M\u22655",
-          "NearSMA50"
-        ],
-        "minervini": 8,
-        "rsi": 49.0,
-        "adx": 18.1,
-        "price": 408.2,
-        "vol_ratio": 1.07,
-        "williams_r": -36.2,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "ADITYA BIRLA CAPITAL LTD."
-      },
-      {
-        "ticker": "HAL.NS",
-        "score": 5,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "RSI40-55",
-          "DeepOversold",
-          "ADX>20",
-          "VOL>avg",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 48.2,
-        "adx": 31.0,
-        "price": 5433.0,
-        "vol_ratio": 1.02,
-        "williams_r": -74.1,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "HINDUSTAN AERONAUTICS LTD"
-      },
-      {
-        "ticker": "BSE.NS",
-        "score": 4,
-        "fresh": [
-          "WR-CROSS"
-        ],
-        "conf": [
-          "RSI40-55",
-          "DeepOversold",
-          "ADX>20",
-          "M\u22655"
-        ],
-        "minervini": 8,
-        "rsi": 54.6,
-        "adx": 36.9,
-        "price": 4149.9,
-        "vol_ratio": 0.83,
-        "williams_r": -51.1,
-        "hold_days": 3,
-        "mkt": "US",
-        "strategy": "williams_pct_r",
-        "company": "BSE LIMITED"
-      }
-    ],
+    "williams_pct_r": [],
     "bollinger_pctb": [],
     "connors_r3": [],
     "connors_tps": [],
-    "turtle_soup": [
-      {
-        "ticker": "KALYANKJIL.NS",
-        "strategy": "turtle_soup",
-        "score": 4,
-        "conf": [
-          "CloseStrong",
-          "VolSurge",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 45.8,
-        "adx": 24.1,
-        "price": 694.75,
-        "vol_ratio": 1.52,
-        "prior_20d_low": 660.5,
-        "hold_days": 3,
-        "mkt": "US",
-        "rs_vs_spy": -6.88,
-        "company": "KALYAN JEWELLERS IND LTD"
-      }
-    ],
-    "raschke_8020": [
-      {
-        "ticker": "VIJAYA.NS",
-        "strategy": "raschke_8020",
-        "score": 4,
-        "conf": [
-          "StrongClose",
-          "VolAboveAvg",
-          "ADX16-35",
-          "M>=5"
-        ],
-        "minervini": 8,
-        "rsi": 51.8,
-        "adx": 20.5,
-        "price": 1595.1,
-        "vol_ratio": 2.23,
-        "yest_high": 1565.0,
-        "hold_days": 2,
-        "mkt": "US",
-        "rs_vs_spy": -3.24,
-        "company": "VIJAYA DIAGNOSTIC CEN LTD"
-      }
-    ],
+    "turtle_soup": [],
+    "raschke_8020": [],
     "wyckoff_spring": [],
     "weinstein_stage2": [],
-    "momentum_burst": [],
-    "ma50_reclaim": [
+    "momentum_burst": [
       {
-        "ticker": "CEMPRO.NS",
+        "ticker": "MEESHO.NS",
         "score": 4,
         "fresh": [
-          "50SMA_RECLAIM"
+          "BURST"
         ],
         "conf": [
-          "50SMA_RECLAIM",
-          "VOL\u22651.2x",
-          "ADX>15",
+          "BURST\u22654%",
+          "VOL\u22651.5x",
+          "TI\u22651.03",
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 66.3,
-        "adx": 16.7,
-        "price": 1355.6,
-        "vol_ratio": 1.65,
-        "dist_50sma": 3.82,
-        "hold_days": 7,
+        "rsi": 72.4,
+        "adx": 32.1,
+        "price": 289.15,
+        "vol_ratio": 2.69,
+        "burst_pct": 4.03,
+        "hold_days": 5,
         "mkt": "US",
-        "company": "CEMINDIA PROJECTS LIMITED"
+        "company": "MEESHO LIMITED"
       },
       {
-        "ticker": "BALRAMCHIN.NS",
-        "score": 4,
+        "ticker": "URBANCO.NS",
+        "score": 5,
+        "fresh": [
+          "BURST"
+        ],
+        "conf": [
+          "BURST\u22654%",
+          "VOL\u22651.5x",
+          "TI\u22651.03",
+          "M\u22656",
+          "RSI50-70"
+        ],
+        "minervini": 8,
+        "rsi": 69.0,
+        "adx": 34.9,
+        "price": 212.62,
+        "vol_ratio": 1.88,
+        "burst_pct": 4.04,
+        "hold_days": 5,
+        "mkt": "US",
+        "company": "URBAN COMPANY LIMITED"
+      }
+    ],
+    "ma50_reclaim": [
+      {
+        "ticker": "AFFLE.NS",
+        "score": 5,
         "fresh": [
           "50SMA_RECLAIM"
         ],
@@ -582,51 +348,28 @@
           "50SMA_RECLAIM",
           "VOL\u22651.2x",
           "RSI35-65",
+          "ADX>15",
           "M\u22656"
         ],
         "minervini": 8,
-        "rsi": 46.9,
-        "adx": 14.3,
-        "price": 688.4,
-        "vol_ratio": 1.26,
-        "dist_50sma": 5.11,
+        "rsi": 59.9,
+        "adx": 19.1,
+        "price": 1681.1,
+        "vol_ratio": 5.46,
+        "dist_50sma": 8.84,
         "hold_days": 7,
         "mkt": "US",
-        "company": "BALRAMPUR CHINI MILLS LTD"
+        "company": "AFFLE 3I LIMITED"
       }
     ],
     "turnover_momentum": [],
-    "three_weeks_tight": [
-      {
-        "ticker": "PPLPHARMA.NS",
-        "mkt": "US",
-        "score": 3,
-        "fresh": [
-          "3WT"
-        ],
-        "conf": [
-          "VOL_DECLINING",
-          "NEAR_52H",
-          "RSI50-65"
-        ],
-        "minervini": 8,
-        "rsi": 61.1,
-        "adx": 31.9,
-        "price": 270.42,
-        "vol_ratio": 0.96,
-        "spread_pct": 1.24,
-        "hold_days": 7,
-        "strategy": "three_weeks_tight",
-        "rs_vs_spy": -3.49,
-        "company": "PIRAMAL PHARMA LIMITED"
-      }
-    ],
+    "three_weeks_tight": [],
     "episodic_pivot": [],
     "combo_pp_ribbon": [],
     "momentum": []
   },
   "sector_excess": {},
-  "spy_ret": -1.3901235413408821,
+  "spy_ret": -1.499400824232032,
   "elder_impulse_count": 2,
   "market_regime": "BEAR",
   "india_mode": true
